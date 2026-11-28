@@ -51,6 +51,13 @@
 - Translate everything, including schedules and button text. Write it the way a Guatemalan would say it, not word for word from English.
 - The Hub's Spanish follows the same rules.
 
+## Ideas
+- Mike wants every chat to check ALMA's Instagram (@alma.missionsabroad) for ideas: current photos, stories,
+  wording and what's coming up. Instagram blocks automated reading, so use Claude in Chrome on Mike's computer
+  or ask him for screenshots.
+- `assets/site-extra.v1.css` holds small style additions (the fingerprinted `about.*.css` is cached for a year;
+  give a changed copy a new name, like site-extra.v2.css, and update the links).
+
 ## Brand and facts
 - Turquoise #07B2AF is the main color, with pink #E74280 as the accent. Don't use navy in new materials.
 - ALMA was founded by Mike Oswald and Dra. Vicky Loza. A Love For Missions Abroad Inc., 501(c)(3), EIN 83-2378971.
