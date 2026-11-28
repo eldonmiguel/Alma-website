@@ -34,6 +34,13 @@
 - Missions on /volunteers: the cards update themselves from the Hub (`/api/missions.json`,
   Supabase function missions-public). To add, change or remove a mission, do it in the Hub, not here.
 - "Get mission updates" form (`updates`) on Home and Give: the webhook stores the email in the Hub (Admin → Mailing list).
+- Videos page (`videos.html`, `es/videos.html`): the five October 2026 films live in `video/films/` (720p H.264, location
+  data removed; originals are in Mike's Google Photos). Covers are in `img/films/`. `teaser.mp4` is the silent hero loop.
+  The volunteers' film is in English, so `join-the-team.es.vtt` adds Spanish subtitles on the Spanish page. Each quote's
+  "Hear" button jumps to that moment (`data-film` = film number from 0, `data-t` = seconds). English quotes are the
+  films' own English subtitles, and Spanish quotes are the patients' exact words.
+- Sponsors & donors page (`supporters.html`, `es/supporters.html`, short link /sponsors). Donor names come from
+  Givebutter (2021 on); anonymous gifts are left out and amounts are never shown.
 - Volunteer Hub: separate repo `eldonmiguel/alma-volunteer-hub` (hub.aloveformissionsabroad.com).
 
 ## Spanish (es/ pages): Guatemalan Spanish, reviewed with Ruth
