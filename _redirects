@@ -32,3 +32,6 @@
 /es/signup  https://hub.aloveformissionsabroad.com/?lang=es  302!
 /hub/go     https://hub.aloveformissionsabroad.com/  302!
 /es/hub/go  https://hub.aloveformissionsabroad.com/  302!
+# Sponsors and donors thank-you page
+/sponsors     /supporters     301
+/es/sponsors  /es/supporters  301
