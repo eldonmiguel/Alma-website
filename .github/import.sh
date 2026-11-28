@@ -7,6 +7,7 @@ UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Ge
 i=0
 for code in EtoRJNhStk5ZBsL77 9AXCqY9omCo1apJi9 KSf72ofDb8Ue8jPE6 bTx5GoS9z3Mm51PY9 7szNRb2oAzEQJLB36; do
   i=$((i+1)); n="v$i"
+  if [ -s "import/$n.mp4" ]; then echo "$n already imported"; continue; fi
   echo "=================== $n $code"
   curl -sL -A "$UA" -H "Accept-Language: en-US,en;q=0.9" -o "/tmp/$n.html" \
        -w "page %{http_code} %{url_effective}\n" "https://photos.app.goo.gl/$code"
