@@ -156,3 +156,40 @@ Traceback (most recent call last):
   File "av/container/core.py", line 479, in av.container.core.open
     def open(
 TypeError: open() got an unexpected keyword argument 'metadata_errors'
+v1 already imported
+v2 already imported
+v3 already imported
+v4 already imported
+v5 already imported
+=================== done
+total 89624
+drwxr-xr-x  2 runner runner     4096 Nov 28 22:37 .
+drwxr-xr-x 15 runner runner     4096 Nov 28 22:37 ..
+-rw-r--r--  1 runner runner    12479 Nov 28 22:37 log.txt
+-rw-r--r--  1 runner runner      158 Nov 28 22:37 v1-base.txt
+-rw-r--r--  1 runner runner     1340 Nov 28 22:37 v1-meta.txt
+-rw-r--r--  1 runner runner     4549 Nov 28 22:37 v1-orig.json
+-rw-r--r--  1 runner runner 15397402 Nov 28 22:37 v1.mp4
+-rw-r--r--  1 runner runner      158 Nov 28 22:37 v2-base.txt
+-rw-r--r--  1 runner runner     1340 Nov 28 22:37 v2-meta.txt
+-rw-r--r--  1 runner runner     4552 Nov 28 22:37 v2-orig.json
+-rw-r--r--  1 runner runner 13897111 Nov 28 22:37 v2.mp4
+-rw-r--r--  1 runner runner      158 Nov 28 22:37 v3-base.txt
+-rw-r--r--  1 runner runner     1340 Nov 28 22:37 v3-meta.txt
+-rw-r--r--  1 runner runner     4552 Nov 28 22:37 v3-orig.json
+-rw-r--r--  1 runner runner 27258795 Nov 28 22:37 v3.mp4
+-rw-r--r--  1 runner runner      158 Nov 28 22:37 v4-base.txt
+-rw-r--r--  1 runner runner     1340 Nov 28 22:37 v4-meta.txt
+-rw-r--r--  1 runner runner     4552 Nov 28 22:37 v4-orig.json
+-rw-r--r--  1 runner runner 20503744 Nov 28 22:37 v4.mp4
+-rw-r--r--  1 runner runner      158 Nov 28 22:37 v5-base.txt
+-rw-r--r--  1 runner runner     1340 Nov 28 22:37 v5-meta.txt
+-rw-r--r--  1 runner runner     4552 Nov 28 22:37 v5-orig.json
+-rw-r--r--  1 runner runner 14603620 Nov 28 22:37 v5.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-11-28 22:38:19.242498776 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+transcribed import/v1.mp4
+transcribed import/v2.mp4
+transcribed import/v3.mp4
+transcribed import/v4.mp4
+transcribed import/v5.mp4

@@ -1,0 +1,27 @@
+language es (0.98), 165.8s
+[   0.0-   6.0] Mi nombre es Mariana Joana Borrallo Moratalla, tengo 49 años y soy de la ciudad capital.
+[   6.0-  13.0] Mi nombre es Blanca Lydia Vázquez, 72 años, vivo en Santa Elena Petén Flores.
+[  13.0-  18.0] Me llamo Ana Patricia Echeverría, tengo 23 años y soy de la ciudad de Guatemala.
+[  18.0-  22.0] Es de Alemán Morales López, 72 años y amatitlano.
+[  22.0-  27.0] Mi nombre es Mario Azteguieta, tengo 61 años y soy de aquí de Guatemala.
+[  27.0-  28.0] Hola.
+[  28.0-  33.0] Mi nombre es Marlene Merida, tengo 53 años y soy de aquí de la capital.
+[  33.0-  38.0] Yo la verdad que sí venía con miedo, pero el miedo se me borró a mí.
+[  38.0-  43.0] Ahí solo que estar una hora y ver todas las personas que estaban a nuestro alrededor.
+[  43.0-  50.0] Uno no se da cuenta de la bendición que tiene con solo el hecho de caminar.
+[  50.0-  55.0] El entrar ayer aquí, sentarme y que todos pasaban saludando
+[  55.0-  59.0] y todo me dio paz para yo poder estar tranquila.
+[  59.0-  65.3] Se portaron re bien en trasladarle a uno toda la información que necesitaba,
+[  65.3-  69.3] en resolver dudas y heas con todo el profesionalismo
+[  69.3-  74.3] para poderle responder a uno y la paciencia, ¿verdad?
+[  74.3-  79.3] Es una fundación que nos habla con transparencia, que no nos miente,
+[  79.3-  83.3] que nos dice las cosas como son y como van a estar.
+[  83.3-  87.3] Y así como lo dicen, ellos lo hacen.
+[  87.3-  92.3] Tengo una inmensa gratitud con todo el equipo.
+[  92.3-  98.3] Se nota que cada uno de sus integrantes ha de tener un corazón muy grande.
+[  98.3- 104.3] Muy contenta, muy feliz, porque ya empecé a caminar, aunque sea con andador.
+[ 104.3- 108.3] Estoy muy agradecida y gracias a Fundación ALMA
+[ 108.3- 114.3] que dejaron a su familia por atendernos y nos atendieron con todo el amor.
+[ 114.3- 118.3] Agradezco mucho el amor, el tiempo, la dedicación.
+[ 118.3- 123.3] Y lo único que uno puede decir con una palabra tan pequeña,
+[ 123.3- 129.3] pero tan significativa en sierra, todo nuestro sentir. Gracias.

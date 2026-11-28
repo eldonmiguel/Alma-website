@@ -1,0 +1,24 @@
+language es (0.98), 90.2s
+[   1.0-   6.0] Soy agradecida con todos los de este Centro Médico Renacer
+[   6.0-   9.0] que son unas personas muy amables.
+[   9.0-  12.0] Han sido excelentes personas, todos.
+[  12.0-  15.0] El personal es médico, enfermería,
+[  15.0-  17.0] hasta las señoras que me traen mi comida,
+[  17.0-  18.0] una gran persona también, todos.
+[  18.0-  21.0] Las enfermeras son muy atentas.
+[  21.0-  25.0] Pase buena noche, las enfermeras nos atendían muy bien
+[  25.0-  29.0] y todo fue muy claro y muy preciso, ¿verdad?
+[  29.0-  32.0] De verdad son unas personas que irradian paz.
+[  32.0-  35.0] Y dándole gracias a todos los médicos,
+[  35.0-  39.0] el cuerpo médico, enfermeras, todo el equipo.
+[  39.0-  46.0] Y así bendiga también al personal de este hospital Centro Médico Renacer.
+[  46.0-  50.0] Son muy buenas personas, las enfermeras todas son amables
+[  50.0-  52.0] y estoy muy agradecida.
+[  52.0-  57.0] El hospital en que estamos ahorita, el hospital de Renacer,
+[  57.0-  62.0] es un hospital pequeño pero increíblemente bastante moderno
+[  62.0-  66.0] con un equipo bastante adecuado para nosotros
+[  66.0-  69.0] poder hacer este tipo de cirugías.
+[  69.0-  72.0] Cuenta también con un personal de enfermeras muy capacitado,
+[  72.0-  76.0] muy profesional y no he escuchado ninguna cosa negativa
+[  76.0-  79.0] de nuestros pacientes que todos han maravillado
+[  79.0-  82.0] el cuidado tan bueno que han tenido aquí en Renacer.

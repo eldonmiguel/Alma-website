@@ -1,0 +1,16 @@
+language es (0.88), 105.5s
+[   0.0-   3.0] Mi nombre es Hugo Neri Velázquez Velázquez.
+[   3.0-   7.0] Mi nombre es Julio Ricardo Barrera Barrientos.
+[   7.0-  10.0] Mi nombre es María Yolanda Solárez Cildegalindo.
+[  10.0-  16.0] Muy agradecido con todo el equipo de trabajo, ya que son excelentes personas.
+[  16.0-  24.0] Así que le agradezco a Dios Primero y al Grupo ALMA junto con todos los médicos y todo su grupo
+[  24.0-  30.0] por su titánica experiencia y labor que están haciendo.
+[  30.0-  35.0] Pues yo le agradezco mucho a la Asociación de todo corazón.
+[  35.0-  43.0] Pues invitarlos a que se acerquen, verdad, y que puedan también tener un tratamiento
+[  43.0-  46.0] para poder solucionar sus problemas de salud.
+[  46.0-  49.0] De mi parte, lo recomiendo ampliamente.
+[  49.0-  54.0] Yo los invito a todos los que puedan venir a la Asociación ALMA
+[  54.0-  58.0] porque en mi persona yo estoy muy agradecida.
+[  58.0-  62.0] Ya que son muy excelentes en el trabajo que realizan.
+[  62.0-  66.0] Que no lo dupe. El servicio es excelente.
+[  66.0-  70.0] Les agradezco muchísimo a todos. Gracias.
