@@ -26,9 +26,6 @@ jobs:
           curl -sSfL -o voices/es_MX-claude-high.onnx $B/claude/high/es_MX-claude-high.onnx
           curl -sSfL -o voices/es_MX-claude-high.onnx.json $B/claude/high/es_MX-claude-high.onnx.json
           curl -sSfL -o import/vo/MODEL_CARD-claude.txt $B/claude/high/MODEL_CARD
-          curl -sSfL -o voices/es_MX-ald-medium.onnx $B/ald/medium/es_MX-ald-medium.onnx
-          curl -sSfL -o voices/es_MX-ald-medium.onnx.json $B/ald/medium/es_MX-ald-medium.onnx.json
-          curl -sSfL -o import/vo/MODEL_CARD-ald.txt $B/ald/medium/MODEL_CARD
       - name: Speak
         run: python .github/tts.py 2>&1 | tee import/vo/log.txt
       - name: Save results
