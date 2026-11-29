@@ -1,0 +1,594 @@
+[
+ {
+  "i": 0,
+  "start": 1.78,
+  "end": 9.78,
+  "voice": "f",
+  "piper": 7.53,
+  "kokoro": 6.85
+ },
+ {
+  "i": 1,
+  "start": 9.78,
+  "end": 14.78,
+  "voice": "f",
+  "piper": 5.5,
+  "kokoro": 5.28
+ },
+ {
+  "i": 2,
+  "start": 14.78,
+  "end": 19.78,
+  "voice": "f",
+  "piper": 5.6,
+  "kokoro": 4.25
+ },
+ {
+  "i": 3,
+  "start": 19.78,
+  "end": 29.21,
+  "voice": "f",
+  "piper": 6.68,
+  "kokoro": 5.38
+ },
+ {
+  "i": 4,
+  "start": 29.21,
+  "end": 37.21,
+  "voice": "f",
+  "piper": 5.99,
+  "kokoro": 5.15
+ },
+ {
+  "i": 5,
+  "start": 37.21,
+  "end": 44.21,
+  "voice": "f",
+  "piper": 5.93,
+  "kokoro": 5.17
+ },
+ {
+  "i": 6,
+  "start": 44.21,
+  "end": 51.21,
+  "voice": "f",
+  "piper": 4.9,
+  "kokoro": 4.42
+ },
+ {
+  "i": 7,
+  "start": 51.21,
+  "end": 58.21,
+  "voice": "f",
+  "piper": 6.21,
+  "kokoro": 5.28
+ },
+ {
+  "i": 8,
+  "start": 58.21,
+  "end": 70.21,
+  "voice": "f",
+  "piper": 6.83,
+  "kokoro": 6.35
+ },
+ {
+  "i": 9,
+  "start": 70.21,
+  "end": 83.21,
+  "voice": "f",
+  "piper": 7.65,
+  "kokoro": 6.72
+ },
+ {
+  "i": 10,
+  "start": 83.21,
+  "end": 91.21,
+  "voice": "f",
+  "piper": 6.16,
+  "kokoro": 5.78
+ },
+ {
+  "i": 11,
+  "start": 91.21,
+  "end": 98.21,
+  "voice": "f",
+  "piper": 5.69,
+  "kokoro": 4.72
+ },
+ {
+  "i": 12,
+  "start": 98.21,
+  "end": 105.21,
+  "voice": "f",
+  "piper": 6.59,
+  "kokoro": 5.9
+ },
+ {
+  "i": 13,
+  "start": 105.21,
+  "end": 111.21,
+  "voice": "f",
+  "piper": 5.2,
+  "kokoro": 4.4
+ },
+ {
+  "i": 14,
+  "start": 112.21,
+  "end": 119.21,
+  "voice": "f",
+  "piper": 5.91,
+  "kokoro": 5.17
+ },
+ {
+  "i": 15,
+  "start": 119.21,
+  "end": 124.21,
+  "voice": "f",
+  "piper": 3.11,
+  "kokoro": 3.0
+ },
+ {
+  "i": 16,
+  "start": 124.21,
+  "end": 131.21,
+  "voice": "f",
+  "piper": 6.83,
+  "kokoro": 5.53
+ },
+ {
+  "i": 17,
+  "start": 131.21,
+  "end": 139.21,
+  "voice": "f",
+  "piper": 7.51,
+  "kokoro": 7.1
+ },
+ {
+  "i": 18,
+  "start": 139.21,
+  "end": 147.21,
+  "voice": "f",
+  "piper": 8.09,
+  "kokoro": 7.05
+ },
+ {
+  "i": 19,
+  "start": 147.21,
+  "end": 153.21,
+  "voice": "f",
+  "piper": 6.75,
+  "kokoro": 6.2
+ },
+ {
+  "i": 20,
+  "start": 153.21,
+  "end": 163.21,
+  "voice": "f",
+  "piper": 9.17,
+  "kokoro": 8.32
+ },
+ {
+  "i": 21,
+  "start": 163.21,
+  "end": 168.21,
+  "voice": "f",
+  "piper": 2.35,
+  "kokoro": 2.55
+ },
+ {
+  "i": 22,
+  "start": 168.21,
+  "end": 173.21,
+  "voice": "f",
+  "piper": 4.54,
+  "kokoro": 4.6
+ },
+ {
+  "i": 23,
+  "start": 173.21,
+  "end": 184.21,
+  "voice": "f",
+  "piper": 9.59,
+  "kokoro": 8.47
+ },
+ {
+  "i": 24,
+  "start": 184.21,
+  "end": 193.21,
+  "voice": "f",
+  "piper": 5.99,
+  "kokoro": 5.95
+ },
+ {
+  "i": 25,
+  "start": 193.21,
+  "end": 196.21,
+  "voice": "f",
+  "piper": 3.4,
+  "kokoro": 3.1
+ },
+ {
+  "i": 26,
+  "start": 196.21,
+  "end": 204.21,
+  "voice": "m",
+  "piper": 8.31,
+  "kokoro": 7.53
+ },
+ {
+  "i": 27,
+  "start": 204.21,
+  "end": 208.21,
+  "voice": "m",
+  "piper": 3.52,
+  "kokoro": 3.15
+ },
+ {
+  "i": 28,
+  "start": 208.21,
+  "end": 215.21,
+  "voice": "m",
+  "piper": 4.68,
+  "kokoro": 4.17
+ },
+ {
+  "i": 29,
+  "start": 215.21,
+  "end": 222.21,
+  "voice": "m",
+  "piper": 3.66,
+  "kokoro": 3.7
+ },
+ {
+  "i": 30,
+  "start": 222.21,
+  "end": 234.21,
+  "voice": "m",
+  "piper": 8.24,
+  "kokoro": 7.85
+ },
+ {
+  "i": 31,
+  "start": 234.21,
+  "end": 240.21,
+  "voice": "m",
+  "piper": 4.84,
+  "kokoro": 4.47
+ },
+ {
+  "i": 32,
+  "start": 240.21,
+  "end": 248.21,
+  "voice": "m",
+  "piper": 6.75,
+  "kokoro": 6.03
+ },
+ {
+  "i": 33,
+  "start": 248.21,
+  "end": 250.21,
+  "voice": "m",
+  "piper": 2.57,
+  "kokoro": 2.45
+ },
+ {
+  "i": 34,
+  "start": 250.21,
+  "end": 262.21,
+  "voice": "m",
+  "piper": 10.14,
+  "kokoro": 8.62
+ },
+ {
+  "i": 35,
+  "start": 262.21,
+  "end": 273.21,
+  "voice": "m",
+  "piper": 6.76,
+  "kokoro": 5.95
+ },
+ {
+  "i": 36,
+  "start": 274.21,
+  "end": 282.21,
+  "voice": "f",
+  "piper": 6.61,
+  "kokoro": 6.25
+ },
+ {
+  "i": 37,
+  "start": 282.21,
+  "end": 294.21,
+  "voice": "f",
+  "piper": 7.69,
+  "kokoro": 6.45
+ },
+ {
+  "i": 38,
+  "start": 294.21,
+  "end": 299.21,
+  "voice": "f",
+  "piper": 4.39,
+  "kokoro": 3.73
+ },
+ {
+  "i": 39,
+  "start": 299.21,
+  "end": 305.21,
+  "voice": "f",
+  "piper": 4.02,
+  "kokoro": 3.35
+ },
+ {
+  "i": 40,
+  "start": 305.21,
+  "end": 315.21,
+  "voice": "f",
+  "piper": 5.83,
+  "kokoro": 5.38
+ },
+ {
+  "i": 41,
+  "start": 315.21,
+  "end": 332.21,
+  "voice": "f",
+  "piper": 9.76,
+  "kokoro": 9.0
+ },
+ {
+  "i": 42,
+  "start": 332.21,
+  "end": 339.21,
+  "voice": "f",
+  "piper": 5.18,
+  "kokoro": 5.0
+ },
+ {
+  "i": 43,
+  "start": 339.21,
+  "end": 341.21,
+  "voice": "f",
+  "piper": 2.1,
+  "kokoro": 2.05
+ },
+ {
+  "i": 44,
+  "start": 341.21,
+  "end": 350.21,
+  "voice": "f",
+  "piper": 7.26,
+  "kokoro": 5.6
+ },
+ {
+  "i": 45,
+  "start": 350.21,
+  "end": 363.21,
+  "voice": "f",
+  "piper": 8.48,
+  "kokoro": 6.88
+ },
+ {
+  "i": 46,
+  "start": 363.21,
+  "end": 369.21,
+  "voice": "f",
+  "piper": 7.77,
+  "kokoro": 7.22
+ },
+ {
+  "i": 47,
+  "start": 369.21,
+  "end": 375.21,
+  "voice": "m",
+  "piper": 7.65,
+  "kokoro": 6.67
+ },
+ {
+  "i": 48,
+  "start": 375.21,
+  "end": 384.21,
+  "voice": "m",
+  "piper": 7.06,
+  "kokoro": 6.9
+ },
+ {
+  "i": 49,
+  "start": 384.21,
+  "end": 389.21,
+  "voice": "m",
+  "piper": 2.68,
+  "kokoro": 2.8
+ },
+ {
+  "i": 50,
+  "start": 389.21,
+  "end": 400.21,
+  "voice": "m",
+  "piper": 8.44,
+  "kokoro": 7.88
+ },
+ {
+  "i": 51,
+  "start": 400.21,
+  "end": 407.21,
+  "voice": "m",
+  "piper": 4.27,
+  "kokoro": 4.25
+ },
+ {
+  "i": 52,
+  "start": 407.21,
+  "end": 417.21,
+  "voice": "m",
+  "piper": 5.14,
+  "kokoro": 5.15
+ },
+ {
+  "i": 53,
+  "start": 417.21,
+  "end": 422.21,
+  "voice": "m",
+  "piper": 5.38,
+  "kokoro": 4.78
+ },
+ {
+  "i": 54,
+  "start": 422.21,
+  "end": 430.21,
+  "voice": "f",
+  "piper": 7.7,
+  "kokoro": 7.03
+ },
+ {
+  "i": 55,
+  "start": 430.21,
+  "end": 434.21,
+  "voice": "m",
+  "piper": 4.71,
+  "kokoro": 3.98
+ },
+ {
+  "i": 56,
+  "start": 434.21,
+  "end": 439.21,
+  "voice": "m",
+  "piper": 4.96,
+  "kokoro": 4.4
+ },
+ {
+  "i": 57,
+  "start": 439.21,
+  "end": 445.21,
+  "voice": "m",
+  "piper": 5.61,
+  "kokoro": 5.03
+ },
+ {
+  "i": 58,
+  "start": 445.21,
+  "end": 448.21,
+  "voice": "m",
+  "piper": 2.65,
+  "kokoro": 2.85
+ },
+ {
+  "i": 59,
+  "start": 448.21,
+  "end": 455.21,
+  "voice": "m",
+  "piper": 6.92,
+  "kokoro": 6.45
+ },
+ {
+  "i": 60,
+  "start": 455.21,
+  "end": 464.21,
+  "voice": "m",
+  "piper": 7.33,
+  "kokoro": 6.65
+ },
+ {
+  "i": 61,
+  "start": 464.21,
+  "end": 471.21,
+  "voice": "m",
+  "piper": 5.34,
+  "kokoro": 4.95
+ },
+ {
+  "i": 62,
+  "start": 471.21,
+  "end": 478.21,
+  "voice": "f",
+  "piper": 6.03,
+  "kokoro": 6.05
+ },
+ {
+  "i": 63,
+  "start": 478.21,
+  "end": 486.21,
+  "voice": "m",
+  "piper": 8.7,
+  "kokoro": 7.4
+ },
+ {
+  "i": 64,
+  "start": 486.21,
+  "end": 494.21,
+  "voice": "m",
+  "piper": 6.98,
+  "kokoro": 5.9
+ },
+ {
+  "i": 65,
+  "start": 494.21,
+  "end": 497.21,
+  "voice": "m",
+  "piper": 2.72,
+  "kokoro": 3.02
+ },
+ {
+  "i": 66,
+  "start": 497.21,
+  "end": 509.21,
+  "voice": "m",
+  "piper": 10.31,
+  "kokoro": 9.6
+ },
+ {
+  "i": 67,
+  "start": 509.21,
+  "end": 522.21,
+  "voice": "m",
+  "piper": 9.0,
+  "kokoro": 8.75
+ },
+ {
+  "i": 68,
+  "start": 523.21,
+  "end": 529.21,
+  "voice": "m",
+  "piper": 8.23,
+  "kokoro": 7.25
+ },
+ {
+  "i": 69,
+  "start": 529.21,
+  "end": 540.21,
+  "voice": "m",
+  "piper": 9.04,
+  "kokoro": 8.28
+ },
+ {
+  "i": 70,
+  "start": 540.21,
+  "end": 546.21,
+  "voice": "m",
+  "piper": 3.33,
+  "kokoro": 3.33
+ },
+ {
+  "i": 71,
+  "start": 546.21,
+  "end": 554.21,
+  "voice": "m",
+  "piper": 5.45,
+  "kokoro": 5.3
+ },
+ {
+  "i": 72,
+  "start": 554.21,
+  "end": 562.21,
+  "voice": "m",
+  "piper": 6.49,
+  "kokoro": 5.65
+ },
+ {
+  "i": 73,
+  "start": 562.21,
+  "end": 574.21,
+  "voice": "m",
+  "piper": 9.36,
+  "kokoro": 8.47
+ }
+]
