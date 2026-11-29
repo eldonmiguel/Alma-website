@@ -43,6 +43,10 @@
 - Home video "What does ALMA do?" (`video/what-alma-does/`): high-quality streaming video (HLS, 1080p plus 540p for slow
   connections), played by a small script next to the video on index.html and es/index.html (Safari plays it natively;
   other browsers load hls.js from jsDelivr). The Google Drive link only shows if the video fails.
+  Video and sound are separate: `hd/` and `sd/` are picture only, `en/` is the original sound and `es/` the Spanish
+  voice-over (the original ducked under one woman's voice). `en.m3u8` is used on index.html and `es.m3u8` on es/index.html.
+  The Spanish voice is a free digital voice (Kokoro, Apache 2.0) for now; Ruth is recording the script ("Narración en
+  español: ¿Qué hace ALMA?" doc), and her recording replaces `es/` when it comes in.
 - Sponsors & donors page (`supporters.html`, `es/supporters.html`, short link /sponsors). Donor names come from
   Givebutter (2021 on); anonymous gifts are left out and amounts are never shown.
 - Volunteer Hub: separate repo `eldonmiguel/alma-volunteer-hub` (hub.aloveformissionsabroad.com).
