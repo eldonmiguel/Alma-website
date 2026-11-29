@@ -18,3 +18,6 @@
 body[data-page=honor-card] .honor-grid{padding-top:2.2rem}
 .hero.page-hero .hero-inner{padding-top:10.4rem}
 }
+/* contrast: active language pill and pink step labels */
+.lang-switch span.on{background:var(--teal-deep,#0a7374)}
+.jstep-k{color:var(--pink-deep,#c42a66)}
