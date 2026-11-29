@@ -1,0 +1,752 @@
+{
+ "piper": {
+  "wer": 0.0353,
+  "lines": [
+   {
+    "i": 0,
+    "wer": 0.0,
+    "heard": "En un mundo lleno de desafíos, hay voluntarios que cada día dedican su tiempo y su talento a cambiarle la vida a otros."
+   },
+   {
+    "i": 1,
+    "wer": 0.0,
+    "heard": "médicos, odontólogos y otros, con el propósito de ayudar a quienes más lo necesitan."
+   },
+   {
+    "i": 2,
+    "wer": 0.0,
+    "heard": "Para muchos de ellos, la medicina es más que una profesión, es un llamado."
+   },
+   {
+    "i": 3,
+    "wer": 0.062,
+    "heard": "Hola, mi nombre es Virginia Arloza, soy oftalmóloga, nací y crecí en la ciudad de Guatemala."
+   },
+   {
+    "i": 4,
+    "wer": 0.0,
+    "heard": "Después de graduarme, decidí irme a vivir a Sololá, que queda a tres horas de la capital."
+   },
+   {
+    "i": 5,
+    "wer": 0.0,
+    "heard": "Es un lugar bellísimo, con uno de los lagos más lindos del mundo y paisajes preciosos."
+   },
+   {
+    "i": 6,
+    "wer": 0.0,
+    "heard": "Pero también hay mucha pobreza. Es una de las áreas más pobres de Guatemala."
+   },
+   {
+    "i": 7,
+    "wer": 0.0,
+    "heard": "Después de unos años de trabajar aquí, vi la necesidad que tenía la gente de operarse."
+   },
+   {
+    "i": 8,
+    "wer": 0.053,
+    "heard": "Sobre todo de cataratas, empecé a ayudar por mi cuenta, pero sola no podía ayudar a tantos como Kerila."
+   },
+   {
+    "i": 9,
+    "wer": 0.045,
+    "heard": "Entonces conocí a Mike Boswell, me contó de su visión, de sus planes con Alma, y de cómo quería ayudar a Sololá."
+   },
+   {
+    "i": 10,
+    "wer": 0.0,
+    "heard": "Después de varias pláticas, vimos que teníamos la misma visión y decidimos trabajar juntos."
+   },
+   {
+    "i": 11,
+    "wer": 0.0,
+    "heard": "Ya llevamos cinco años y este año hemos podido ayudar a más y más personas."
+   },
+   {
+    "i": 12,
+    "wer": 0.353,
+    "heard": "En los últimos años hemos hecho entre 45 y 55 cirugías de cataratas."
+   },
+   {
+    "i": 13,
+    "wer": 0.0,
+    "heard": "Estamos muy contentos de ayudar a estas personas y de cambiarles la vida."
+   },
+   {
+    "i": 14,
+    "wer": 0.0,
+    "heard": "Quiero seguir trabajando aquí. Me alegra mucho ser parte de este equipo, ser parte de ALMA."
+   },
+   {
+    "i": 15,
+    "wer": 0.0,
+    "heard": "Y esperamos hacer cada vez más con los años."
+   },
+   {
+    "i": 16,
+    "wer": 0.0,
+    "heard": "Si usted también quiere ser parte de esto, con mucho gusto lo recibimos en nuestro equipo.  Gracias."
+   },
+   {
+    "i": 17,
+    "wer": 0.0,
+    "heard": "La pasión por salvar vidas va más allá de la medicina. Está en el corazón de nuestros voluntarios, jóvenes y mayores."
+   },
+   {
+    "i": 18,
+    "wer": 0.143,
+    "heard": "Hola, me llamo Saraya Olsen, tengo 16 años y en junio pasado tuve la oportunidad de ir con Alma Guatemala."
+   },
+   {
+    "i": 19,
+    "wer": 0.0,
+    "heard": "El viaje me marcó mucho, y una de las cosas que más me gustó aprender fue la belleza de la conexión humana."
+   },
+   {
+    "i": 20,
+    "wer": 0.0,
+    "heard": "Aun con la barrera del idioma, es hermoso conocer a la gente, el amor, el cariño y la alegría de las personas de allá me impactaron muchísimo."
+   },
+   {
+    "i": 21,
+    "wer": 0.0,
+    "heard": "Y la ayuda que se lleva es increíble."
+   },
+   {
+    "i": 22,
+    "wer": 0.0,
+    "heard": "Hay muchos profesionales médicos talentosos que van simplemente a ayudar."
+   },
+   {
+    "i": 23,
+    "wer": 0.0,
+    "heard": "Si tuviera que dar una razón para apoyar a Alma, sería darles a jóvenes como yo y a otros la oportunidad de ir a querer a esta gente tan linda."
+   },
+   {
+    "i": 24,
+    "wer": 0.0,
+    "heard": "de conocer su cultura, abrazarlos y quererlos por quienes son, simplemente porque son increíbles."
+   },
+   {
+    "i": 25,
+    "wer": 0.0,
+    "heard": "La esperanza renace en cada gesto de empatía."
+   },
+   {
+    "i": 26,
+    "wer": 0.318,
+    "heard": "Soy el Dr. Marcus Torrenson, cirujano general, juila la Jornada Médica de Alma en Guatemala en junio de 2023."
+   },
+   {
+    "i": 27,
+    "wer": 0.0,
+    "heard": "Esta experiencia me cambió la vida, fue maravillosa."
+   },
+   {
+    "i": 28,
+    "wer": 0.0,
+    "heard": "Creo que lo más valioso para mí fue poder ir a la jornada con mi familia."
+   },
+   {
+    "i": 29,
+    "wer": 0.0,
+    "heard": "Vivirlo todos juntos fue algo maravilloso para nosotros."
+   },
+   {
+    "i": 30,
+    "wer": 0.0,
+    "heard": "Aprendimos a valorar cosas que quizás damos por sentadas aquí en Estados Unidos y que en otras partes del mundo mucha gente no tiene."
+   },
+   {
+    "i": 31,
+    "wer": 0.0,
+    "heard": "Lo que más voy a recordar es lo agradecida que estaba la gente de Guatemala."
+   },
+   {
+    "i": 32,
+    "wer": 0.235,
+    "heard": "Nos recibieron con los brazos abiertos, con mucho cariño, y agradecidas en todo lo que así damos por ellos."
+   },
+   {
+    "i": 33,
+    "wer": 0.0,
+    "heard": "Hay muchas razones para apoyar a Alma."
+   },
+   {
+    "i": 34,
+    "wer": 0.037,
+    "heard": "La principal es darle a más personas la misma oportunidad que tuvimos mi familia y yo del ir a ayudar a tanta gente en una jornada médica."
+   },
+   {
+    "i": 35,
+    "wer": 0.0,
+    "heard": "En resumen, lo más importante es que más personas puedan ir a jornadas como la que vivimos nosotros."
+   },
+   {
+    "i": 36,
+    "wer": 0.0,
+    "heard": "La satisfacción del trabajo bien hecho no se mide en aplausos, sino en lo que queda en la vida de quienes ayudaron."
+   },
+   {
+    "i": 37,
+    "wer": 0.261,
+    "heard": "Hola, soy Mara Icar, fui a la jornada de A Love for Missons Abroad en junio de 2024, y me encantó."
+   },
+   {
+    "i": 38,
+    "wer": 0.0,
+    "heard": "Viajé a Guatemala con alma para pintar un mural en la escuela."
+   },
+   {
+    "i": 39,
+    "wer": 0.0,
+    "heard": "Pinte el ave nacional de Guatemala, el hermoso Quetzal."
+   },
+   {
+    "i": 40,
+    "wer": 0.0,
+    "heard": "Y aprendí lo que el quetzal significa para Guatemala, luz y paz, eso me llegó al corazón."
+   },
+   {
+    "i": 41,
+    "wer": 0.033,
+    "heard": "Ir a Guatemala me cambió la vida. Ver un país que tiene poco de lo que nosotros tenemos, y regresar notando la abundancia que nos flodea, me llenó de gratitud."
+   },
+   {
+    "i": 42,
+    "wer": 0.0,
+    "heard": "Todo lo que llevamos a la comunidad lo recibieron con mucho amor y agradecimiento."
+   },
+   {
+    "i": 43,
+    "wer": 0.0,
+    "heard": "Era como un círculo hermoso."
+   },
+   {
+    "i": 44,
+    "wer": 0.0,
+    "heard": "La gente, en la calle, que lo mira a uno a los ojos, y, ese calor humano, fue de lo que más me gustó."
+   },
+   {
+    "i": 45,
+    "wer": 0.0,
+    "heard": "Apoyar a Alma es la oportunidad de ir a dar amor, de darle a la gente de Guatemala y recibir el mismo amor de vuelta."
+   },
+   {
+    "i": 46,
+    "wer": 0.0,
+    "heard": "La verdadera alegría nace de encontrar propósito en el servicio, de levantar a las familias y de impulsar a nuestros jóvenes."
+   },
+   {
+    "i": 47,
+    "wer": 0.0,
+    "heard": "Hola, me llamo Jacob Sarkis, fui uno de los voluntarios jóvenes que tuvo la suerte de ir a la jornada de junio."
+   },
+   {
+    "i": 48,
+    "wer": 0.045,
+    "heard": "Me dio otra perspectiva sobre la alegría y del amor por la vida que tiene la gente maravillosa de Guatemala que conocimos."
+   },
+   {
+    "i": 49,
+    "wer": 0.0,
+    "heard": "Y me recordó vivir con esa misma alegría."
+   },
+   {
+    "i": 50,
+    "wer": 0.0,
+    "heard": "La parte de la comunidad, ya sea llevar comida a familias de escasos recursos o ayudar en la escuela y ver las sonrisas de los niños,"
+   },
+   {
+    "i": 51,
+    "wer": 0.0,
+    "heard": "Les trajo mucha alegría y les dio una ayuda que necesitaban mucho."
+   },
+   {
+    "i": 52,
+    "wer": 0.0,
+    "heard": "Nada se compara con ver las sonrisas en sus caras mientras ayudábamos a la gente."
+   },
+   {
+    "i": 53,
+    "wer": 0.0,
+    "heard": "Al final, todo se trata de las personas, de la gente increíble a la que uno ayuda."
+   },
+   {
+    "i": 54,
+    "wer": 0.0,
+    "heard": "El verdadero poder de la medicina está en la compasión y el amor por los demás, porque ayudar a una vida es salvar al mundo."
+   },
+   {
+    "i": 55,
+    "wer": 0.364,
+    "heard": "Hola, soy Jonathan King, cirujano ortopedista en Cordalen, Idao."
+   },
+   {
+    "i": 56,
+    "wer": 0.0,
+    "heard": "Alma me cambió la vida. Me ayudó a volver a poner en orden lo que importa."
+   },
+   {
+    "i": 57,
+    "wer": 0.0,
+    "heard": "Salir de mi vida tan ocupada y enfocarme en ayudar a la gente ha sido muy poderoso."
+   },
+   {
+    "i": 58,
+    "wer": 0.0,
+    "heard": "¿Cómo hemos ayudado a la gente de Guatemala?"
+   },
+   {
+    "i": 59,
+    "wer": 0.0,
+    "heard": "Es una cultura de trabajo físico.  Les hemos ayudado a volver a trabajar y a dejar atrás el dolor crónico."
+   },
+   {
+    "i": 60,
+    "wer": 0.0,
+    "heard": "También hemos trabajado con cirujanos guatemaltecos, enseñándoles técnicas nuevas que han llevado a su práctica."
+   },
+   {
+    "i": 61,
+    "wer": 0.0,
+    "heard": "Al apoyar a Alma, usted recibe más de lo que da. Es increíblemente poderoso."
+   },
+   {
+    "i": 62,
+    "wer": 0.0,
+    "heard": "Gracias a donaciones generosas, Alma puede seguir ayudando a la gente de Guatemala por generaciones."
+   },
+   {
+    "i": 63,
+    "wer": 0.15,
+    "heard": "Hola, me llamo Mike Doswald, soy presidente del ALMA y de enfermero anestesista.  Aquí, en Guatemala, me conocen como Don Miguel."
+   },
+   {
+    "i": 64,
+    "wer": 0.0,
+    "heard": "Alma, es muy especial para mí. Este es el segundo día de nuestra jornada médica aquí en Guatemala."
+   },
+   {
+    "i": 65,
+    "wer": 0.0,
+    "heard": "Estamos trabajando en la ciudad de Guatemala."
+   },
+   {
+    "i": 66,
+    "wer": 0.037,
+    "heard": "Uno de mis objetivos principales con DALMA es involucrar a los profesionales médicos de Guatemala, en especial a la doctora Vicky Loza y al doctor Julio Estrada."
+   },
+   {
+    "i": 67,
+    "wer": 0.04,
+    "heard": "En esta jornada trabajamos con el Dr. Errol Méndez, ortopedista de la Selección Nacional de Fútbol de Guatemala, que acaba de jugar en Costa Rica."
+   },
+   {
+    "i": 68,
+    "wer": 0.0,
+    "heard": "Hasta ahora la jornada ha sido excelente. Gracias a todos por estar aquí esta noche. No podríamos hacer esto sin ustedes."
+   },
+   {
+    "i": 69,
+    "wer": 0.042,
+    "heard": "Las donaciones, las palabras de ánimo y las foras de voluntariado que tantas personas han dado me llenan de humildad y estoy muy agradecido."
+   },
+   {
+    "i": 70,
+    "wer": 0.0,
+    "heard": "Hoy llegó una paciente que viajó seis horas para vernos."
+   },
+   {
+    "i": 71,
+    "wer": 0.176,
+    "heard": "En el Hospital Nacional le dijeron que sí la podían operar, pero dentro de meses o  hasta el año."
+   },
+   {
+    "i": 72,
+    "wer": 0.0,
+    "heard": "Como vivía con tanto dolor, se comunicó con Alma, y en cuestión de minutos pudimos atenderla."
+   },
+   {
+    "i": 73,
+    "wer": 0.0,
+    "heard": "Para mí es una experiencia que me llena de humildad.  Otra vez, gracias por todo su apoyo.  Que pasen buenas noches y gracias por todo lo que hacen."
+   }
+  ]
+ },
+ "kokoro": {
+  "wer": 0.0181,
+  "lines": [
+   {
+    "i": 0,
+    "wer": 0.0,
+    "heard": "En un mundo lleno de desafíos, hay voluntarios que cada día dedican su tiempo y su talento a cambiarle la vida a otros."
+   },
+   {
+    "i": 1,
+    "wer": 0.0,
+    "heard": "médicos, odontólogos y otros, con el propósito de ayudar a quienes más lo necesitan."
+   },
+   {
+    "i": 2,
+    "wer": 0.0,
+    "heard": "Para muchos de ellos, la medicina es más que una profesión, es un llamado."
+   },
+   {
+    "i": 3,
+    "wer": 0.0,
+    "heard": "Hola, mi nombre es Virginia Loza, soy oftalmóloga, nací y crecí en la ciudad de Guatemala."
+   },
+   {
+    "i": 4,
+    "wer": 0.0,
+    "heard": "Después de graduarme, decidí irme a vivir a Sololá, que queda a tres horas de la capital."
+   },
+   {
+    "i": 5,
+    "wer": 0.0,
+    "heard": "Es un lugar bellísimo, con uno de los lagos más lindos del mundo y paisajes preciosos."
+   },
+   {
+    "i": 6,
+    "wer": 0.0,
+    "heard": "Pero también hay mucha pobreza, es una de las áreas más pobres de Guatemala."
+   },
+   {
+    "i": 7,
+    "wer": 0.0,
+    "heard": "Después de unos años de trabajar aquí, vi la necesidad que tenía la gente de operarse."
+   },
+   {
+    "i": 8,
+    "wer": 0.0,
+    "heard": "Sobre todo de cataratas, empecé a ayudar por mi cuenta, pero sola no podía ayudar a tantos como quería."
+   },
+   {
+    "i": 9,
+    "wer": 0.0,
+    "heard": "Entonces conocí a Mike Oswald. Me contó de su visión, de sus planes con Alma y de cómo quería ayudar a Sololá."
+   },
+   {
+    "i": 10,
+    "wer": 0.0,
+    "heard": "Después de varias pláticas, vimos que teníamos la misma visión y decidimos trabajar juntos."
+   },
+   {
+    "i": 11,
+    "wer": 0.0,
+    "heard": "Ya llevamos cinco años y este año hemos podido ayudar a más y más personas."
+   },
+   {
+    "i": 12,
+    "wer": 0.294,
+    "heard": "En los últimos años hemos hecho entre 45 y 50 y 5 cirugías de cataratas."
+   },
+   {
+    "i": 13,
+    "wer": 0.0,
+    "heard": "Estamos muy contentos de ayudar a estas personas y de cambiarles la vida."
+   },
+   {
+    "i": 14,
+    "wer": 0.0,
+    "heard": "Quiero seguir trabajando aquí. Me alegra mucho ser parte de este equipo, ser parte de ALMA."
+   },
+   {
+    "i": 15,
+    "wer": 0.0,
+    "heard": "Y esperamos hacer cada vez más con los años."
+   },
+   {
+    "i": 16,
+    "wer": 0.0,
+    "heard": "Si usted también quiere ser parte de esto, con mucho gusto lo recibimos en nuestro equipo. Gracias."
+   },
+   {
+    "i": 17,
+    "wer": 0.0,
+    "heard": "La pasión por salvar vidas va más allá de la medicina. Está en el corazón de nuestros voluntarios, jóvenes y mayores."
+   },
+   {
+    "i": 18,
+    "wer": 0.095,
+    "heard": "Hola, me llamo Saraya Olsen. Tengo 16 años y en junio pasado tuve la oportunidad de ir con Alma a Guatemala."
+   },
+   {
+    "i": 19,
+    "wer": 0.0,
+    "heard": "El viaje me marcó mucho y una de las cosas que más me gustó aprender fue la belleza de la conexión humana."
+   },
+   {
+    "i": 20,
+    "wer": 0.0,
+    "heard": "Aun con la barrera del idioma, es hermoso conocer a la gente. El amor, el cariño y la alegría de las personas de allá me impactaron muchísimo."
+   },
+   {
+    "i": 21,
+    "wer": 0.0,
+    "heard": "Y la ayuda que se lleva es increíble."
+   },
+   {
+    "i": 22,
+    "wer": 0.0,
+    "heard": "Hay muchos profesionales médicos talentosos que van simplemente a ayudar."
+   },
+   {
+    "i": 23,
+    "wer": 0.0,
+    "heard": "Si tuviera que dar una razón para apoyar a Alma, sería darles a jóvenes como yo y a otros la oportunidad de ir a querer a esta gente tan linda."
+   },
+   {
+    "i": 24,
+    "wer": 0.0,
+    "heard": "De conocer su cultura, abrazarlos y quererlos por quienes son, simplemente porque son increíbles."
+   },
+   {
+    "i": 25,
+    "wer": 0.0,
+    "heard": "La esperanza renace en cada gesto de empatía."
+   },
+   {
+    "i": 26,
+    "wer": 0.182,
+    "heard": "Soy el Dr. Marcus Torgenson, cirujano general.  Fui a la Jornada Médica de Alma en Guatemala en junio de 2023."
+   },
+   {
+    "i": 27,
+    "wer": 0.0,
+    "heard": "Esta experiencia me cambió la vida, fue maravillosa."
+   },
+   {
+    "i": 28,
+    "wer": 0.0,
+    "heard": "Creo que lo más valioso para mí fue poder ir a la jornada con mi familia."
+   },
+   {
+    "i": 29,
+    "wer": 0.0,
+    "heard": "Vivirlo todos juntos fue algo maravilloso para nosotros."
+   },
+   {
+    "i": 30,
+    "wer": 0.0,
+    "heard": "Aprendimos a valorar cosas que quizás damos por sentadas aquí en Estados Unidos y que en otras partes del mundo mucha gente no tiene."
+   },
+   {
+    "i": 31,
+    "wer": 0.0,
+    "heard": "Lo que más voy a recordar es lo agradecida que estaba la gente de Guatemala."
+   },
+   {
+    "i": 32,
+    "wer": 0.0,
+    "heard": "Nos recibieron con los brazos abiertos, con mucho cariño, y agradecían todo lo que hacíamos por ellos."
+   },
+   {
+    "i": 33,
+    "wer": 0.0,
+    "heard": "Hay muchas razones para apoyar a Alma."
+   },
+   {
+    "i": 34,
+    "wer": 0.0,
+    "heard": "La principal es darle a más personas la misma oportunidad que tuvimos mi familia y yo de ir a ayudar a tanta gente en una jornada médica."
+   },
+   {
+    "i": 35,
+    "wer": 0.0,
+    "heard": "En resumen, lo más importante es que más personas puedan ir a jornadas como la que vivimos nosotros."
+   },
+   {
+    "i": 36,
+    "wer": 0.0,
+    "heard": "La satisfacción del trabajo bien hecho no se mide en aplausos, sino en lo que queda en la vida de quienes ayudaron."
+   },
+   {
+    "i": 37,
+    "wer": 0.304,
+    "heard": "Hola, soy Mariah Carr. Fui a la jornada de A Love for Missons a Broad en junio de 2024 y me encantó."
+   },
+   {
+    "i": 38,
+    "wer": 0.0,
+    "heard": "Viajé a Guatemala con Alma para pintar un mural en la escuela."
+   },
+   {
+    "i": 39,
+    "wer": 0.0,
+    "heard": "Pinté el ave nacional de Guatemala, el hermoso Quetzal."
+   },
+   {
+    "i": 40,
+    "wer": 0.0,
+    "heard": "Y aprendí lo que el Quetzal significa para Guatemala, luz y paz. Eso me llegó al corazón."
+   },
+   {
+    "i": 41,
+    "wer": 0.0,
+    "heard": "Ir a Guatemala me cambió la vida. Ver un país que tiene poco de lo que nosotros tenemos y regresar notando la abundancia que nos rodea me llenó de gratitud."
+   },
+   {
+    "i": 42,
+    "wer": 0.0,
+    "heard": "Todo lo que llevamos a la comunidad lo recibieron con mucho amor y agradecimiento."
+   },
+   {
+    "i": 43,
+    "wer": 0.0,
+    "heard": "Era como un círculo hermoso."
+   },
+   {
+    "i": 44,
+    "wer": 0.0,
+    "heard": "La gente en la calle que lo mira a uno a los ojos, y ese calor humano fue de lo que más me gustó."
+   },
+   {
+    "i": 45,
+    "wer": 0.0,
+    "heard": "Apoyar a Alma es la oportunidad de ir a dar amor, de darle a la gente de Guatemala y recibir el mismo amor de vuelta."
+   },
+   {
+    "i": 46,
+    "wer": 0.0,
+    "heard": "La verdadera alegría nace de encontrar propósito en el servicio, de levantar a las familias y de impulsar a nuestros jóvenes."
+   },
+   {
+    "i": 47,
+    "wer": 0.0,
+    "heard": "Hola, me llamo Jacob Sarkis, fui uno de los voluntarios jóvenes que tuvo la suerte de ir a la jornada de junio."
+   },
+   {
+    "i": 48,
+    "wer": 0.0,
+    "heard": "Me dio otra perspectiva sobre la alegría y el amor por la vida que tiene la gente maravillosa de Guatemala que conocimos."
+   },
+   {
+    "i": 49,
+    "wer": 0.0,
+    "heard": "Y me recordó vivir con esa misma alegría."
+   },
+   {
+    "i": 50,
+    "wer": 0.0,
+    "heard": "La parte de la comunidad, ya sea llevar comida a familias de escasos recursos o ayudar en la escuela y ver las sonrisas de los niños."
+   },
+   {
+    "i": 51,
+    "wer": 0.0,
+    "heard": "Les trajo mucha alegría y les dio una ayuda que necesitaban mucho."
+   },
+   {
+    "i": 52,
+    "wer": 0.0,
+    "heard": "Nada se compara con ver las sonrisas en sus caras mientras ayudábamos a la gente."
+   },
+   {
+    "i": 53,
+    "wer": 0.0,
+    "heard": "Al final, todo se trata de las personas, de la gente increíble a la que uno ayuda."
+   },
+   {
+    "i": 54,
+    "wer": 0.0,
+    "heard": "El verdadero poder de la medicina está en la compasión y el amor por los demás, porque ayudar a una vida es salvar al mundo."
+   },
+   {
+    "i": 55,
+    "wer": 0.364,
+    "heard": "Hola, soy Jonathan King, cirujano ortopedista en Cordalen, Hidao."
+   },
+   {
+    "i": 56,
+    "wer": 0.0,
+    "heard": "Alma me cambió la vida, me ayudó a volver a poner en orden lo que importa."
+   },
+   {
+    "i": 57,
+    "wer": 0.0,
+    "heard": "Salir de mi vida tan ocupada y enfocarme en ayudar a la gente ha sido muy poderoso."
+   },
+   {
+    "i": 58,
+    "wer": 0.0,
+    "heard": "¿Cómo hemos ayudado a la gente de Guatemala?"
+   },
+   {
+    "i": 59,
+    "wer": 0.0,
+    "heard": "Es una cultura de trabajo físico.  Les hemos ayudado a volver a trabajar y a dejar atrás el dolor crónico."
+   },
+   {
+    "i": 60,
+    "wer": 0.0,
+    "heard": "También hemos trabajado con cirujanos guatemaltecos enseñándoles técnicas nuevas que han llevado a su práctica."
+   },
+   {
+    "i": 61,
+    "wer": 0.0,
+    "heard": "Al apoyar a Alma, usted recibe más de lo que da. Es increíblemente poderoso."
+   },
+   {
+    "i": 62,
+    "wer": 0.0,
+    "heard": "Gracias a donaciones generosas, Alma puede seguir ayudando a la gente de Guatemala por generaciones."
+   },
+   {
+    "i": 63,
+    "wer": 0.0,
+    "heard": "Hola, me llamo Mike Oswald. Soy presidente de ALMA y enfermero anestesista. Aquí en Guatemala me conocen como Don Miguel."
+   },
+   {
+    "i": 64,
+    "wer": 0.0,
+    "heard": "Alma es muy especial para mí. Este es el segundo día de nuestra jornada médica aquí en Guatemala."
+   },
+   {
+    "i": 65,
+    "wer": 0.0,
+    "heard": "Estamos trabajando en la ciudad de Guatemala."
+   },
+   {
+    "i": 66,
+    "wer": 0.0,
+    "heard": "Uno de mis objetivos principales con ALMA es involucrar a los profesionales médicos de Guatemala, en especial a la doctora Vicky Loza y al doctor Julio Estrada."
+   },
+   {
+    "i": 67,
+    "wer": 0.04,
+    "heard": "En esta jornada trabajamos con el Dr. Errol Méndez,  ortopedista de la Selección Nacional de Fútbol de Guatemala,  que acaba de jugar en Costa Rica."
+   },
+   {
+    "i": 68,
+    "wer": 0.0,
+    "heard": "Hasta ahora la jornada ha sido excelente. Gracias a todos por estar aquí esta noche. No podríamos hacer esto sin ustedes."
+   },
+   {
+    "i": 69,
+    "wer": 0.0,
+    "heard": "Las donaciones, las palabras de ánimo y las horas de voluntariado que tantas personas han dado me llenan de humildad y estoy muy agradecido."
+   },
+   {
+    "i": 70,
+    "wer": 0.0,
+    "heard": "Hoy llegó una paciente que viajó seis horas para vernos."
+   },
+   {
+    "i": 71,
+    "wer": 0.0,
+    "heard": "En el Hospital Nacional le dijeron que sí la podían operar, pero dentro de meses o años."
+   },
+   {
+    "i": 72,
+    "wer": 0.0,
+    "heard": "Como vivía con tanto dolor, se comunicó con Alma y en cuestión de minutos pudimos atenderla."
+   },
+   {
+    "i": 73,
+    "wer": 0.0,
+    "heard": "Para mí es una experiencia que me llena de humildad.  Otra vez, gracias por todo su apoyo.  Que pasen buenas noches y gracias por todo lo que hacen."
+   }
+  ]
+ }
+}
