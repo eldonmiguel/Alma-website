@@ -1,4 +1,4 @@
-name: One-off Spanish digital voice
+name: One-off Spanish voice check
 on:
   push:
     branches: [video-import]
@@ -17,8 +17,8 @@ jobs:
       - name: Tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng >/dev/null
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q piper-tts kokoro soundfile numpy
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q faster-whisper numpy
       - name: Voices
         run: |
           mkdir -p voices import/vo
@@ -26,13 +26,13 @@ jobs:
           curl -sSfL -o voices/es_MX-claude-high.onnx $B/claude/high/es_MX-claude-high.onnx
           curl -sSfL -o voices/es_MX-claude-high.onnx.json $B/claude/high/es_MX-claude-high.onnx.json
           curl -sSfL -o import/vo/MODEL_CARD-claude.txt $B/claude/high/MODEL_CARD
-      - name: Speak
-        run: python .github/tts.py 2>&1 | tee import/vo/log.txt
+      - name: Listen
+        run: python .github/asr.py 2>&1 | tee import/vo/asr-log.txt
       - name: Save results
         if: always()
         run: |
           git config user.name "alma-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add import/vo
-          git commit -q -m "Spanish digital voice" || echo "nothing to commit"
+          git commit -q -m "Spanish voice check" || echo "nothing to commit"
           git push
