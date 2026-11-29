@@ -17,10 +17,7 @@ jobs:
       - name: Tools
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && ffmpeg -version | head -1
       - name: Download and encode
-        run: mkdir -p import && bash .github/import.sh 2>&1 | tee -a import/log.txt
-      - name: Transcribe
-        continue-on-error: true
-        run: pip install -q faster-whisper && python .github/transcribe.py 2>&1 | tee -a import/log.txt
+        run: mkdir -p import && bash .github/import.sh 2>&1 | tee import/log-wad.txt
       - name: Save results
         if: always()
         run: |
