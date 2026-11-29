@@ -1,4 +1,4 @@
-name: Import 2026 videos (one-off)
+name: One-off Spanish digital voice
 on:
   push:
     branches: [video-import]
@@ -6,23 +6,36 @@ on:
 permissions:
   contents: write
 jobs:
-  import:
+  voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Tools
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && ffmpeg -version | head -1
-      - name: Download and encode
-        run: mkdir -p import && bash .github/import.sh 2>&1 | tee import/log-wad.txt
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng >/dev/null
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q piper-tts kokoro soundfile numpy
+      - name: Voices
+        run: |
+          mkdir -p voices import/vo
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX
+          curl -sSfL -o voices/es_MX-claude-high.onnx $B/claude/high/es_MX-claude-high.onnx
+          curl -sSfL -o voices/es_MX-claude-high.onnx.json $B/claude/high/es_MX-claude-high.onnx.json
+          curl -sSfL -o import/vo/MODEL_CARD-claude.txt $B/claude/high/MODEL_CARD
+          curl -sSfL -o voices/es_MX-ald-medium.onnx $B/ald/medium/es_MX-ald-medium.onnx
+          curl -sSfL -o voices/es_MX-ald-medium.onnx.json $B/ald/medium/es_MX-ald-medium.onnx.json
+          curl -sSfL -o import/vo/MODEL_CARD-ald.txt $B/ald/medium/MODEL_CARD
+      - name: Speak
+        run: python .github/tts.py 2>&1 | tee import/vo/log.txt
       - name: Save results
         if: always()
         run: |
           git config user.name "alma-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add import
-          git commit -q -m "Imported 2026 videos" || echo "nothing to commit"
+          git add import/vo
+          git commit -q -m "Spanish digital voice" || echo "nothing to commit"
           git push
