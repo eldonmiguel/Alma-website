@@ -39,6 +39,9 @@
   The volunteers' film is in English, so `join-the-team.es.vtt` adds Spanish subtitles on the Spanish page. Each quote's
   "Hear" button jumps to that moment (`data-film` = film number from 0, `data-t` = seconds). English quotes are the
   films' own English subtitles, and Spanish quotes are the patients' exact words.
+- Home video "What does ALMA do?" (`video/what-alma-does/`): high-quality streaming video (HLS, 1080p plus 540p for slow
+  connections), played by a small script next to the video on index.html and es/index.html (Safari plays it natively;
+  other browsers load hls.js from jsDelivr). The Google Drive link only shows if the video fails.
 - Sponsors & donors page (`supporters.html`, `es/supporters.html`, short link /sponsors). Donor names come from
   Givebutter (2021 on); anonymous gifts are left out and amounts are never shown.
 - Volunteer Hub: separate repo `eldonmiguel/alma-volunteer-hub` (hub.aloveformissionsabroad.com).
