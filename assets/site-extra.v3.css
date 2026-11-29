@@ -1,0 +1,56 @@
+/* Small additions to the site styles (new file name instead of editing the fingerprinted about.*.css) */
+.give-txt{display:none}
+@media(max-width:820px){
+.give-ctl-in{flex-wrap:wrap;row-gap:.28rem;column-gap:.6rem}
+.give-msg{flex:1 1 100%;justify-content:center}
+.give-msg>span{justify-content:center}
+.give-txt{display:inline-flex;align-items:center;gap:.45rem;flex:1 1 auto;min-width:0;color:#0b2540;font:700 .8rem/1.2 var(--body);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.give-txt b{flex:none;background:#0b2540;color:var(--sun,#f6b544);border-radius:999px;padding:.18rem .5rem;font-weight:800;text-decoration:none}
+.give-txt:focus-visible{outline:3px solid #0b2540;outline-offset:2px;border-radius:6px}
+}
+/* /join: heading over the steps after sign-up */
+.join-next-h{margin:1.2rem 0 .45rem;font-weight:800;color:var(--fg,#0f2a33)}
+/* phones: the giving strip has two rows, so leave a little more room under the header */
+@media(max-width:820px){
+.plain-top{padding-top:calc(clamp(8.5rem,7rem + 4vw,11rem) + 2rem)}
+.hub-gate{padding-top:calc(clamp(7.5rem,14vw,10rem) + 2.4rem)}
+.gs-thanks .wrap{padding-top:2.4rem}
+body[data-page=honor-card] .honor-grid{padding-top:2.2rem}
+.hero.page-hero .hero-inner{padding-top:10.4rem}
+}
+/* contrast: active language pill and pink step labels */
+.lang-switch span.on{background:var(--teal-deep,#0a7374)}
+.jstep-k{color:var(--pink-deep,#c42a66)}
+/* Home volunteer band: 2027 trips (live from the Hub) beside the ALMA reel */
+.vol-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.vol-main{min-width:0}
+.vol-main .vol-ctas{margin-top:.4rem}
+.vol-reel{width:100%;max-width:300px;justify-self:end}
+.tm-h{margin:0 0 .65rem;font:700 .9rem/1.35 var(--body);color:#9fe3df}
+.tm-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.tm-list a{display:grid;grid-template-columns:6.6rem minmax(0,1fr) auto;align-items:center;gap:1rem;padding:.85rem 1.05rem;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;transition:background .2s,border-color .2s}
+.tm-list a:hover,.tm-list a:focus-visible{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.32)}
+.tm-d{font:800 1.02rem/1.15 var(--display,Montserrat),Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#fff}
+.tm-x b{display:block;font-weight:700;font-size:1rem;line-height:1.3}
+.tm-x small{display:block;margin-top:.2rem;color:#c3e6e4;font-size:.86rem;line-height:1.4}
+.tm-list svg{width:18px;height:18px;opacity:.75}
+.vol-student{margin:.1rem 0 0}
+.vol-student a{color:#bfe9e6;font-weight:600;text-underline-offset:3px}
+@media(max-width:900px){.vol-grid{grid-template-columns:1fr}.vol-reel{justify-self:center;max-width:280px}}
+@media(max-width:520px){.tm-list a{grid-template-columns:minmax(0,1fr) auto;gap:.25rem .8rem}.tm-d{grid-column:1/-1}.tm-list svg{grid-row:2;grid-column:2}}
+/* FAQs on Give and Volunteers */
+.faq-sec{padding:clamp(3.5rem,8vw,6rem) 0}
+.faq-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(1.5rem,4vw,4rem);align-items:start}
+.faq-list{display:grid;gap:.65rem}
+.faq-list details{border:1px solid #d6e7e7;border-radius:16px;background:#fff;padding:0 1.25rem;transition:border-color .2s,box-shadow .2s}
+.faq-list details[open]{border-color:var(--teal,#07B2AF);box-shadow:0 10px 30px -18px rgba(10,115,116,.45)}
+.faq-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.05rem 0;font:700 1.04rem/1.35 var(--body);color:#0b2540}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--teal-deep,#0a7374);border-bottom:2.5px solid var(--teal-deep,#0a7374);margin-top:-6px;transform:rotate(45deg);transition:transform .2s,margin .2s}
+.faq-list details[open] summary::after{margin-top:6px;transform:rotate(-135deg)}
+.faq-list summary:focus-visible{outline:3px solid var(--teal,#07B2AF);outline-offset:4px;border-radius:8px}
+.faq-list details p{margin:0 0 1.15rem;max-width:68ch;color:#3f5560;line-height:1.65}
+.faq-list a{color:var(--teal-deep,#0a7374);font-weight:600;text-underline-offset:3px}
+@media(max-width:820px){.faq-in{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.faq-list summary::after,.faq-list details,.tm-list a{transition:none}}
+.tease-more{margin:.2rem 0 0}.tease-more a{color:#fff;font-weight:700;text-underline-offset:3px}
