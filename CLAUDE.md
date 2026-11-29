@@ -78,4 +78,6 @@
 ## Brand and facts
 - Turquoise #07B2AF is the main color, with pink #E74280 as the accent. Don't use navy in new materials.
 - ALMA was founded by Mike Oswald and Dra. Vicky Loza. A Love For Missions Abroad Inc., 501(c)(3), EIN 83-2378971.
-- Givebutter: general giving is make-a-donation-to-alma-m5gr1b; mission fees are mission-fee-donation-rbzuc5.
+- Givebutter: general giving is make-a-donation-to-alma-m5gr1b. "Mission fee donation" (mission-fee-donation-rbzuc5) is only
+  where volunteers pay their own mission fee (the Hub counts it), so never send donors there. Donors who want to help a volunteer
+  use the "Volunteer Sponsorship Program" (XMqoai); the "Mission Sponsorship Program" is 9hdpBj.
