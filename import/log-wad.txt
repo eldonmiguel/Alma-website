@@ -1,17 +1,7 @@
-=========== v1 renacer
-download 200 367786616
--rw-r--r-- 1 runner runner 43718787 Nov 29 02:19 import/1080/renacer.mp4
-=========== v2 come-to-alma
-download 200 349862272
--rw-r--r-- 1 runner runner 39465071 Nov 29 02:21 import/1080/come-to-alma.mp4
-=========== v3 first-time
-download 200 612358701
--rw-r--r-- 1 runner runner 71041483 Nov 29 02:26 import/1080/first-time.mp4
-=========== v4 walking-again
-download 200 491218426
--rw-r--r-- 1 runner runner 57566986 Nov 29 02:29 import/1080/walking-again.mp4
--rw-r--r-- 1 runner runner 5668966 Nov 29 02:30 import/1080/teaser.mp4
-=========== v5 join-the-team
-download 200 338907077
--rw-r--r-- 1 runner runner 37999270 Nov 29 02:32 import/1080/join-the-team.mp4
-244M	import/1080
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+done
+[ 529.21- 540.21] The donations that have come in, the words of encouragement, the volunteer hours that people have spent are very humbling to me, and I'm very grateful for that.
+[ 540.21- 546.21] We recently had a patient come in today from six hours away. She had to travel to come see us.
+[ 546.21- 554.21] She went to the local hospital here in the country and was told that she could have surgery, but it would be months to years from now.
+[ 554.21- 562.21] But living in so much pain, she was able to contact ALMA and were able to take care of her in a few short minutes, actually.
+[ 562.21- 574.21] It's a very humbling experience for me to be here, and I'm grateful again for all of your support, and I hope that you all have a good evening, and thank you again for all that you do.
