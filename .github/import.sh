@@ -4,7 +4,7 @@ set -u
 mkdir -p import
 pip install -q gdown
 ID=1-f-BP7ZIanuLA_etJFEBu_xkU9qIw2bw
-gdown --fuzzy "https://drive.google.com/file/d/$ID/view" -O /tmp/wad.orig 2>&1 | tail -3
+gdown "$ID" -O /tmp/wad.orig 2>&1 | tail -3
 ls -la /tmp/wad.orig || { echo "FAILED download"; exit 0; }
 ffprobe -v error -show_format -show_streams -of json /tmp/wad.orig > import/what-alma-does-orig.json
 trc=$(ffprobe -v error -select_streams v:0 -show_entries stream=color_transfer -of csv=p=0 /tmp/wad.orig); echo "transfer: $trc"
