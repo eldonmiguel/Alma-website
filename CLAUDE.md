@@ -72,8 +72,8 @@
 - Mike wants every chat to check ALMA's Instagram (@alma.missionsabroad) for ideas: current photos, stories,
   wording and what's coming up. Instagram blocks automated reading, so use Claude in Chrome on Mike's computer
   or ask him for screenshots.
-- `assets/site-extra.v3.css` holds small style additions (the fingerprinted `about.*.css` is cached for a year;
-  give a changed copy a new name, like site-extra.v4.css, and update the links).
+- `assets/site-extra.v4.css` holds small style additions (the fingerprinted `about.*.css` is cached for a year;
+  give a changed copy a new name, like site-extra.v5.css, and update the links).
 
 ## Brand and facts
 - Turquoise #07B2AF is the main color, with pink #E74280 as the accent. Don't use navy in new materials.
