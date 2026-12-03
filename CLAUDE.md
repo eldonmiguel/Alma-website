@@ -33,6 +33,8 @@
   Photos are in `img/flyer/`, and the source code is in the Hub repo.
 - Missions on /volunteers: the cards update themselves from the Hub (`/api/missions.json`,
   Supabase function missions-public). To add, change or remove a mission, do it in the Hub, not here.
+  A lead surgeon whose name ends in ? in the Hub is not confirmed yet: the card shows it in yellow with the ? (English is
+  rebuilt from the Hub; the Spanish card keeps its translated names and drops the yellow once the Hub has no ?).
 - "Get mission updates" form (`updates`) on Home and Give: the webhook stores the email in the Hub (Admin → Mailing list).
 - Videos page (`videos.html`, `es/videos.html`): the five October 2026 films play in 1080p from `video/films/1080/` (H.264, location
   data removed; originals are in Mike's Google Photos). The 720p copies in `video/films/` are used when a phone has data saver
