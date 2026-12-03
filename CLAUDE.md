@@ -51,6 +51,12 @@
   (`video/alma-reel.mp4`, `video/alma-reel-es.mp4` with Spanish captions; original music made for ALMA). The trip list in
   the HTML is only the first paint: a small script refreshes it from `/api/missions.json` (flyer_needs = most needed).
   /join's "Most needed now" refreshes the same way. Change trips and needs in the Hub, not here.
+- Sponsored spots (`sponsored.html`, `es/sponsored.html`, /sponsored; announced Dec 2026): ALMA pays the mission fee donation
+  for one nurse and one surgical tech on each 2027 trip (April, June, October). They apply for the CHG grant and pay their
+  own flight. People apply by emailing mike@aloveformissionsabroad.com (name, phone, specialty, why; a mailto fills it in)
+  or by Instagram message. Linked from the Home volunteer band, /join, the /volunteers strip and every footer.
+  No dollar amount is shown (the site never shows the fee).
+- Giving bar: the HTML starts on "Year-end giving" (data-state="ye"); its script switches to the general message on Jan 1, 2027.
 - FAQs: give.html#faq and volunteers.html#faq (and es/), written only from facts already on the site, with FAQPage data
   for Google. Home links "Giving questions" to give.html#faq.
 - Structured data: NGO on Home, Events added from the live missions on /volunteers, VideoObject for each film on /videos.
@@ -72,8 +78,8 @@
 - Mike wants every chat to check ALMA's Instagram (@alma.missionsabroad) for ideas: current photos, stories,
   wording and what's coming up. Instagram blocks automated reading, so use Claude in Chrome on Mike's computer
   or ask him for screenshots.
-- `assets/site-extra.v4.css` holds small style additions (the fingerprinted `about.*.css` is cached for a year;
-  give a changed copy a new name, like site-extra.v5.css, and update the links).
+- `assets/site-extra.v5.css` holds small style additions (the fingerprinted `about.*.css` is cached for a year;
+  give a changed copy a new name, like site-extra.v6.css, and update the links).
 
 ## Brand and facts
 - Turquoise #07B2AF is the main color, with pink #E74280 as the accent. Don't use navy in new materials.
