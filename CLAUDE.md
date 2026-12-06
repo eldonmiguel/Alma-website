@@ -18,8 +18,8 @@
 - `_redirects`: Hub shortcuts (/hub/go and /signup go to hub.aloveformissionsabroad.com), live PDF flyers (/flyers/*),
   /sponsor goes to /give#sponsor, and the old missions and flyer pages.
 - `_headers`: caching. Photos and videos are cached for a week, so give a replaced photo a new file name.
-- `netlify/functions/gt-total.mjs`: Giving Tuesday counter (env GIVEBUTTER_API_KEY).
-- `netlify/functions/gb-mission-fees.mjs`: mission fee payments for the Hub (env MISSION_FEES_KEY).
+- `netlify/functions/gt-total.mjs`: reads the general Givebutter campaign total for the cataract bell (env GIVEBUTTER_API_KEY). The Giving Tuesday countdown markup was removed from every page in Dec 2026.
+- `netlify/functions/gb-mission-fees.mjs`: Hub-only, key-gated list of volunteer giving payments the Hub matches (env MISSION_FEES_KEY). The function and its URL keep the old name; never show that name or its output on the site.
 - Volunteer sign-up happens only in the Hub. There is no sign-up form on this site: every "Sign up" button links to
   hub.aloveformissionsabroad.com (mission buttons add ?join=<code>, Spanish pages add lang=es; /join?trip=<code>
   from the flyer QR codes passes the code on). A mission is optional. First-timers show as Requested until Mike or Ruth confirm.
@@ -53,13 +53,12 @@
   (`video/alma-reel.mp4`, `video/alma-reel-es.mp4` with Spanish captions; original music made for ALMA). The trip list in
   the HTML is only the first paint: a small script refreshes it from `/api/missions.json` (flyer_needs = most needed).
   /join's "Most needed now" refreshes the same way. Change trips and needs in the Hub, not here.
-- Sponsored spots (`sponsored.html`, `es/sponsored.html`, /sponsored; announced Dec 2026): ALMA pays the mission fee donation
-  for one nurse and one surgical tech on each 2027 trip (April, June, October). They apply for the CHG grant and pay their
+- Sponsored spots (`sponsored.html`, `es/sponsored.html`, /sponsored; announced Dec 2026): ALMA sponsors one nurse and one
+  surgical tech on each 2027 trip (April, June, October). They apply for the CHG grant and pay their
   own flight. People apply mainly by text to Mike's number (208) 818-4206 (sms: link with the questions filled in: name,
-  specialty, trip, why), or WhatsApp, email (mike@aloveformissionsabroad.com, prefilled) or Instagram message.
+  specialty, trip, why), WhatsApp, or email (mike@aloveformissionsabroad.com, prefilled). There is no Instagram DM prompt.
   Home shows it first: a white "New" link at the top of the hero and a teal band right under the hero ("Text us to apply").
   Also linked from the Home volunteer band, /join, the /volunteers strip and every footer.
-  No dollar amount is shown (the site never shows the fee).
 - Giving bar: the HTML starts on "Year-end giving" (data-state="ye"); its script switches to the general message on Jan 1, 2027.
 - FAQs: give.html#faq and volunteers.html#faq (and es/), written only from facts already on the site, with FAQPage data
   for Google. Home links "Giving questions" to give.html#faq.
@@ -70,11 +69,19 @@
   Givebutter (2021 on); anonymous gifts are left out and amounts are never shown.
 - Volunteer Hub: separate repo `eldonmiguel/alma-volunteer-hub` (hub.aloveformissionsabroad.com).
 
+## Wording rules (Mike's standing rules)
+- No fee wording and no fee amounts anywhere on the site, in either language. Never write "mission fee", "mission fee
+  donation", "aporte de voluntario" or "cuota", and never show what a volunteer pays. Say what ALMA does instead ("ALMA
+  sponsors one nurse and one surgical tech on every trip") and point volunteers to the checklist in the Hub ("the giving step").
+- Never "tent clinic". The approved trust line is "A modern private hospital with Guatemalan surgeons."
+- Never "Your hands belong here". No DM or comment-to-DM prompts. No invented stats, quotes or patient details.
+- Spanish: "proveedores de anestesia", never "anestesiólogos". Footer column heading is "Explorar".
+
 ## Spanish (es/ pages): Guatemalan Spanish, reviewed with Ruth
 - Use usted everywhere ("Inscríbase", "Done", "su donación"). Never tú or vos.
 - Trips are "jornadas" (jornada quirúrgica), not "misiones". "Misión" only means ALMA's purpose ("Nuestra misión").
 - "Portal de Voluntarios", never "Volunteer Hub". Operating room: "sala de operaciones". Scrub techs: "instrumentistas".
-  Underserved: "comunidades de escasos recursos". Mission fee donation: "aporte de voluntario". CHG grant: "subvención".
+  Underserved: "comunidades de escasos recursos". CHG grant: "subvención".
 - Translate everything, including schedules and button text. Write it the way a Guatemalan would say it, not word for word from English.
 - The Hub's Spanish follows the same rules.
 
@@ -88,6 +95,7 @@
 ## Brand and facts
 - Turquoise #07B2AF is the main color, with pink #E74280 as the accent. Don't use navy in new materials.
 - ALMA was founded by Mike Oswald and Dra. Vicky Loza. A Love For Missions Abroad Inc., 501(c)(3), EIN 83-2378971.
-- Givebutter: general giving is make-a-donation-to-alma-m5gr1b. "Mission fee donation" (mission-fee-donation-rbzuc5) is only
-  where volunteers pay their own mission fee (the Hub counts it), so never send donors there. Donors who want to help a volunteer
-  use the "Volunteer Sponsorship Program" (XMqoai); the "Mission Sponsorship Program" is 9hdpBj.
+- Givebutter: general giving is make-a-donation-to-alma-m5gr1b. The Hub's own volunteer-giving campaign (slug
+  mission-fee-donation-rbzuc5; the slug can only be renamed in Givebutter) is for volunteers inside the Hub, so never link it
+  on the site and never send donors there. Donors who want to help a volunteer use the "Volunteer Sponsorship Program"
+  (XMqoai); the "Mission Sponsorship Program" is 9hdpBj.
