@@ -70,15 +70,25 @@
 - Volunteer Hub: separate repo `eldonmiguel/alma-volunteer-hub` (hub.aloveformissionsabroad.com).
 
 ## Wording rules (Mike's standing rules)
-- No fee wording and no fee amounts anywhere on the site, in either language. Never write "mission fee", "mission fee
-  donation", "aporte de voluntario" or "cuota", and never show what a volunteer pays. Say what ALMA does instead ("ALMA
-  sponsors one nurse and one surgical tech on every trip") and point volunteers to the checklist in the Hub ("the giving step").
+- Never write "mission fee", "mission fee donation", "aporte de voluntario" or "cuota".
+- Update Dec 7, 2026 (Mike): the volunteer trip cost may be shown on the site, on the Volunteer info page
+  (`volunteer-info.html`, `es/volunteer-info.html`, "How it works: costs & what to expect") and related spots (volunteers, join,
+  sponsored): the volunteer payment (trip contribution) is $2,000 for providers (physicians, dentists and advanced practice
+  providers) and $1,500 for everyone else; volunteers also pay their own flight and food. Call it "volunteer payment" /
+  "pago de voluntario" (also "trip contribution" / "contribución para la jornada"), never "the giving step".
+- CHG grant wording (Mike, Dec 7, 2026): the CHG grant is "not meant to cover your volunteer payment" ("no es para cubrir tu pago
+  de voluntario"). It's separate and only supplements ALMA's costs (administration, staff, hospital costs), above and beyond
+  what the volunteer pays, so ALMA can keep the price low. Only licensed providers can apply, at least 60 days before the trip.
+  Keep CHG's own quote ("Grant funds are paid directly to the nonprofit organization, not to the individual provider.") and the
+  link to CHG's grant page, plus a short note that CHG has its own eligibility rules (check their site).
+- Payment deadline or deposit: don't invent one. Say the amount and due date are shown on the volunteer's Hub checklist.
 - Never "tent clinic". The approved trust line is "A modern private hospital with Guatemalan surgeons."
 - Never "Your hands belong here". No DM or comment-to-DM prompts. No invented stats, quotes or patient details.
 - Spanish: "proveedores de anestesia", never "anestesiólogos". Footer column heading is "Explorar".
 
 ## Spanish (es/ pages): Guatemalan Spanish, reviewed with Ruth
-- Use usted everywhere ("Inscríbase", "Done", "su donación"). Never tú or vos.
+- Use informal tú everywhere ("Inscríbete", "Dona", "tu donación"), as Guatemalans do with volunteers. Never usted or vos.
+  (Changed Dec 7, 2026, Mike; older pages may still have usted until they are updated.)
 - Trips are "jornadas" (jornada quirúrgica), not "misiones". "Misión" only means ALMA's purpose ("Nuestra misión").
 - "Portal de Voluntarios", never "Volunteer Hub". Operating room: "sala de operaciones". Surgical techs: "instrumentistas".
   Underserved: "comunidades de escasos recursos". CHG grant: "subvención".
