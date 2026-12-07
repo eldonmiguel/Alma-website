@@ -43,9 +43,11 @@ const SP=s=>{s=String(s||'');const i=s.indexOf('. ');return i<0?{t:s,n:''}:{t:s.
 const ES_T=[[/GI \/ endoscopy: possible, to be announced/gi,'GI / endoscopia: posible, por anunciar'],[/\bArthroscopy\b/gi,'artroscopia'],[/\bGynecology\b/gi,'ginecología'],[/\bENT\b/g,'otorrinolaringología'],[/\bEndocrine Surgery\b/gi,'cirugía endocrina'],[/\bGeneral Surgery\b/gi,'cirugía general'],[/\bTotal joints?\b/gi,'prótesis de rodilla y cadera'],[/\s*(?:&|\band\b)\s*/gi,' y ']];
 const T=s=>{if(!es)return String(s);let r=String(s);ES_T.forEach(([a,b])=>{r=r.replace(a,b);});return cap(r);};
 const arrow=(ul.querySelector('svg')||{}).outerHTML||'';
+{const th=document.querySelector('.tm-h');if(th&&ms.slice(0,4).some(m=>/TBA/i.test(m.location||'')))th.textContent=es?'Próximas jornadas':'Upcoming missions';}  /* a trip with its location TBA is listed: the heading no longer names one hospital */
 ul.innerHTML=ms.slice(0,4).map(m=>{
+  const noteEs=x=>{const q=/^[A-Za-z]+ (\d{4}) \(dates TBA\)$/i.exec(String(x.dates_note).trim());return q?['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'][+x.start_date.slice(5,7)-1]+' '+q[1]+' (fechas por confirmar)':x.dates_note;};
   const[ya,ma,da]=m.start_date.split('-').map(Number),[yb,mb,db]=m.end_date.split('-').map(Number);
-  const d=ma===mb?(es?`${da}–${db} ${MO[ma-1]}`:`${MO[ma-1]} ${da}–${db}`):(es?`${da} ${MO[ma-1]} – ${db} ${MO[mb-1]}`:`${MO[ma-1]} ${da} – ${MO[mb-1]} ${db}`);
+  const d=(m.dates_note&&m.start_date===m.end_date)?(es?noteEs(m):m.dates_note):(ma===mb?(es?`${da}–${db} ${MO[ma-1]}`:`${MO[ma-1]} ${da}–${db}`):(es?`${da} ${MO[ma-1]} – ${db} ${MO[mb-1]}`:`${MO[ma-1]} ${da} – ${MO[mb-1]} ${db}`));
   const sp=SP(m.specialties||m.name),t=es?T(sp.t):cap(sp.t),nt=sp.n?T(sp.n):'';
   let n=m.flyer_needs||'';if(es)N.forEach(([a,b])=>{n=n.replace(a,b);});n=cap(n);
   return `<li data-code="${esc(m.code)}"><a href="volunteers.html#${esc(m.code)}"><span class="tm-d">${d}</span><span class="tm-x"><b>${esc(t)}</b>${nt?`<small>${esc(nt)}</small>`:''}${n?`<small>${es?'Lo que más necesitamos':'Most needed'}: ${esc(n)}</small>`:''}</span>${arrow}</a></li>`;}).join('');
