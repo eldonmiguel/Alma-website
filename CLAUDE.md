@@ -81,7 +81,7 @@
   what the volunteer pays, so ALMA can keep the price low. Only licensed providers can apply, at least 60 days before the trip.
   Keep CHG's own quote ("Grant funds are paid directly to the nonprofit organization, not to the individual provider.") and the
   link to CHG's grant page, plus a short note that CHG has its own eligibility rules (check their site).
-- Payment deadline or deposit: don't invent one. Say the amount and due date are shown on the volunteer's Hub checklist.
+- Payment deadline or deposit: don't invent one, and don't say the Hub checklist shows a due date (it shows the amount only). Say the amount for your mission is shown on the volunteer's Hub checklist.
 - Never "tent clinic". The approved trust line is "A modern private hospital with Guatemalan surgeons."
 - Never "Your hands belong here". No DM or comment-to-DM prompts. No invented stats, quotes or patient details.
 - Spanish: "proveedores de anestesia", never "anestesiólogos". Footer column heading is "Explorar".
