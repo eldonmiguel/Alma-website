@@ -17,7 +17,7 @@
 
 # PDF flyers (English at /flyers, Spanish at /es/flyers): generated live from the Volunteer Hub's missions (Supabase "flyer" function)
 /flyers/list.json     https://gpvantwhxxhytjuilcff.supabase.co/functions/v1/flyer?list=1          200!
-/es/flyers/list.json  https://gpvantwhxxhytjuilcff.supabase.co/functions/v1/flyer?list=1  200!
+/es/flyers/list.json  https://gpvantwhxxhytjuilcff.supabase.co/functions/v1/flyer?list=1&lang=es  200!
 /flyers/:file         https://gpvantwhxxhytjuilcff.supabase.co/functions/v1/flyer?file=:file          200!
 /es/flyers/:file      https://gpvantwhxxhytjuilcff.supabase.co/functions/v1/flyer?file=:file&lang=es  200!
 # Old April-only printable flyer page -> the flyer list
