@@ -45,7 +45,7 @@ const T=s=>{if(!es)return String(s);let r=String(s);ES_T.forEach(([a,b])=>{r=r.r
 const arrow=(ul.querySelector('svg')||{}).outerHTML||'';
 {const th=document.querySelector('.tm-h');if(th&&ms.slice(0,4).some(m=>/TBA/i.test(m.location||'')))th.textContent=es?'Próximas jornadas':'Upcoming missions';}  /* a trip with its location TBA is listed: the heading no longer names one hospital */
 ul.innerHTML=ms.slice(0,4).map(m=>{
-  const noteEs=x=>{const q=/^[A-Za-z]+ (\d{4}) \(dates TBA\)$/i.exec(String(x.dates_note).trim());return q?['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'][+x.start_date.slice(5,7)-1]+' '+q[1]+' (fechas por confirmar)':x.dates_note;};
+  const noteEs=x=>{const q=/^[A-Za-z]+ (\d{4}) \(dates TBA\)$/i.exec(String(x.dates_note).trim());return q?['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][+x.start_date.slice(5,7)-1]+' de '+q[1]+' (fechas por confirmar)':x.dates_note;};
   const[ya,ma,da]=m.start_date.split('-').map(Number),[yb,mb,db]=m.end_date.split('-').map(Number);
   const d=(m.dates_note&&m.start_date===m.end_date)?(es?noteEs(m):m.dates_note):(ma===mb?(es?`${da}–${db} ${MO[ma-1]}`:`${MO[ma-1]} ${da}–${db}`):(es?`${da} ${MO[ma-1]} – ${db} ${MO[mb-1]}`:`${MO[ma-1]} ${da} – ${MO[mb-1]} ${db}`));
   const sp=SP(m.specialties||m.name),t=es?T(sp.t):cap(sp.t),nt=sp.n?T(sp.n):'';

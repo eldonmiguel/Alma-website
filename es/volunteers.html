@@ -31,7 +31,7 @@ const MO=es?['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','
 const p=d=>d.split('-').map(Number);
 const range=(a,b)=>{const[ya,ma,da]=p(a),[yb,mb,db]=p(b);return es?`${da} ${MO[ma-1]} – ${db} ${MO[mb-1]} ${yb}`:`${MO[ma-1]} ${da} – ${MO[mb-1]} ${db}, ${yb}`;};
 const tba=m=>m.dates_note&&m.start_date===m.end_date;
-const noteEs=m=>{const x=/^[A-Za-z]+ (\d{4}) \(dates TBA\)$/i.exec(String(m.dates_note).trim());return x?['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'][+m.start_date.slice(5,7)-1]+' '+x[1]+' (fechas por confirmar)':m.dates_note;};
+const noteEs=m=>{const x=/^[A-Za-z]+ (\d{4}) \(dates TBA\)$/i.exec(String(m.dates_note).trim());return x?['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][+m.start_date.slice(5,7)-1]+' de '+x[1]+' (fechas por confirmar)':m.dates_note;};
 const datesTxt=m=>tba(m)?(es?noteEs(m):m.dates_note):range(m.start_date,m.end_date);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
