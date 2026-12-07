@@ -1,0 +1,45 @@
+{
+  "missions": [
+    {
+      "code": "apr2027",
+      "name": "April 2027 Mission",
+      "start_date": "2027-04-16",
+      "end_date": "2027-04-24",
+      "specialties": "ENT and general surgery",
+      "location": "Centro Médico Renacer, Guatemala City",
+      "lead_surgeon": "Dr. James Merrell, MD (ENT, USA). Guatemalan surgeons: Dr. Danilo Torselli (Endocrine Surgery, Guatemala) and Dr. Julio Estrada (General Surgery, Guatemala). Also possibly joining (to be confirmed): Dr. Richa Khatri (General Surgery) and Dr. Phil Gardner (ENT)",
+      "flyer_needs": "6 nurses · 2 scrub techs · Interpreters · Non-medical volunteers"
+    },
+    {
+      "code": "jun2027",
+      "name": "June 2027 Mission",
+      "start_date": "2027-06-11",
+      "end_date": "2027-06-19",
+      "specialties": "Arthroscopy & Gynecology. GI / endoscopy: possible, to be announced",
+      "location": "Centro Médico Renacer, Guatemala City",
+      "lead_surgeon": "Dr. Jonathan King (Arthroscopy) · Dr. Nathan Meltzer (Gynecology)",
+      "flyer_needs": "Nurses · Scrub techs · Anesthesia providers · Interpreters · Non-medical volunteers"
+    },
+    {
+      "code": "oct2027",
+      "name": "October 2027 Mission",
+      "start_date": "2027-10-08",
+      "end_date": "2027-10-16",
+      "specialties": "Total joints",
+      "location": "Centro Médico Renacer, Guatemala City",
+      "lead_surgeon": "Dr. Jonathan Linthicum (Total Joints)",
+      "flyer_needs": "Nurses · Scrub techs · Anesthesia providers · Interpreters · Non-medical volunteers"
+    },
+    {
+      "code": "jan2028",
+      "name": "January 2028 Mission",
+      "start_date": "2028-01-01",
+      "end_date": "2028-01-01",
+      "dates_note": "January 2028 (dates TBA)",
+      "specialties": "ENT",
+      "location": "Centro Médico Renacer, Guatemala City",
+      "lead_surgeon": "Dr. Phil Gardner (ENT)",
+      "flyer_needs": null
+    }
+  ]
+}
