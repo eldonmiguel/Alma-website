@@ -80,7 +80,7 @@
 ## Spanish (es/ pages): Guatemalan Spanish, reviewed with Ruth
 - Use usted everywhere ("Inscríbase", "Done", "su donación"). Never tú or vos.
 - Trips are "jornadas" (jornada quirúrgica), not "misiones". "Misión" only means ALMA's purpose ("Nuestra misión").
-- "Portal de Voluntarios", never "Volunteer Hub". Operating room: "sala de operaciones". Scrub techs: "instrumentistas".
+- "Portal de Voluntarios", never "Volunteer Hub". Operating room: "sala de operaciones". Surgical techs: "instrumentistas".
   Underserved: "comunidades de escasos recursos". CHG grant: "subvención".
 - Translate everything, including schedules and button text. Write it the way a Guatemalan would say it, not word for word from English.
 - The Hub's Spanish follows the same rules.
