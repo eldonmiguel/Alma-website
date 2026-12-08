@@ -49,10 +49,14 @@
   voice-over (the original ducked under one woman's voice). `en.m3u8` is used on index.html and `es.m3u8` on es/index.html.
   The Spanish voice is a free digital voice (Kokoro, Apache 2.0) for now; Ruth is recording the script ("Narración en
   español: ¿Qué hace ALMA?" doc), and her recording replaces `es/` when it comes in.
-- Home volunteer band (index.html, es/index.html): the 2027 trips with "most needed" beside the ALMA reel
-  (`video/alma-reel.mp4`, `video/alma-reel-es.mp4` with Spanish captions; original music made for ALMA). The trip list in
-  the HTML is only the first paint: a small script refreshes it from `/api/missions.json` (flyer_needs = most needed).
-  /join's "Most needed now" refreshes the same way. Change trips and needs in the Hub, not here.
+- Upcoming trips block (`#trips`; `assets/trips-now.v1.css` + `assets/trips-now.v1.js`): a navy band with a white card per trip
+  (big coral date badge, trip type, hospital, "Most needed", a coral "Sign up" button to the Hub with ?join=<code>, and a
+  "Trip details" link to /volunteers#<code>; trips with dates TBA get a gold badge). It sits right after the hero on Home and at the very
+  top of /volunteer-info (above the hero), EN + ES. Home's hero also has a coral "Next trip" pill that links to #trips. The cards in the
+  HTML are only the first paint: the script refreshes them (and the pill) from `/api/missions.json` and hides trips whose end date has
+  passed. Change trips and needs in the Hub, not here. If the HTML first paint drifts from the Hub, regenerate it from the script's
+  `build()` (it works under node). The old trip list in the Home volunteer band was removed (it is now a "See the upcoming trips" link).
+  /join's "Most needed now" refreshes from the same API.
 - Sponsored spots (`sponsored.html`, `es/sponsored.html`, /sponsored; announced Dec 2026): ALMA sponsors one nurse and one
   surgical tech on each 2027 trip (April, June, October). They apply for the CHG grant and pay their
   own flight. People apply mainly by text to Mike's number (208) 818-4206 (sms: link with the questions filled in: name,
