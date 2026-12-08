@@ -182,3 +182,7 @@ body[data-page=sponsored] .page-hero h1{overflow-wrap:break-word}
 .sp-btns{display:flex;flex-wrap:wrap;gap:.7rem}
 @media(max-width:900px){.sp-home-in{grid-template-columns:minmax(0,1fr)}.sp-home-photo img{aspect-ratio:16/10}}
 @media(max-width:560px){.sp-home-trips{grid-template-columns:minmax(0,1fr);gap:.55rem}.sp-home-trips li{grid-template-columns:5.6rem minmax(0,1fr);column-gap:.8rem;padding:.75rem .9rem}.sp-home-trips li>*{grid-column:2}.sp-home-trips b{grid-column:1;grid-row:1 / span 2;align-self:center}}
+
+/* Stories: Giselle Schultz volunteer quote (preview, Dec 8 2026) */
+blockquote.story-quote-long{margin:0;max-width:34ch;font-size:clamp(1.2rem,1.05rem + .7vw,1.6rem);font-weight:600;line-height:1.4;letter-spacing:-.01em}
+.giselle-cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:2.6rem 1.1rem .95rem;background:linear-gradient(0deg,rgba(5,38,40,.85) 0%,rgba(5,38,40,.55) 55%,rgba(5,38,40,0) 100%);color:#fff;font:600 .9rem/1.35 var(--body)}
