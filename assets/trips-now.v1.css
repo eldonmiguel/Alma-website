@@ -1,0 +1,67 @@
+/* Upcoming trips block (Home + Volunteer info). Navy band, white cards, coral date badge + button, gold for "dates TBA". */
+.ut{--ut-navy:#0C4A60;--ut-mint:#DDF3F2;--ut-coral:#E04A2F;--ut-coral-d:#C73A21;--ut-gold:#F6B545;position:relative;background:var(--ut-navy);color:#fff;padding-block:clamp(2.2rem,5vw,4rem);scroll-margin-top:90px}
+.ut--top{padding-top:calc(9.6rem + env(safe-area-inset-top,0px))}
+@media (min-width:700px){.ut--top{padding-top:9.2rem}}
+@media (min-width:1280px){.ut--top{padding-top:8.6rem}}
+.ut::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 90% at 100% 0%,rgba(7,178,175,.35),transparent 70%)}
+.ut .wrap{position:relative}
+.ut-head{max-width:760px;margin:0 0 1rem}
+.ut-k{display:inline-block;margin:0 0 .5rem;padding:.3rem .7rem;border-radius:999px;background:var(--ut-gold);color:#0b2e3b;font:800 .78rem/1 var(--logo);letter-spacing:.14em;text-transform:uppercase}
+.ut h2{margin:0;color:#fff;font:800 clamp(1.7rem,1.2rem + 2.6vw,3.2rem)/1.05 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.ut-sub{margin:.6rem 0 0;color:var(--ut-mint);font-size:var(--step-0);line-height:1.45}
+.ut-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;grid-template-columns:1fr}
+.ut-card{display:grid;grid-template-columns:100px 1fr;grid-template-areas:"d b" "d a";gap:.5rem .9rem;align-items:start;background:#fff;color:#12313a;border-radius:20px;padding:.8rem;box-shadow:0 16px 36px -18px rgba(0,0,0,.55)}
+.ut-date{grid-area:d;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--ut-coral);color:#fff;border-radius:14px;padding:.55rem .3rem;align-self:stretch}
+.ut-date small{font:800 .78rem/1.1 var(--logo);letter-spacing:.12em;text-transform:uppercase;opacity:.95}
+.ut-date b{display:block;font:800 1.5rem/1.05 var(--display);margin:.15rem 0;white-space:nowrap}
+.ut-date em{font:800 .7rem/1.1 var(--body);font-style:normal;letter-spacing:.06em;text-transform:uppercase}
+.ut-card.is-tba .ut-date{background:var(--ut-gold);color:#0b2e3b}
+.ut-body{grid-area:b;min-width:0}
+.ut-body h3{margin:0;font:800 1.05rem/1.2 var(--display);color:var(--ut-navy);text-transform:none;letter-spacing:0;overflow-wrap:anywhere}
+.ut-note,.ut-need{display:none}
+.ut-note,.ut-loc,.ut-need{margin:.3rem 0 0;font:500 .9rem/1.35 var(--body);color:#3c5a64}
+.ut-loc{font-weight:700;color:#12313a}
+.ut-need span{font-weight:800;color:var(--ut-navy)}
+.ut-act{grid-area:a;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.ut-btn{flex:1 1 110px;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border-radius:999px;background:var(--ut-coral);color:#fff;text-decoration:none;font:800 1.1rem/1 var(--body);box-shadow:0 10px 22px -10px rgba(224,74,47,.9);transition:transform .2s var(--ease),background .2s}
+.ut-btn:hover,.ut-btn:focus-visible{background:var(--ut-coral-d);transform:translateY(-2px)}
+.ut-btn svg{width:20px;height:20px;flex:none}
+.ut-more{font:700 .9rem/1.2 var(--body);color:var(--ut-navy);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.ut-cost{margin:1.2rem 0 0;max-width:860px;color:#e9fbfa;font:500 .98rem/1.5 var(--body)}
+.ut-cost b{color:#fff}
+.ut-cost a{color:var(--ut-gold);font-weight:800;text-underline-offset:3px;white-space:nowrap}
+@media (min-width:760px){
+ .ut-list{grid-template-columns:repeat(2,1fr);gap:1rem}
+ .ut-note,.ut-need{display:block}
+ .ut-card{grid-template-columns:110px 1fr;grid-template-areas:"d b" "a a";gap:.8rem .9rem}
+ .ut-date b{font-size:1.75rem}
+ .ut-date{align-self:start;min-height:104px;padding:.7rem .3rem}
+ .ut-body h3{font-size:1.15rem}
+}
+@media (min-width:1280px){
+ .ut-list{grid-template-columns:repeat(4,1fr)}
+ .ut-card{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;grid-template-areas:"d" "b" "a";padding:1rem;gap:.9rem}
+ .ut-date{flex-direction:column;align-items:flex-start;text-align:left;padding:.9rem 1rem;min-height:0}
+ .ut-date b{font-size:2.7rem;margin:.1rem 0}
+ .ut-body{display:flex;flex-direction:column}
+ .ut-body h3{font-size:1.05rem}
+ .ut-act{flex-direction:column;align-items:stretch;gap:.6rem;margin-top:auto}
+ .ut-btn{flex:none}
+ .ut-more{text-align:center}
+}
+/* "Next trip" pill in the home hero */
+.ut-pill{display:inline-flex;align-items:center;gap:.5rem .6rem;flex-wrap:wrap;max-width:100%;margin:0 0 .6rem;padding:.5rem .95rem;border-radius:999px;background:var(--ut-coral,#E04A2F);color:#fff;text-decoration:none;font:600 .92rem/1.25 var(--body);box-shadow:0 10px 26px -10px rgba(0,0,0,.55)}
+.hx-hero-in>.ut-pill{align-self:flex-start;width:fit-content;max-width:min(100%,680px);margin-bottom:.7rem}
+.ut-pill:hover{background:#C73A21}
+.ut-pill .ut-bar-k{font:800 .72rem/1 var(--logo);letter-spacing:.12em;text-transform:uppercase;background:#fff;color:#C73A21;border-radius:999px;padding:.3rem .55rem}
+.ut-pill b{font-weight:800}
+.ut-pill .ut-bar-t{display:none}
+.ut-pill .ut-bar-go{display:inline-flex;align-items:center;gap:.3rem;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.ut-pill svg{width:16px;height:16px}
+@media (min-width:700px){.ut-pill .ut-bar-t{display:inline}.ut-pill{font-size:1rem}}
+@media (prefers-reduced-motion:reduce){.ut-btn{transition:none}}
+@media (max-width:420px){.ut-card{grid-template-columns:92px 1fr;gap:.5rem .75rem;padding:.7rem}.ut-body h3{font-size:.92rem}.ut-date b{font-size:1.4rem}}
+/* Close the teal gap under the hero's buttons so the hero flows straight into the trips band. */
+section.hx-hero{padding-bottom:0}
+@media (max-width:700px){.hx-hero-in{padding-bottom:1.5rem}}
+@media (min-width:701px){.hx-hero-in{padding-bottom:2.5rem}}
