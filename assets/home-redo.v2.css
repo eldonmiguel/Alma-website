@@ -1,0 +1,168 @@
+/* Home page redo (Dec 2026): patient care first, one-click Volunteer and Donate. Home only. */
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hx-head{max-width:760px;margin:0 auto 2rem;text-align:center}
+.hx-head h2{margin:.4rem 0 0}
+section.hx-care,section.hx-impact,section.hx-vol,section.hx-give,section.hx-updates{padding-block:clamp(3.2rem,7vw,6rem);position:relative}
+
+/* Hero */
+.hx-hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#0a5354}
+.hx-hero-media,.hx-hero-media img{position:absolute;inset:0;width:100%;height:100%}
+.hx-hero-media img{object-fit:cover;object-position:62% 30%}
+.hx-hero-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,52,54,.78) 0%,rgba(6,52,54,.45) 45%,rgba(6,52,54,0) 70%),linear-gradient(0deg,rgba(6,52,54,.55) 0%,rgba(6,52,54,0) 40%)}
+.hx-hero-in{position:relative;display:block;padding-block:clamp(2rem,6vw,5rem)}
+.hx-flag{display:inline-flex;align-items:center;gap:.6rem;background:#fff;color:#12313a;text-decoration:none;border-radius:999px;padding:.4rem .9rem .4rem .4rem;font:600 .9rem/1.25 var(--body);box-shadow:0 8px 24px rgba(0,0,0,.18);max-width:100%}
+.hx-flag svg{width:18px;height:18px;flex:none;color:var(--pink)}
+.hx-eye{margin:1.4rem 0 .6rem;font:700 var(--step--1)/1.2 var(--logo);letter-spacing:.18em;text-transform:uppercase;color:#9ff0ea}
+.hx-title{font:800 var(--step-4)/1 var(--display);text-transform:uppercase;letter-spacing:.01em;margin:0;max-width:13ch;text-wrap:balance}
+.hx-title span{display:block}
+.hx-title em{display:block;font-style:normal;color:#9ff0ea}
+.hx-sub{font-size:var(--step-1);line-height:1.5;max-width:44ch;margin:1.1rem 0 1.6rem;color:#f2fbfb}
+.hx-ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.hx-cta{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;border-radius:18px;padding:.9rem 1.1rem .9rem 1rem;min-width:min(100%,250px);color:#fff;box-shadow:0 14px 34px -14px rgba(0,0,0,.5);transition:transform .2s var(--ease),box-shadow .2s}
+.hx-cta:hover{transform:translateY(-2px)}
+.hx-cta>svg:first-child{width:26px;height:26px;flex:none}
+.hx-cta>svg:last-child{width:20px;height:20px;margin-left:auto;flex:none}
+.hx-cta b{display:block;font:800 1.25rem/1.1 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.hx-cta small{display:block;font:500 .85rem/1.3 var(--body);opacity:.92;margin-top:.2rem}
+.hx-cta-vol{background:var(--teal)}
+.hx-cta-don{background:var(--pink)}
+@media (min-width:701px){
+ .hx-hero{background:linear-gradient(120deg,#0a6e6f 0%,var(--teal-deep) 100%)}
+ .hx-hero-media{left:44%;width:auto}
+ .hx-hero-media img{object-position:32% 30%}
+ .hx-hero-scrim{left:44%;background:linear-gradient(90deg,#0a6f70 0%,rgba(10,111,112,0) 22%)}
+ .hx-hero-in{min-height:min(80svh,760px);display:flex;flex-direction:column;justify-content:center}
+ .hx-hero-in>*{max-width:min(50%,640px)}
+ .hx-title{font-size:clamp(2.4rem,1.2rem + 3.4vw,4.6rem)}
+}
+@media (max-width:700px){
+ .hx-hero{display:block;min-height:0;background:linear-gradient(180deg,#0a6e6f 0%,var(--teal-deep) 100%)}
+ .hx-hero-media{position:relative;display:block;height:min(36svh,320px)}
+ .hx-hero-media img{position:absolute;object-position:50% 25%}
+ .hx-hero-scrim{top:auto;height:min(36svh,320px);bottom:auto;background:linear-gradient(0deg,rgba(10,110,111,1) 0%,rgba(10,110,111,0) 30%)}
+ .hx-hero-in{margin-top:-1.4rem;padding-top:0;padding-bottom:2rem}
+ .hx-eye{margin-top:1rem}
+ .hx-sub{margin:.9rem 0 1.3rem}
+ .hx-cta{flex:1 1 100%}
+ .hx-flag{font-size:.8rem}
+ .hx-title{font-size:2.15rem}
+ .hx-eye{font-size:.7rem;letter-spacing:.1em}
+ .hx-sub{font-size:1.02rem}
+ .hx-cta{padding:.75rem 1rem}
+}
+
+/* Patient care */
+.hx-care{background:#fff}
+.hx-trust{display:inline-flex;align-items:center;gap:.55rem;margin:1rem auto 0;background:var(--mist);color:var(--teal-deep);border-radius:999px;padding:.55rem 1.1rem;font:700 1rem/1.3 var(--body)}
+.hx-trust svg,.hx-zero svg{width:20px;height:20px;flex:none;color:var(--teal)}
+.hx-mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:0 0 2.4rem}
+.hx-ph{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--mist)}
+.hx-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hx-ph1 img{object-position:50% 30%}
+@media (max-width:700px){.hx-mosaic{grid-template-columns:1fr 1fr;gap:.5rem}.hx-ph{border-radius:14px}}
+.hx-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;counter-reset:s}
+.hx-step{background:var(--mist);border-radius:var(--radius);padding:1.4rem 1.4rem 1.5rem;border-top:5px solid var(--teal)}
+.hx-step:nth-child(2){border-top-color:var(--pink)}
+.hx-step:nth-child(3){border-top-color:var(--sun)}
+.hx-when{display:inline-block;font:800 .78rem/1 var(--logo);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:.5rem}
+.hx-step h3{margin:0 0 .4rem;font-size:var(--step-1)}
+.hx-step p{margin:0;color:var(--muted);line-height:1.55}
+.hx-fine{text-align:center;color:var(--muted);margin:1.4rem auto 0;max-width:60ch;font-size:.95rem}
+@media (max-width:820px){.hx-steps{grid-template-columns:1fr}}
+
+/* Impact / stories */
+.hx-impact{background:var(--mist)}
+.hx-imp-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem;align-items:stretch}
+.hx-imp-video{background:#fff;border-radius:var(--radius);padding:.8rem .8rem 1.3rem;box-shadow:var(--shadow)}
+.hx-imp-video .video{border-radius:16px;overflow:hidden}
+.hx-imp-video h3{margin:1rem .6rem .3rem;font-size:var(--step-1)}
+.hx-imp-video>p:last-child{margin:1rem .6rem 0;color:var(--muted);line-height:1.5}
+.hx-story{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;box-shadow:var(--shadow)}
+.hx-story img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;display:block}
+.hx-story-copy{display:flex;flex-direction:column;gap:.45rem;padding:1.2rem 1.3rem 1.4rem}
+.hx-story small{font:700 .78rem/1 var(--logo);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep)}
+.hx-story b{font:800 var(--step-1)/1.2 var(--display);text-transform:uppercase}
+.hx-story span{color:var(--muted);line-height:1.5}
+.hx-link,.hx-more a{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;color:var(--pink-deep)!important;text-decoration:none}
+.hx-link svg,.hx-more svg{width:18px;height:18px}
+.hx-more{text-align:center;margin:1.6rem 0 0}
+@media (max-width:820px){.hx-imp-grid{grid-template-columns:1fr}}
+
+/* Volunteer */
+.hx-vol{background:linear-gradient(160deg,var(--teal-deep) 0%,#0b8d8b 100%);color:#fff}
+.hx-vol .eyebrow{color:#9ff0ea}
+.hx-vol .lede{color:#e6f7f6}
+.hx-vol h2{color:#fff}
+.hx-vol-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.hx-big{display:flex;align-items:center;justify-content:space-between;gap:1rem;text-decoration:none;border-radius:18px;padding:1.15rem 1.4rem;font:800 1.12rem/1.25 var(--body);margin:1.4rem 0 1rem;transition:transform .2s var(--ease)}
+.hx-big:hover{transform:translateY(-2px)}
+.hx-big svg{width:22px;height:22px;flex:none}
+.hx-big-vol{background:#fff;color:var(--teal-deep);box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.hx-checks{list-style:none;padding:0;margin:0 0 1.6rem;display:grid;gap:.45rem}
+.hx-checks li{display:flex;gap:.55rem;align-items:flex-start;color:#e6f7f6}
+.hx-checks svg{width:18px;height:18px;flex:none;margin-top:.15rem;color:var(--sun)}
+.hx-vol .tm{margin-top:.4rem}
+.hx-sp{margin-top:1.2rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:1rem 1.1rem}
+.hx-sp p{margin:.5rem 0 0;line-height:1.45}
+.hx-sp a{color:#fff;font-weight:700}
+.hx-sp-links svg{width:16px;height:16px;vertical-align:-3px}
+.hx-stud{margin:1rem 0 0}.hx-stud a{color:#9ff0ea;font-weight:700}
+.hx-vol .tm{margin-top:0}
+@media (max-width:900px){.hx-vol-grid{grid-template-columns:1fr}}
+
+/* Donate */
+.hx-give{background:#fff}
+.hx-give-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:1000px;margin:0 auto}
+.hx-gcard{border-radius:var(--radius);padding:1.6rem 1.6rem 1.4rem;display:flex;flex-direction:column}
+.hx-gcard>p{line-height:1.5;margin:.3rem 0}
+.hx-g5{background:#fff0f5;border:2px solid #f7c6d8}
+.hx-g350{background:var(--mist);border:2px solid var(--line)}
+.hx-gk{font:800 .82rem/1.2 var(--logo)!important;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-deep)}
+.hx-g350 .hx-gk{color:var(--teal-deep)}
+.hx-gbig{font:800 clamp(3rem,8vw,4.6rem)/1 var(--display)!important;color:var(--pink);margin:.3rem 0 .4rem!important}
+.hx-big-don{background:var(--pink);color:#fff;margin-top:auto;margin-bottom:.6rem}
+.hx-big-sp{background:var(--teal-deep);color:#fff;margin-top:auto;margin-bottom:0}
+.hx-gcard .hx-big{margin-top:1rem}
+.hx-gsmall{font-size:.92rem;color:var(--muted)}
+.hx-gsmall a{color:var(--pink-deep);font-weight:700}
+.hx-g350 .bell{margin:.6rem 0}
+.hx-zero{display:flex;justify-content:center;align-items:center;gap:.5rem;margin:1.6rem 0 .4rem;font-weight:700;color:var(--teal-deep);text-align:center}
+.hx-glinks{text-align:center;margin:0;color:var(--muted)}
+.hx-glinks a{color:var(--teal-deep);font-weight:600}
+@media (max-width:760px){.hx-give-grid{grid-template-columns:1fr}}
+
+/* Updates */
+.hx-updates{background:var(--mist)}
+.hx-social{margin-top:1.4rem}.hx-social a{color:var(--teal-deep);font-weight:700}
+
+/* Sticky mobile Volunteer / Donate bar (shows after the hero) */
+.hx-sticky{display:none}
+@media (max-width:820px){
+ .hx-sticky{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:38;padding:.55rem max(.7rem,env(safe-area-inset-left)) calc(.55rem + env(safe-area-inset-bottom)) max(.7rem,env(safe-area-inset-right));background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 -8px 24px rgba(11,42,58,.14);transform:translateY(110%);transition:transform .35s var(--ease)}
+ .hx-sticky.is-on{transform:none}
+ .hx-sticky a{display:flex;align-items:center;justify-content:center;gap:.45rem;text-decoration:none;color:#fff;font:800 1rem/1 var(--body);border-radius:14px;padding:.85rem .5rem}
+ .hx-sticky svg{width:20px;height:20px}
+ .hx-s-vol{background:var(--teal-deep)}
+ .hx-s-don{background:var(--pink)}
+ body.hx-sticky-on .to-top{bottom:calc(76px + env(safe-area-inset-bottom))}
+ body.hx-sticky-on .site-footer{padding-bottom:70px}
+}
+@media (prefers-reduced-motion:reduce){.hx-sticky,.hx-cta,.hx-big{transition:none}}
+.hx-g350 .bell:not(:has(.bell-live:not([hidden]))){display:none}
+
+/* Volunteer voice: Giselle Schultz, CRNA (preview, Dec 8 2026) */
+.hx-voice{display:grid;grid-template-columns:minmax(260px,360px) 1fr;margin:clamp(2.2rem,5vw,3.6rem) 0 0;background:#fff;color:#12313a;border-radius:var(--radius);overflow:hidden;box-shadow:0 26px 60px -26px rgba(0,0,0,.5)}
+.hx-voice-media{position:relative;background:var(--mist);min-height:100%}
+.hx-voice-media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block;aspect-ratio:4/5}
+.hx-voice-media figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.6rem 1.1rem .95rem;background:linear-gradient(0deg,rgba(5,38,40,.85) 0%,rgba(5,38,40,.55) 55%,rgba(5,38,40,0) 100%);color:#fff;font:600 .86rem/1.35 var(--body)}
+.hx-voice-quote{margin:0;padding:clamp(1.6rem,3.5vw,3rem) clamp(1.4rem,3.5vw,3.2rem);display:flex;flex-direction:column;justify-content:center}
+.hx-voice-k{margin:0 0 1rem;font:700 .8rem/1.2 var(--logo);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep)}
+.hx-voice-text{position:relative;margin:0;font:500 clamp(1.12rem,1rem + .55vw,1.45rem)/1.55 var(--body);color:#12313a}
+.hx-voice-text:before{content:"";display:block;width:54px;height:5px;border-radius:3px;background:var(--pink);margin:0 0 1rem}
+.hx-voice-cite{margin:1.3rem 0 0;padding-top:1rem;border-top:1px solid var(--line);color:var(--teal-deep)}
+.hx-voice-cite b{display:block;font:800 1.05rem/1.3 var(--body)}
+.hx-voice-cite small{display:block;font:500 .95rem/1.4 var(--body);color:var(--muted);margin-top:.1rem}
+@media (max-width:860px){
+ .hx-voice{grid-template-columns:1fr}
+ .hx-voice-media img{aspect-ratio:4/5;max-height:none}
+}
