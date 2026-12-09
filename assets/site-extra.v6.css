@@ -186,3 +186,19 @@ body[data-page=sponsored] .page-hero h1{overflow-wrap:break-word}
 /* Stories: Giselle Schultz volunteer quote (preview, Dec 8 2026) */
 blockquote.story-quote-long{margin:0;max-width:34ch;font-size:clamp(1.2rem,1.05rem + .7vw,1.6rem);font-weight:600;line-height:1.4;letter-spacing:-.01em}
 .giselle-cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:2.6rem 1.1rem .95rem;background:linear-gradient(0deg,rgba(5,38,40,.85) 0%,rgba(5,38,40,.55) 55%,rgba(5,38,40,0) 100%);color:#fff;font:600 .9rem/1.35 var(--body)}
+
+/* Stories: Grace Harding volunteer quote, no photo (preview, Dec 8 2026) */
+.grace-mark{position:relative;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;background:linear-gradient(160deg,var(--teal-deep) 0%,#0b8d8b 100%);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;color:#fff;text-align:center;padding:2rem}
+.grace-mark:before,.grace-mark:after{content:"";position:absolute;pointer-events:none}
+.grace-mark:before{width:62%;aspect-ratio:1;right:-18%;top:-16%;background:rgba(255,255,255,.07);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.grace-mark:after{width:46%;aspect-ratio:1;left:-14%;bottom:-12%;background:rgba(159,240,234,.10);clip-path:polygon(50% 0,100% 100%,0 100%);transform:rotate(180deg)}
+.grace-mark-q{font:700 clamp(6rem,11vw,9.5rem)/.62 Georgia,"Times New Roman",serif;color:#9ff0ea;margin-bottom:.6rem}
+.grace-mark-ini{font:800 clamp(3rem,6vw,4.6rem)/1 var(--display);letter-spacing:.1em;color:#fff}
+.grace-mark-name{margin-top:.7rem;font:700 .82rem/1.2 var(--logo);letter-spacing:.18em;text-transform:uppercase;color:#bff4ef}
+.grace-quote p{margin:0}
+.grace-quote p+p{margin-top:.9em}
+@media (max-width:820px){
+ .grace-mark{aspect-ratio:auto;min-height:0;padding:2.2rem 1.5rem 2rem}
+ .grace-mark-q{font-size:5rem;margin-bottom:.2rem}
+ .grace-mark-ini{font-size:2.6rem}
+}
