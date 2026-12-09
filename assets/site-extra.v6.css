@@ -197,18 +197,9 @@ blockquote.story-quote-long{margin:0;max-width:34ch;font-size:clamp(1.2rem,1.05r
 /* Keep the headshot still and uncropped: no parallax zoom on this photo. */
 #melissa .melissa-photo>img{height:100%;object-fit:cover;object-position:50% 0%;transform:none!important}
 
-/* Stories: Melissa + Anthony (Bubba) Mazzola couple card, replacing Melissa's solo card (Dec 8 2026). Design: mazzola-card v3. */
-#melissa .mz{--mz-teal:#08B2AF;--mz-teal-deep:#067f7d;--mz-ink:#0b2540;--mz-soft:#e8f8f7;display:grid;grid-template-columns:1.25fr 1fr;max-width:1080px;margin-inline:auto;border-radius:24px;overflow:hidden;background:#fff;border:1px solid #cfeeed;box-shadow:0 18px 50px rgba(8,178,175,.18);color:var(--mz-ink);font-family:Figtree,system-ui,sans-serif;line-height:1.55}
-#melissa .mz>*{min-width:0}
-#melissa .mz-hero{margin:0;position:relative;background:var(--mz-teal);overflow:hidden}
-#melissa .mz-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% 35%}
-#melissa .mz-body{padding:36px 36px 32px;border-top:8px solid var(--mz-teal)}
-#melissa .mz-eyebrow{margin:0 0 6px;font:700 12px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mz-teal-deep)}
-#melissa .mz-title{margin:0 0 12px;font:800 clamp(26px,3.2vw,36px)/1.12 Montserrat,sans-serif;color:var(--mz-ink);text-transform:none;letter-spacing:normal;max-width:none;text-wrap:wrap}
-#melissa .mz-cap{font-size:19px;line-height:1.55;margin:0 0 20px}
-#melissa .mz-cap b{color:var(--mz-teal-deep)}
-#melissa .mz-q{display:block;margin:0 0 14px;padding:16px 18px;background:var(--mz-soft);border-left:5px solid var(--mz-teal);border-radius:0 14px 14px 0}
-#melissa .mz-q p{margin:0 0 8px;font-size:14.5px;line-height:1.55}
-#melissa .mz-q cite{display:inline;font:700 13px Montserrat,sans-serif;font-style:normal;color:var(--mz-teal-deep)}
-#melissa .mz-q small{font-weight:500}
-@media(max-width:760px){#melissa .wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}#melissa .mz{grid-template-columns:1fr}#melissa .mz-hero{aspect-ratio:3/2}#melissa .mz-body{padding:24px 20px}}
+/* Stories: Mazzola couple story built like Giselle's and Grace's (standard split + story quote), with a tight 4:5 crop of the boat photo a9-182 (preview, Dec 8 2026) */
+/* Keep the couple photo still: no parallax zoom, so both faces stay whole. */
+#melissa .mazzola-photo>img{height:100%;object-fit:cover;object-position:50% 50%;transform:none!important}
+#melissa .mz-story-title{font-family:Montserrat,"Figtree",sans-serif;font-size:clamp(1.6rem,1.3rem + 1.2vw,2.2rem);text-transform:none;letter-spacing:-.01em;text-wrap:wrap;max-width:20ch}
+#melissa .mz-story-cap{margin:0;font-size:var(--step-0);line-height:1.55}
+#melissa .mz-story-cap b{color:var(--teal-deep)}
