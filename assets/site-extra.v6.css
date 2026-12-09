@@ -192,3 +192,7 @@ blockquote.story-quote-long{margin:0;max-width:34ch;font-size:clamp(1.2rem,1.05r
 .grace-quote p+p{margin-top:.9em}
 /* Keep the headshot still and uncropped: no parallax zoom on this photo. */
 #grace .grace-photo>img{height:100%;object-fit:cover;object-position:50% 0%;transform:none!important}
+
+/* Stories: Melissa Mazzola volunteer quote, with her Kootenai Health headshot (preview, Dec 8 2026) */
+/* Keep the headshot still and uncropped: no parallax zoom on this photo. */
+#melissa .melissa-photo>img{height:100%;object-fit:cover;object-position:50% 0%;transform:none!important}
