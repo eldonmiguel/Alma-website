@@ -1,5 +1,5 @@
-/* Upcoming trips block (Home + Volunteer info). Navy band, white cards, coral date badge + button, gold for "dates TBA". */
-.ut{--ut-navy:#0C4A60;--ut-mint:#DDF3F2;--ut-coral:#E04A2F;--ut-coral-d:#C73A21;--ut-gold:#F6B545;position:relative;background:var(--ut-navy);color:#fff;padding-block:clamp(2.2rem,5vw,4rem);scroll-margin-top:90px}
+/* Upcoming trips block (Home + Volunteer info). Navy band, white cards, pink (--pink-deep #c42a66) date badge + button + hero "Next trip" pill, gold (--sun) for "dates TBA". */
+.ut{--ut-navy:#0C4A60;--ut-mint:#DDF3F2;--ut-coral:var(--pink-deep,#c42a66);--ut-coral-d:var(--pink-deep,#c42a66);--ut-gold:#F6B545;position:relative;background:var(--ut-navy);color:#fff;padding-block:clamp(2.2rem,5vw,4rem);scroll-margin-top:90px}
 .ut--top{padding-top:calc(9.6rem + env(safe-area-inset-top,0px))}
 @media (min-width:700px){.ut--top{padding-top:9.2rem}}
 @media (min-width:1280px){.ut--top{padding-top:8.6rem}}
@@ -23,7 +23,7 @@
 .ut-loc{font-weight:700;color:#12313a}
 .ut-need span{font-weight:800;color:var(--ut-navy)}
 .ut-act{grid-area:a;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
-.ut-btn{flex:1 1 110px;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border-radius:999px;background:var(--ut-coral);color:#fff;text-decoration:none;font:800 1.1rem/1 var(--body);box-shadow:0 10px 22px -10px rgba(224,74,47,.9);transition:transform .2s var(--ease),background .2s}
+.ut-btn{flex:1 1 110px;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.55rem 1rem;border-radius:999px;background:var(--ut-coral);color:#fff;text-decoration:none;font:800 1.1rem/1 var(--body);box-shadow:0 10px 22px -10px rgba(196,42,102,.9);transition:transform .2s var(--ease),background .2s}
 .ut-btn:hover,.ut-btn:focus-visible{background:var(--ut-coral-d);transform:translateY(-2px)}
 .ut-btn svg{width:20px;height:20px;flex:none}
 .ut-more{font:700 .9rem/1.2 var(--body);color:var(--ut-navy);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
@@ -50,10 +50,10 @@
  .ut-more{text-align:center}
 }
 /* "Next trip" pill in the home hero */
-.ut-pill{display:inline-flex;align-items:center;gap:.5rem .6rem;flex-wrap:wrap;max-width:100%;margin:0 0 .6rem;padding:.5rem .95rem;border-radius:999px;background:var(--ut-coral,#E04A2F);color:#fff;text-decoration:none;font:600 .92rem/1.25 var(--body);box-shadow:0 10px 26px -10px rgba(0,0,0,.55)}
+.ut-pill{display:inline-flex;align-items:center;gap:.5rem .6rem;flex-wrap:wrap;max-width:100%;margin:0 0 .6rem;padding:.5rem .95rem;border-radius:999px;background:var(--pink-deep,#c42a66);color:#fff;text-decoration:none;font:600 .92rem/1.25 var(--body);box-shadow:0 10px 26px -10px rgba(0,0,0,.55)}
 .hx-hero-in>.ut-pill{align-self:flex-start;width:fit-content;max-width:min(100%,680px);margin-bottom:.7rem}
-.ut-pill:hover{background:#C73A21}
-.ut-pill .ut-bar-k{font:800 .72rem/1 var(--logo);letter-spacing:.12em;text-transform:uppercase;background:#fff;color:#C73A21;border-radius:999px;padding:.3rem .55rem}
+.ut-pill:hover{background:var(--pink-deep,#c42a66)}
+.ut-pill .ut-bar-k{font:800 .72rem/1 var(--logo);letter-spacing:.12em;text-transform:uppercase;background:#fff;color:var(--pink-deep,#c42a66);border-radius:999px;padding:.3rem .55rem}
 .ut-pill b{font-weight:800}
 .ut-pill .ut-bar-t{display:none}
 .ut-pill .ut-bar-go{display:inline-flex;align-items:center;gap:.3rem;font-weight:800;text-decoration:underline;text-underline-offset:3px}
