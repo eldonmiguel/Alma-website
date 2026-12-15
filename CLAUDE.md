@@ -88,7 +88,7 @@
 - Payment deadline or deposit: don't invent one, and don't say the Hub checklist shows a due date (it shows the amount only). Say the amount for your mission is shown on the volunteer's Hub checklist.
 - Never "tent clinic". The approved trust line is "A modern private hospital with Guatemalan surgeons."
 - Never "Your hands belong here". No DM or comment-to-DM prompts. No invented stats, quotes or patient details.
-- Spanish: "proveedores de anestesia", never "anestesiólogos". Footer column heading is "Explorar".
+- Spanish: never "proveedor(es)" for health-care providers (in Guatemala it reads as "supplier"). Use "anestesiólogos y enfermeros anestesistas" for anesthesia providers and "profesionales de salud con licencia" for licensed providers ("proveedor de DAF" is fine: that is a company). Footer column heading is "Explorar".
 
 ## Spanish (es/ pages): Guatemalan Spanish, reviewed with Ruth
 - Use informal tú everywhere ("Inscríbete", "Dona", "tu donación"), as Guatemalans do with volunteers. Never usted or vos.
