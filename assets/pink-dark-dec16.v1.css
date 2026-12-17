@@ -1,0 +1,18 @@
+/* Dec 16, 2026 (preview): darker pink #C42A66 wherever white text or icons sit on pink.
+   Pink text, borders and decorative pink accents stay #E74280. Turquoise unchanged. */
+.btn:not(.teal):not(.ghost):not(.white):not(.navy):not(.ghost-dark):not(.hub-cta){--b:#C42A66}
+.skip,
+.need-btn,
+.sp-flag-k,
+.sp-badge,
+.sp-home-tag,
+.vi-ribbon,
+.vi-flow>li:nth-child(even) .vi-n,
+.hx-cta-don,
+.hx-big-don,
+.hx-s-don,
+.video .play,
+.x-pc,
+.x-th-cta{background-color:#C42A66}
+.x-trips a:hover .x-t-go,.x-trips a:focus-visible .x-t-go,
+.x-lines a:hover .x-give,.x-lines a:focus-visible .x-give{background-color:#C42A66}
