@@ -1,0 +1,33 @@
+/* Five-page polish preview (Dec 18, 2026): Contact, Board, Volunteer info, About, Stories. EN + ES.
+   Brand colors only: turquoise #08B2AF, darker pink #C42A66 (white text), pink accent #E74280. */
+
+/* Board: shorter hero so the first board cards show sooner; faces stay framed (object-position 50% 0%). */
+body[data-page=board] .page-hero .hero-inner{min-height:min(72svh,680px)}
+@media (max-width:760px){body[data-page=board] .page-hero .hero-inner{min-height:min(62svh,520px)}}
+.fp-sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Contact: copy buttons on EIN and mailing address; quick Donate / 2027 dates line. */
+.info-list dd.fp-addr{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-start}
+.info-list dd.fp-addr>span{display:block}
+.fp-quick{margin:1.6rem 0 0;padding:1rem 1.15rem;border-radius:14px;background:var(--mist,#e6f6f5);border-left:4px solid #08B2AF;line-height:1.6}
+.fp-quick b{color:var(--teal-deep,#0a7374)}
+.fp-quick a{color:var(--teal-deep,#0a7374);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.fp-quick .fp-sep{color:#E74280;font-weight:800;padding:0 .35rem}
+
+/* About: compact mid-page 2027 volunteer + $5/mo give strip. */
+.fp-strip{padding-block:clamp(1.4rem,3vw,2.2rem)}
+.fp-strip-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 1.6rem;background:#fff;border:1px solid var(--line,#d6e7e7);border-top:5px solid #08B2AF;border-radius:18px;padding:clamp(1.1rem,2.5vw,1.6rem) clamp(1.1rem,3vw,2rem);box-shadow:0 14px 34px -26px rgba(15,42,61,.45)}
+.fp-strip-in p{margin:0;font:800 clamp(1.15rem,1rem + .6vw,1.45rem)/1.3 var(--logo,inherit);color:var(--teal-deep,#0a7374)}
+.fp-strip-acts{display:flex;flex-wrap:wrap;gap:.7rem}
+.fp-strip .btn.teal{background:#08B2AF}
+@media (max-width:600px){.fp-strip-acts{width:100%}.fp-strip-acts .btn{flex:1 1 100%;justify-content:center}}
+
+/* Stories: role jump chips + copy story link buttons. */
+.fp-jump{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .6rem;margin:0 0 1.4rem}
+.fp-jump-label{font-weight:800;color:var(--teal-deep,#0a7374);margin-right:.3rem}
+.fp-chip{display:inline-flex;align-items:center;min-height:40px;padding:.45rem .95rem;border-radius:999px;border:1.5px solid #08B2AF;background:#fff;color:var(--teal-deep,#0a7374);font-weight:700;font-size:.92rem;text-decoration:none;line-height:1.2}
+.fp-chip:hover,.fp-chip:focus-visible{background:#08B2AF;color:#fff}
+.fp-chip:focus-visible,.fp-copylink:focus-visible{outline:3px solid #C42A66;outline-offset:2px}
+.fp-copylink{justify-self:start;align-self:start;width:max-content;display:inline-flex;align-items:center;gap:.45rem;min-height:40px;margin-top:.2rem;padding:.45rem .95rem;border-radius:999px;border:1.5px solid #08B2AF;background:transparent;color:var(--teal-deep,#0a7374);font:700 .86rem/1 var(--body,inherit);cursor:pointer}
+.fp-copylink:hover{background:#e6f6f5}
+.story[id]{scroll-margin-top:calc(var(--nav-h,70px) + 16px)}
