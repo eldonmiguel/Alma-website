@@ -301,25 +301,14 @@ fieldset.px-field{border:0;padding:0;margin:0}
 <!-- 5 -->
 <section class="px-sec" id="s5" aria-labelledby="s5-h">
 <h2 class="px-sec-h" id="s5-h"><span class="px-num" aria-hidden="true">5</span>Tipo de intervención o especialidad médica</h2>
-<fieldset class="px-field"><legend class="px-legend">Elige la especialidad médica relacionada con tu <span class="px-nw">solicitud&nbsp;<span class="px-req">*</span></span></legend>
-<p class="px-group-title">Especialidades de nuestras jornadas</p>
-<div class="px-opts cols">
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Otorrinolaringología (ORL)" required data-toggle="especialidad"><span>Otorrinolaringología (ORL)</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Cirugía general" data-toggle="especialidad"><span>Cirugía general</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Ortopedia y traumatología" data-toggle="especialidad"><span>Ortopedia y traumatología</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Artroscopia" data-toggle="especialidad"><span>Artroscopia</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Gastroenterología / endoscopia" data-toggle="especialidad"><span>Gastroenterología / endoscopia</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Ginecología" data-toggle="especialidad"><span>Ginecología</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Oftalmología / cataratas" data-toggle="especialidad"><span>Oftalmología / cataratas</span></label>
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Odontología" data-toggle="especialidad"><span>Odontología</span></label>
+<div class="px-field">
+<label for="p-especialidad">Elige la especialidad médica relacionada con tu <span class="px-nw">solicitud&nbsp;<span class="px-req">*</span></span></label>
+<select id="p-especialidad" name="especialidad" required aria-describedby="p-esp-h">
+<option value="">Elige una especialidad…</option>
+</select>
+<p class="px-kind" id="p-esp-h">ALMA da prioridad a las especialidades de sus jornadas programadas. Si tu caso es de otra especialidad, elige «Otra especialidad» y cuéntanos: nuestro equipo lo revisará y te orientará.</p>
+<div class="px-cond" id="cond-esp" hidden><div class="px-field"><label for="p-esp-otra">¿Qué especialidad necesitas?&nbsp;<span class="px-req">*</span></label><input id="p-esp-otra" name="especialidad_otra" type="text"></div></div>
 </div>
-<p class="px-group-title">Otra especialidad</p>
-<div class="px-opts">
-<label class="px-opt-card"><input type="radio" name="especialidad" value="Otra especialidad" data-toggle="especialidad"><span>Otra especialidad</span></label>
-</div>
-<p class="px-kind">ALMA da prioridad a las especialidades de sus jornadas programadas. Si tu caso es de otra especialidad, igual puedes enviarlo: nuestro equipo lo revisará y te orientará.</p>
-<div class="px-cond" id="cond-esp" hidden><div class="px-field"><label for="p-esp-otra">¿Qué especialidad necesitas?</label><input id="p-esp-otra" name="especialidad_otra" type="text"></div></div>
-</fieldset>
 <div class="px-field"><label for="p-proc">¿Qué intervención quirúrgica o procedimiento <span class="px-nw">necesitas?&nbsp;<span class="px-req">*</span></span></label><textarea id="p-proc" name="procedimiento" rows="3" required aria-describedby="p-proc-h"></textarea><p class="px-hint" id="p-proc-h">Describe el procedimiento que te han indicado. Si no conoces el nombre, puedes explicar tu condición médica.</p></div>
 <fieldset class="px-field"><legend class="px-legend">¿La cirugía ya fue programada?</legend>
 <div class="px-opts cols cols3">
@@ -426,6 +415,73 @@ fieldset.px-field{border:0;padding:0;margin:0}
     if(el.type==='checkbox'&&el.closest('.consent')) return el.closest('.consent').textContent.replace('*','').trim().slice(0,70)+'…';
     var l=el.id&&form.querySelector('label[for="'+el.id+'"]'); return l?l.textContent.replace('*','').replace('(opcional)','').trim():el.name;
   }
+  
+  /* Canonical specialties loader (/data/specialties.json with inline fallback for file://) */
+  (function(){
+    var FALLBACK_GROUPS=[{id:'orthopedics',label_en:'Orthopedics',label_es:'Ortopedia'}];
+    var FALLBACK_SPECS=[
+      {order:1,id:'general_surgery',label_en:'General surgery',label_es:'Cirugía general',group:null},
+      {order:2,id:'ent',label_en:'ENT (otolaryngology)',label_es:'ORL (otorrinolaringología)',group:null},
+      {order:3,id:'endoscopy',label_en:'Endoscopy (colonoscopies and endoscopies)',label_es:'Endoscopía (colonoscopías y endoscopías)',group:null},
+      {order:4,id:'orthopedics_arthroscopy',label_en:'Arthroscopy (arthroscopic procedures)',label_es:'Artroscopía (procedimientos artroscópicos)',group:'orthopedics'},
+      {order:5,id:'orthopedics_total_joints',label_en:'Total joints (shoulder, knee, and hip replacements)',label_es:'Prótesis articulares (reemplazo de hombro, rodilla y cadera)',group:'orthopedics'},
+      {order:6,id:'gynecology',label_en:'Gynecology',label_es:'Ginecología',group:null},
+      {order:7,id:'plastic_surgery',label_en:'Plastic surgery',label_es:'Cirugía plástica',group:null},
+      {order:8,id:'ophthalmology',label_en:'Ophthalmology (cataract surgery)',label_es:'Oftalmología (cirugía de cataratas)',group:null},
+      {order:9,id:'dental_oral_surgery',label_en:'Dental and oral surgery',label_es:'Odontología y cirugía oral',group:null},
+      {order:10,id:'endocrine_surgery',label_en:'Endocrine surgery',label_es:'Cirugía endocrina',group:null},
+      {order:11,id:'urology',label_en:'Urology',label_es:'Urología',group:null},
+      {order:12,id:'pediatric_surgery',label_en:'Pediatric surgery',label_es:'Cirugía pediátrica',group:null}
+    ];
+    var sel=document.getElementById('p-especialidad');
+    var condEsp=document.getElementById('cond-esp');
+    var espOtra=document.getElementById('p-esp-otra');
+    if(!sel) return;
+    function populate(data){
+      var specs=(data&&Array.isArray(data.specialties)&&data.specialties.length)?data.specialties.slice():FALLBACK_SPECS;
+      var groups=(data&&Array.isArray(data.groups)&&data.groups.length)?data.groups:FALLBACK_GROUPS;
+      var groupMap={};
+      groups.forEach(function(g){groupMap[g.id]=g.label_es||g.label_en||g.id;});
+      specs.sort(function(a,b){return (a.order||0)-(b.order||0);});
+      var prev=sel.value;
+      sel.innerHTML='';
+      var ph=document.createElement('option');
+      ph.value=''; ph.textContent='Elige una especialidad…';
+      sel.appendChild(ph);
+      var openGroups={};
+      specs.forEach(function(s){
+        var opt=document.createElement('option');
+        opt.value=s.id;
+        opt.textContent=s.label_es;
+        if(s.group){
+          if(!openGroups[s.group]){
+            var og=document.createElement('optgroup');
+            og.label=groupMap[s.group]||s.group;
+            sel.appendChild(og);
+            openGroups[s.group]=og;
+          }
+          openGroups[s.group].appendChild(opt);
+        }else{
+          sel.appendChild(opt);
+        }
+      });
+      var otherOpt=document.createElement('option');
+      otherOpt.value='other';
+      otherOpt.textContent='Otra especialidad';
+      sel.appendChild(otherOpt);
+      if(prev) sel.value=prev;
+      syncOther();
+    }
+    function syncOther(){
+      var isOther=sel.value==='other';
+      if(condEsp) condEsp.hidden=!isOther;
+      if(espOtra){ espOtra.required=isOther; if(!isOther) espOtra.value=''; }
+    }
+    sel.addEventListener('change',syncOther);
+    populate({specialties:FALLBACK_SPECS,groups:FALLBACK_GROUPS});
+    fetch('../data/specialties.json').then(function(r){return r.ok?r.json():null;}).then(function(d){if(d) populate(d);}).catch(function(){});
+  })();
+
   form.addEventListener('submit',function(ev){
     ev.preventDefault(); // preview: no network request is ever made
     var hp=form.querySelector('input[name="sitio_web"]');

@@ -1,0 +1,147 @@
+{
+  "name": "ALMA canonical medical specialties",
+  "version": "2026-12-23 approved — 12 canonical specialties confirmed by Mike (Total joints updated to include shoulders)",
+  "rules": [
+    "Use these exact labels everywhere: patient intake page, mission trip titles, volunteer sign-up flows.",
+    "English ENT label is 'ENT (otolaryngology)'. Never use the English spelling that starts with 'otorhino'.",
+    "Spanish ENT label is 'ORL (otorrinolaringología)'.",
+    "Orthopedics has two separate entries: arthroscopy and total joints.",
+    "Store the stable 'id' in databases; show label_en / label_es to people.",
+    "In admin trip creation/editing UI, select specialties using checkboxes from this canonical database — never free-text specialty fields."
+  ],
+  "groups": [
+    {
+      "id": "orthopedics",
+      "label_en": "Orthopedics",
+      "label_es": "Ortopedia"
+    }
+  ],
+  "specialties": [
+    {
+      "order": 1,
+      "id": "general_surgery",
+      "label_en": "General surgery",
+      "label_es": "Cirugía general",
+      "group": null
+    },
+    {
+      "order": 2,
+      "id": "ent",
+      "label_en": "ENT (otolaryngology)",
+      "label_es": "ORL (otorrinolaringología)",
+      "group": null
+    },
+    {
+      "order": 3,
+      "id": "endoscopy",
+      "label_en": "Endoscopy (colonoscopies and endoscopies)",
+      "label_es": "Endoscopía (colonoscopías y endoscopías)",
+      "group": null
+    },
+    {
+      "order": 4,
+      "id": "orthopedics_arthroscopy",
+      "label_en": "Arthroscopy (arthroscopic procedures)",
+      "label_es": "Artroscopía (procedimientos artroscópicos)",
+      "group": "orthopedics"
+    },
+    {
+      "order": 5,
+      "id": "orthopedics_total_joints",
+      "label_en": "Total joints (shoulder, knee, and hip replacements)",
+      "label_es": "Prótesis articulares (reemplazo de hombro, rodilla y cadera)",
+      "group": "orthopedics"
+    },
+    {
+      "order": 6,
+      "id": "gynecology",
+      "label_en": "Gynecology",
+      "label_es": "Ginecología",
+      "group": null
+    },
+    {
+      "order": 7,
+      "id": "plastic_surgery",
+      "label_en": "Plastic surgery",
+      "label_es": "Cirugía plástica",
+      "group": null
+    },
+    {
+      "order": 8,
+      "id": "ophthalmology",
+      "label_en": "Ophthalmology (cataract surgery)",
+      "label_es": "Oftalmología (cirugía de cataratas)",
+      "group": null
+    },
+    {
+      "order": 9,
+      "id": "dental_oral_surgery",
+      "label_en": "Dental and oral surgery",
+      "label_es": "Odontología y cirugía oral",
+      "group": null
+    },
+    {
+      "order": 10,
+      "id": "endocrine_surgery",
+      "label_en": "Endocrine surgery",
+      "label_es": "Cirugía endocrina",
+      "group": null
+    },
+    {
+      "order": 11,
+      "id": "urology",
+      "label_en": "Urology",
+      "label_es": "Urología",
+      "group": null
+    },
+    {
+      "order": 12,
+      "id": "pediatric_surgery",
+      "label_en": "Pediatric surgery",
+      "label_es": "Cirugía pediátrica",
+      "group": null
+    }
+  ],
+  "notes": [
+    "Obstetrics: June 2026 Sololá permit lists Dr. Julie and Dr. Nathan Meltzer as 'Ginecóloga/o y obstetra'; no obstetric procedures found. Kept as Gynecology per Mike.",
+    "Existing labels to align later: Supabase missions.specialties ('ENT and general surgery', 'Arthroscopy & Gynecology. GI / endoscopy: possible, to be announced', 'Total joints', 'Shoulder arthroscopy'); Hub profile SPEC_OPTS ('ENT (otolaryngology)', 'Arthroscopy / sports medicine', 'GI / endoscopy', 'Plastic & reconstructive surgery'); patient intake preview ('Otorrinolaringología (ORL)', 'Ortopedia y traumatología', 'Artroscopia', 'Gastroenterología / endoscopia')."
+  ],
+  "not_included_historical": [
+    {
+      "id": "hand_surgery",
+      "suggested_label_en": "Hand surgery",
+      "suggested_label_es": "Cirugía de mano",
+      "strength": "weak (historical overview only)",
+      "evidence": [
+        "Alma Info.pdf 'SURGICAL AND MEDICAL PROGRAMS' list includes 'hand surgery'"
+      ]
+    },
+    {
+      "id": "neurosurgery",
+      "suggested_label_en": "Neurosurgery",
+      "suggested_label_es": "Neurocirugía",
+      "strength": "weak (historical overview only)",
+      "evidence": [
+        "Alma Info.pdf 'SURGICAL AND MEDICAL PROGRAMS' list includes 'neurosurgery'"
+      ]
+    },
+    {
+      "id": "congenital_orthopedic_surgery",
+      "suggested_label_en": "Congenital orthopedic surgery",
+      "suggested_label_es": "Cirugía ortopédica congénita",
+      "strength": "weak (historical overview only; could sit under Orthopedics)",
+      "evidence": [
+        "Alma Info.pdf 'SURGICAL AND MEDICAL PROGRAMS' list includes 'congenital orthopedic surgery'"
+      ]
+    },
+    {
+      "id": "hearing_screening",
+      "suggested_label_en": "Hearing screening",
+      "suggested_label_es": "Tamizaje auditivo",
+      "strength": "weak (screening, not surgery; related to ENT)",
+      "evidence": [
+        "Alma Info.pdf 'SURGICAL AND MEDICAL PROGRAMS' list ends '...diagnostic endoscopy and colonoscopy, hearing screening.'"
+      ]
+    }
+  ]
+}
