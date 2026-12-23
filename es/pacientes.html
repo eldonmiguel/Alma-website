@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="../assets/pink-dark-dec16.v1.css">
 <link rel="stylesheet" href="../assets/five-page-polish-dec18.v1.css">
 <style>
-/* /es/pacientes trial page styles (preview, Dec 23 2026) */
+/* /es/pacientes patient request page styles (live, Dec 23 2026) */
 .px-hero .hero-inner{min-height:auto;padding-block:8.5rem 3.2rem}
 .px-hero h1{max-width:16ch}
 .px-hero .lede{max-width:54ch}
@@ -107,6 +107,11 @@ fieldset.px-field{border:0;padding:0;margin:0}
 }
 .px-done{margin-bottom:1rem}
 @media (max-width:560px){.px-done{padding-bottom:4.2rem}.px-done-btns .btn.ghost{width:calc(100% - 60px);justify-self:start}}
+.px-send-status{margin:0;font-weight:600;color:var(--teal-deep)}
+.px-send-status[hidden],.px-send-error[hidden]{display:none}
+.px-send-error{border:1.5px solid var(--pink-deep);background:color-mix(in srgb,var(--pink) 7%,#fff);border-radius:14px;padding:.9rem 1rem;color:var(--fg);display:grid;gap:.6rem;justify-items:start}
+.px-send-error p{margin:0}
+.px-submit .btn[disabled]{opacity:.65;cursor:progress}
 </style>
 </head>
 <body data-page="pacientes">
@@ -336,8 +341,10 @@ fieldset.px-field{border:0;padding:0;margin:0}
 <label class="px-check consent"><input type="checkbox" name="acepta_contacto" value="si" required><span>Acepto que el personal de Fundación ALMA se comunique conmigo para pedirme más información o darle seguimiento a mi <span class="px-nw">caso.&nbsp;<span class="px-req">*</span></span></span></label>
 </div>
 <div class="px-errors" id="px-errors" role="alert" hidden><b>Faltan algunos datos. Revisa lo siguiente:</b><ul id="px-errors-list"></ul></div>
+<div class="px-send-error" id="px-send-error" role="alert" hidden><p id="px-send-error-msg"></p><button class="btn" type="button" id="px-retry">Intentar de nuevo</button></div>
 <div class="px-submit">
-<button class="btn" type="submit">Enviar solicitud <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<button class="btn" type="submit" id="px-submit-btn">Enviar solicitud <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<p class="px-send-status" id="px-send-status" role="status" aria-live="polite" hidden>Enviando tu solicitud...</p>
 <p class="px-foot-note">Tu información se usa solo para revisar tu solicitud y se maneja de forma confidencial.</p>
 </div>
 </section>
@@ -347,14 +354,14 @@ fieldset.px-field{border:0;padding:0;margin:0}
 <span class="px-ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
 <h2>¡Gracias! Recibimos tu solicitud</h2>
 <p class="px-ref" id="px-ref"></p>
-<p>El equipo de Fundación ALMA en Guatemala, de trabajo social y enfermería, hará una revisión preliminar. Si es necesario, se comunicará contigo para continuar con la evaluación.</p>
+<p>Recibimos tu solicitud. El equipo de trabajo social y enfermería de Fundación ALMA en Guatemala la revisará de forma confidencial. Si es necesario, se comunicará contigo para continuar con la evaluación.</p>
+<p class="px-hint" id="px-files-done" hidden></p>
 <p class="px-note"><b>Recuerda:</b> enviar la solicitud no garantiza que se apruebe el apoyo. Si la trabajadora social lo considera necesario, hará una evaluación socioeconómica formal.</p>
 <p>¿Conoces a alguien que necesite una cirugía? Comparte esta página.</p>
 <div class="px-done-btns">
 <a class="btn" id="px-wa" href="https://wa.me/" target="_blank" rel="noopener">Compartir por WhatsApp</a>
 <a class="btn ghost" style="color:var(--teal-deep);--b:var(--teal-deep)" href="index.html">Volver al inicio</a>
 </div>
-<p class="px-foot-note" id="px-preview-note" hidden><b>Vista previa:</b> esta página todavía es de prueba. No se envió ni se guardó ningún dato.</p>
 </div>
 
 </div>
@@ -384,7 +391,10 @@ fieldset.px-field{border:0;padding:0;margin:0}
 <script>
 (function(){
   var form=document.getElementById('px-form'), done=document.getElementById('px-done');
-  var preview = location.protocol==='file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || /^\d+\.\d+\.\d+\.\d+$/.test(location.hostname);
+  // Local copies (file://, localhost) only run a dry check against the server: nothing is saved or emailed.
+  var localCheck = location.protocol==='file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || /^\d+\.\d+\.\d+\.\d+$/.test(location.hostname);
+  var ENDPOINT='https://gpvantwhxxhytjuilcff.supabase.co/functions/v1/patient-intake';
+  var MAX_FILES=6, MAX_FILE=10*1024*1024, MAX_TOTAL=25*1024*1024;
   // Age
   var dob=document.getElementById('p-dob'), age=document.getElementById('p-edad'), ageV=document.getElementById('p-edad-v');
   function calcAge(){
@@ -406,7 +416,7 @@ fieldset.px-field{border:0;padding:0;margin:0}
     if(name==='especialidad'){var e=document.getElementById('cond-esp');e.hidden=val!=='Otra especialidad'; if(e.hidden){e.querySelector('input').value='';}}
   }
   form.addEventListener('change',function(ev){var t=ev.target; if(t.dataset&&t.dataset.toggle) sync(t.dataset.toggle); if(t.getAttribute('aria-invalid')) t.removeAttribute('aria-invalid');});
-  // Files (preview: list names only, nothing is uploaded)
+  // Files: listed here and sent with the request (stored privately in Supabase for ALMA staff).
   var fi=document.getElementById('p-files'), fl=document.getElementById('p-files-list');
   fi.addEventListener('change',function(){fl.innerHTML='';[].forEach.call(fi.files,function(f){var li=document.createElement('li');li.textContent=f.name+' ('+Math.max(1,Math.round(f.size/1024))+' KB)';fl.appendChild(li);});});
   // Labels for error summary
@@ -482,9 +492,100 @@ fieldset.px-field{border:0;padding:0;margin:0}
     fetch('../data/specialties.json').then(function(r){return r.ok?r.json():null;}).then(function(d){if(d) populate(d);}).catch(function(){});
   })();
 
+  // Build the JSON payload from the form
+  function collect(){
+    var d={};
+    [].forEach.call(form.elements,function(el){
+      if(!el.name||el.name==='archivos'||el.disabled) return;
+      if(el.type==='radio'){ if(el.checked) d[el.name]=el.value; else if(!(el.name in d)) d[el.name]=''; return; }
+      if(el.type==='checkbox'){
+        if(el.name==='tipo_estudio'){ d.tipo_estudio=d.tipo_estudio||[]; if(el.checked) d.tipo_estudio.push(el.value); return; }
+        d[el.name]=el.checked?(el.value||'si'):''; return;
+      }
+      if(el.type==='file'||el.type==='submit'||el.type==='button') return;
+      d[el.name]=el.value;
+    });
+    return d;
+  }
+  function readFile(f){
+    return new Promise(function(res,rej){
+      var r=new FileReader();
+      r.onload=function(){res({name:f.name,type:(f.type||'').toLowerCase(),size:f.size,data:String(r.result)});};
+      r.onerror=function(){rej(new Error('read'));};
+      r.readAsDataURL(f);
+    });
+  }
+  function fileProblem(){
+    var fs=[].slice.call(fi.files||[]), total=0;
+    if(fs.length>MAX_FILES) return 'Puedes subir hasta '+MAX_FILES+' archivos. Quita algunos e inténtalo de nuevo.';
+    for(var i=0;i<fs.length;i++){
+      var t=(fs[i].type||'').toLowerCase();
+      if(!(/^image\//.test(t)||t==='application/pdf')) return 'Solo puedes subir fotos o archivos PDF. Revisa «'+fs[i].name+'».';
+      if(fs[i].size>MAX_FILE) return 'El archivo «'+fs[i].name+'» pesa más de 10 MB. Sube una versión más liviana.';
+      total+=fs[i].size;
+    }
+    if(total>MAX_TOTAL) return 'Los archivos juntos pesan más de 25 MB. Quita algunos o sube versiones más livianas.';
+    return '';
+  }
+  var btn=document.getElementById('px-submit-btn'), btnHTML=btn.innerHTML;
+  var statusEl=document.getElementById('px-send-status'), errBox=document.getElementById('px-send-error'), errMsg=document.getElementById('px-send-error-msg');
+  var sending=false;
+  function setSending(on){
+    sending=on; btn.disabled=on; statusEl.hidden=!on;
+    btn.innerHTML=on?'Enviando tu solicitud...':btnHTML;
+    form.setAttribute('aria-busy',on?'true':'false');
+  }
+  function showSendError(msg){
+    errMsg.textContent=msg; errBox.hidden=false; errBox.scrollIntoView({block:'center',behavior:'smooth'});
+  }
+  var FIELD_MSG={
+    archivos:'No pudimos leer uno de los archivos. Quítalo o vuelve a elegirlo e inténtalo de nuevo.',
+    archivos_tipo:'Solo puedes subir fotos o archivos PDF. Revisa los archivos e inténtalo de nuevo.',
+    archivos_tamano:'Uno de los archivos es demasiado grande (máximo 10 MB por archivo y 25 MB en total).'
+  };
+  function send(){
+    if(sending) return;
+    errBox.hidden=true;
+    var fp=fileProblem();
+    if(fp){ showSendError(fp); return; }
+    var payload=collect();
+    if(localCheck) payload.dry_run=true;
+    setSending(true);
+    Promise.all([].map.call(fi.files||[],readFile)).then(function(files){
+      if(files.length) payload.archivos=files;
+      var ctrl=window.AbortController?new AbortController():null;
+      var timer=ctrl?setTimeout(function(){ctrl.abort();},90000):null;
+      return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:ctrl?ctrl.signal:undefined})
+        .then(function(r){ if(timer) clearTimeout(timer); return r.json().catch(function(){return {};}).then(function(j){return {status:r.status,body:j};}); });
+    }).then(function(res){
+      setSending(false);
+      var j=res.body||{};
+      if(res.status===200&&j.ok){
+        var ref=j.reference||'';
+        document.getElementById('px-ref').textContent=ref?('Número de referencia: '+ref):(j.dry_run?'Prueba local: la solicitud es válida (no se guardó nada).':'');
+        var fd=document.getElementById('px-files-done');
+        if(fd&&typeof j.files_failed==='number'&&j.files_failed>0){ fd.hidden=false; fd.textContent='Nota: no pudimos guardar '+j.files_failed+' de tus archivos. El equipo te los puede pedir cuando se comunique contigo.'; }
+        var url='https://aloveformissionsabroad.com/es/pacientes';
+        document.getElementById('px-wa').href='https://wa.me/?text='+encodeURIComponent('Mira esta página de Fundación ALMA para solicitar apoyo para una cirugía: '+url);
+        form.hidden=true; done.hidden=false; done.focus({preventScroll:true});
+        var top=done.getBoundingClientRect().top+window.scrollY-90; window.scrollTo({top:top,behavior:'smooth'});
+        return;
+      }
+      if(res.status===400&&j.fields&&j.fields.length){
+        var f=j.fields[0];
+        showSendError(FIELD_MSG[f]||'Algunos datos no se pudieron enviar. Revisa que todos los campos obligatorios estén bien llenos e inténtalo de nuevo.');
+        return;
+      }
+      showSendError('No pudimos enviar tu solicitud en este momento. Tus respuestas siguen aquí: espera un momento e intenta de nuevo.');
+    }).catch(function(){
+      setSending(false);
+      showSendError('No pudimos enviar tu solicitud. Revisa tu conexión a internet e intenta de nuevo. Tus respuestas siguen aquí.');
+    });
+  }
+  document.getElementById('px-retry').addEventListener('click',function(){ send(); });
+
   form.addEventListener('submit',function(ev){
-    ev.preventDefault(); // preview: no network request is ever made
-    var hp=form.querySelector('input[name="sitio_web"]');
+    ev.preventDefault();
     var bad=[], seen={};
     [].forEach.call(form.elements,function(el){
       if(!el.willValidate||el.validity.valid) { if(el.removeAttribute) el.removeAttribute('aria-invalid'); return; }
@@ -499,14 +600,7 @@ fieldset.px-field{border:0;padding:0;margin:0}
       return;
     }
     box.hidden=true;
-    if(hp&&hp.value){ /* honeypot filled: pretend success, store nothing */ }
-    var ref='ALMA-P-'+String(Math.floor(1000+Math.random()*8999));
-    document.getElementById('px-ref').textContent='Número de referencia: '+ref;
-    var url='https://aloveformissionsabroad.com/es/pacientes';
-    document.getElementById('px-wa').href='https://wa.me/?text='+encodeURIComponent('Mira esta página de Fundación ALMA para solicitar apoyo para una cirugía: '+url);
-    document.getElementById('px-preview-note').hidden=false; // static preview: nothing is sent or stored
-    form.hidden=true; done.hidden=false; done.focus({preventScroll:true});
-    var top=done.getBoundingClientRect().top+window.scrollY-90; window.scrollTo({top:top,behavior:'smooth'});
+    send();
   });
 })();
 </script>
