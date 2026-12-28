@@ -83,6 +83,40 @@ html, body {
   white-space: nowrap;
 }
 
+@media (max-width: 520px) {
+  .site-header .wrap {
+    gap: 0.45rem;
+    padding-inline: 14px;
+  }
+  .site-header .brand {
+    min-width: 0;
+    flex-shrink: 1;
+    gap: 0.5rem;
+  }
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark {
+    width: 48px;
+    height: 24px;
+  }
+  .site-header .brand-name {
+    font-size: 1.12rem;
+    letter-spacing: 0.12em;
+  }
+  .site-header .brand-name small {
+    white-space: normal;
+    max-width: 22ch;
+    font-size: 0.5rem;
+    line-height: 1.18;
+    letter-spacing: 0.08em;
+    margin-top: 0.14rem;
+  }
+  .site-header .lang-switch,
+  .site-header .nav-toggle {
+    flex-shrink: 0;
+  }
+}
+
 /* Header nav typography & active indicator */
 .site-header .nav {
   gap: 0.1rem;
