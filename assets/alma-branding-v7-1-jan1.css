@@ -1,0 +1,2393 @@
+/* ALMA Homepage Branding v5 (Dec 27, 2026) — True ALMA Turquoise (#08B2AF) + Yellow (#F6B545) & Pink (#E74280) pops,
+   zero dark green, zero blue-vs-green clash, seamless solid-to-transparent transitions & feathered figures across every section.
+   Scoped to EN index.html and ES es/index.html only. Zero white sticker boxes around logos. */
+:root {
+  --alma-teal: #08B2AF;
+  --alma-teal-bright: #19C6C2;
+  --alma-teal-hover: #069A97;
+  --alma-teal-rich: #068C8A;
+  --alma-teal-ink: #067876;
+  --alma-teal-deep: #0B4647;
+  --alma-ink: #0C3A3B;
+  --alma-mist: #EFFBFB;
+  --alma-mist-2: #E2F7F6;
+  --alma-line: rgba(8, 178, 175, 0.22);
+  --alma-pink: #E74280;
+  --alma-pink-deep: #D12F6C;
+  --alma-pink-hover: #B8245B;
+  --alma-sun: #F6B545;
+  --alma-sun-soft: #FFE4A8;
+  --mist: #EFFBFB;
+  --line: rgba(8, 178, 175, 0.22);
+  --teal: #08B2AF;
+  --teal-deep: #068C8A;
+  --navy: #0B4647;
+}
+
+html, body {
+  background: #ffffff;
+}
+
+/* ===== 1. CRISP WHITE STICKY HEADER (UNBOXED VIBRANT ALMA TURQUOISE LOGO) ===== */
+body[data-page="home"] .site-header,
+.site-header.solid {
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  border-bottom: 1px solid rgba(8, 178, 175, 0.16);
+  box-shadow: 0 2px 16px rgba(6, 140, 138, 0.06);
+  color: var(--alma-ink);
+}
+
+/* Subtle 3px ALMA signature tri-color hairline along the very top edge */
+.site-header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--alma-teal) 0%, var(--alma-teal) 62%, var(--alma-sun) 82%, var(--alma-pink) 100%);
+  pointer-events: none;
+}
+
+.site-header .wrap {
+  gap: clamp(0.5rem, 0.85vw, 0.9rem);
+  padding-block: 0.76rem;
+  min-height: 86px;
+}
+
+.brand {
+  gap: 0.95rem;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  flex-shrink: 0;
+}
+
+.brand-mark,
+.site-header.solid .brand-mark,
+.site-header:not(.solid) .brand-mark {
+  width: 102px;
+  height: 50px;
+  background: var(--alma-teal);
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  transition: transform 0.25s var(--ease);
+}
+
+.brand:hover .brand-mark {
+  transform: translateY(-1px);
+}
+
+.site-header .brand-name {
+  display: block !important;
+  font: 800 1.72rem/0.94 var(--logo);
+  letter-spacing: 0.14em;
+  color: #085A5B;
+}
+
+.site-header .brand-name small {
+  display: block !important;
+  font: 700 0.64rem/1.22 var(--logo);
+  letter-spacing: 0.145em;
+  text-transform: uppercase;
+  color: var(--alma-teal-ink);
+  opacity: 1;
+  margin-top: 0.22rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .site-header .wrap {
+    min-height: 70px;
+    gap: 0.42rem;
+    padding-inline: 12px;
+  }
+  .site-header .brand {
+    min-width: 0;
+    flex-shrink: 1;
+    gap: 0.52rem;
+  }
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark {
+    width: 58px;
+    height: 29px;
+  }
+  .site-header .brand-name {
+    font-size: 1.24rem;
+    letter-spacing: 0.12em;
+  }
+  .site-header .brand-name small {
+    white-space: normal;
+    max-width: 22ch;
+    font-size: 0.5rem;
+    line-height: 1.16;
+    letter-spacing: 0.08em;
+    margin-top: 0.14rem;
+  }
+  .site-header .lang-switch,
+  .site-header .nav-toggle {
+    flex-shrink: 0;
+  }
+}
+
+.site-header .nav {
+  gap: 0.1rem;
+}
+
+.site-header .nav a {
+  color: var(--alma-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.48rem clamp(0.42rem, 0.68vw, 0.76rem);
+  transition: color 0.2s ease;
+}
+
+.site-header .nav a:hover {
+  color: var(--alma-teal-ink);
+}
+
+.site-header .nav a:after {
+  left: clamp(0.42rem, 0.68vw, 0.76rem);
+  right: clamp(0.42rem, 0.68vw, 0.76rem);
+  bottom: 0.22rem;
+  height: 2.5px;
+  background: linear-gradient(90deg, var(--alma-teal), var(--alma-sun));
+}
+
+.site-header .nav a[aria-current="page"],
+.site-header:not(.solid) .nav a[aria-current="page"] {
+  color: var(--alma-teal-ink);
+}
+
+.site-header .head-give {
+  padding: 0.56rem 1.05rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.site-header .head-give.teal {
+  --b: var(--alma-teal-rich);
+  --t: #ffffff;
+  background: var(--alma-teal-rich);
+  border-color: var(--alma-teal-rich);
+}
+
+.site-header .head-give.teal:hover {
+  background: var(--alma-teal-ink);
+  border-color: var(--alma-teal-ink);
+}
+
+.site-header .head-give:not(.teal) {
+  --b: var(--alma-pink-deep);
+  --t: #ffffff;
+  background: var(--alma-pink-deep);
+  border-color: var(--alma-pink-deep);
+}
+
+.site-header .head-give:not(.teal):hover {
+  background: var(--alma-pink-hover);
+  border-color: var(--alma-pink-hover);
+}
+
+.site-header .lang-switch {
+  color: var(--alma-ink);
+  border: 1px solid rgba(8, 178, 175, 0.28);
+  background: #F4FCFC;
+}
+
+.site-header .lang-switch .on {
+  background: var(--alma-teal-rich);
+  color: #ffffff;
+}
+
+.site-header .nav-toggle {
+  color: var(--alma-teal-ink);
+}
+
+@media (max-width: 1120px) {
+  .site-header .nav a {
+    font-size: 0.86rem;
+    padding: 0.45rem 0.42rem;
+  }
+  .site-header .head-give {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .site-header .wrap {
+    min-height: 64px;
+    padding-block: 0.55rem;
+    gap: 0.65rem;
+  }
+  .brand {
+    gap: 0.6rem;
+  }
+  .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark {
+    width: 60px;
+    height: 30px;
+  }
+  .brand-name {
+    font-size: 1.18rem;
+    letter-spacing: 0.13em;
+  }
+  .brand-name small {
+    font-size: 0.52rem;
+    letter-spacing: 0.11em;
+    margin-top: 0.16rem;
+  }
+  .site-header .nav {
+    background: linear-gradient(160deg, #058280 0%, #08B2AF 100%);
+    color: #ffffff;
+  }
+  .site-header .nav a {
+    color: #ffffff;
+    font-size: clamp(1.85rem, 8vw, 2.75rem);
+  }
+  .site-header .nav a[aria-current="page"] {
+    color: var(--alma-sun) !important;
+  }
+  .site-header.menu-open {
+    background: transparent;
+    border-bottom-color: transparent;
+    box-shadow: none;
+    color: #ffffff;
+  }
+  .site-header.menu-open .brand-mark {
+    background: #ffffff;
+  }
+  .site-header.menu-open .brand-name {
+    color: #ffffff;
+  }
+  .site-header.menu-open .brand-name small {
+    color: var(--alma-sun-soft);
+  }
+  .site-header.menu-open .nav-toggle {
+    color: #ffffff;
+  }
+  .site-header.menu-open .lang-switch {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.34);
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark {
+    width: 48px;
+    height: 24px;
+  }
+  .site-header .brand-name {
+    font-size: 1.1rem;
+  }
+}
+
+/* ===== 2. VIBRANT ALMA TURQUOISE HERO + FEATHERED PATIENT FIGURE (ZERO DARK GREEN, ZERO BLUE CLASH) ===== */
+.hx-hero {
+  position: relative;
+  color: #ffffff;
+  overflow: hidden;
+  background:
+    radial-gradient(46% 62% at 76% 48%, rgba(246, 181, 69, 0.20) 0%, rgba(246, 181, 69, 0.05) 45%, rgba(246, 181, 69, 0) 76%),
+    radial-gradient(40% 50% at 14% 18%, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(122deg, #058381 0%, #079C99 42%, #08B2AF 78%, #16C2BE 100%);
+  padding-top: 86px;
+  isolation: isolate;
+}
+
+/* Large sculptural solid-to-transparent ALMA mountain emblem fading organically into turquoise */
+.hx-hero::before {
+  content: "";
+  position: absolute;
+  left: -3%;
+  bottom: -4%;
+  width: min(740px, 58vw);
+  height: min(360px, 28vw);
+  background: linear-gradient(
+    138deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.10) 42%,
+    rgba(255, 255, 255, 0) 78%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Seamless bottom-edge transitional blend into Upcoming Trips (#079F9C) */
+.hx-hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 110px;
+  background: linear-gradient(180deg, rgba(7, 159, 156, 0) 0%, rgba(7, 159, 156, 0.72) 66%, #079F9C 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hx-hero-media {
+  top: 86px;
+  height: calc(100% - 86px);
+  z-index: 1;
+}
+
+/* No harsh opaque scrim needed — the patient cutout is cleanly matted & feathered into transparency */
+.hx-hero-scrim {
+  top: 86px;
+  height: calc(100% - 86px);
+  background: none;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hx-hero-in {
+  position: relative;
+  z-index: 3;
+}
+
+/* Unboxed editorial ALMA brand lockup in hero — crisp white emblem + yellow accent rule */
+.hx-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.05rem;
+  margin: 0 0 1.25rem;
+  padding: 0 0 0.9rem;
+  border-bottom: 2px solid rgba(246, 181, 69, 0.78);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.hx-brand-mark {
+  width: 114px;
+  height: 56px;
+  flex: none;
+  background: #ffffff;
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+}
+
+.hx-brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.hx-brand-word {
+  font: 800 2rem/0.94 var(--logo);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(4, 78, 76, 0.22);
+}
+
+.hx-brand-sub {
+  font: 700 0.72rem/1.25 var(--logo);
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--alma-sun-soft);
+}
+
+/* Next Trip pill — translucent frosted turquoise with vibrant pink & yellow pop */
+.hx-hero .ut-pill {
+  background: rgba(5, 92, 90, 0.56);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0.42rem 0.9rem 0.42rem 0.45rem;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 24px -12px rgba(4, 74, 72, 0.38);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.hx-hero .ut-pill:hover {
+  background: rgba(5, 92, 90, 0.78);
+  border-color: rgba(246, 181, 69, 0.75);
+}
+
+.hx-hero .ut-pill .ut-bar-k {
+  background: var(--alma-sun);
+  color: #0B3A3B;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  padding: 0.28rem 0.58rem;
+}
+
+.hx-hero .ut-pill .ut-bar-go {
+  color: var(--alma-sun-soft);
+  text-decoration-color: rgba(255, 228, 168, 0.65);
+}
+
+.hx-hero .hx-flag {
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--alma-ink);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 0.36rem 0.85rem 0.36rem 0.38rem;
+  font-size: 0.86rem;
+  box-shadow: 0 10px 24px -12px rgba(4, 74, 72, 0.28);
+}
+
+.hx-hero .hx-flag .sp-flag-k {
+  background: var(--alma-pink-deep);
+  color: #ffffff;
+}
+
+.hx-eye {
+  margin: 1.15rem 0 0.5rem;
+  color: var(--alma-sun);
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-shadow: 0 1px 8px rgba(4, 74, 72, 0.24);
+}
+
+.hx-title {
+  letter-spacing: 0.005em;
+  text-shadow: 0 3px 20px rgba(4, 78, 76, 0.22);
+}
+
+.hx-title em {
+  color: var(--alma-sun);
+  font-style: normal;
+}
+
+.hx-sub {
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 1px 10px rgba(4, 74, 72, 0.18);
+}
+
+/* Crisp White Volunteer CTA + Vibrant ALMA Pink Donate CTA */
+.hx-cta {
+  border-radius: 14px;
+  padding: 0.92rem 1.2rem;
+  box-shadow: 0 16px 32px -14px rgba(4, 72, 70, 0.38);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.hx-cta:hover {
+  transform: translateY(-2px);
+}
+
+.hx-cta-vol {
+  background: #ffffff;
+  color: #07595A;
+  border: 2px solid #ffffff;
+}
+
+.hx-cta-vol small {
+  color: #077472;
+  opacity: 0.92;
+}
+
+.hx-cta-vol:hover {
+  background: #F2FCFB;
+  border-color: var(--alma-sun);
+}
+
+.hx-cta-don {
+  background: var(--alma-pink);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.24);
+}
+
+.hx-cta-don:hover {
+  background: var(--alma-pink-deep);
+}
+
+@media (min-width: 701px) {
+  .hx-hero {
+    min-height: min(86svh, 800px);
+  }
+  .hx-hero-media {
+    left: 44%;
+    right: 0;
+    width: auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+  }
+  .hx-hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: 62% 100%;
+    filter: drop-shadow(0 18px 40px rgba(4, 82, 80, 0.18));
+  }
+  .hx-hero-scrim {
+    left: 42%;
+    background: linear-gradient(90deg, rgba(6, 152, 149, 0.36) 0%, rgba(6, 152, 149, 0) 24%);
+  }
+  .hx-hero-in {
+    min-height: min(74svh, 690px);
+    padding-block: clamp(1.8rem, 4vw, 3.2rem) clamp(3.4rem, 5vw, 4.4rem);
+  }
+  .hx-hero-in > * {
+    max-width: min(52%, 640px);
+  }
+  .hx-hero-in > .hx-ctas {
+    max-width: min(58%, 680px);
+  }
+  .hx-cta {
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hx-hero {
+    padding-top: 70px;
+    background:
+      radial-gradient(75% 40% at 50% 24%, rgba(246, 181, 69, 0.20) 0%, rgba(246, 181, 69, 0) 72%),
+      linear-gradient(180deg, #08B2AF 0%, #069794 52%, #079F9C 100%);
+  }
+  .hx-hero::before {
+    width: 340px;
+    height: 165px;
+    left: auto;
+    right: -10%;
+    bottom: 3%;
+    background: linear-gradient(
+      315deg,
+      rgba(255, 255, 255, 0.20) 0%,
+      rgba(255, 255, 255, 0.08) 42%,
+      rgba(255, 255, 255, 0) 80%
+    );
+  }
+  .hx-hero::after {
+    height: 60px;
+  }
+  .hx-hero-media {
+    position: relative;
+    top: 0;
+    height: min(34svh, 285px);
+    margin: 0 auto;
+  }
+  .hx-hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: 50% 100%;
+  }
+  .hx-hero-scrim {
+    display: none;
+  }
+  .hx-hero-in {
+    margin-top: 0.25rem;
+    padding-top: 0;
+    padding-bottom: 2.8rem;
+  }
+  .hx-brand-lockup {
+    gap: 0.85rem;
+    margin-bottom: 1.05rem;
+    padding-bottom: 0.78rem;
+  }
+  .hx-brand-mark {
+    width: 84px;
+    height: 41px;
+  }
+  .hx-brand-word {
+    font-size: 1.55rem;
+    letter-spacing: 0.16em;
+  }
+  .hx-brand-sub {
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+  }
+  .hx-hero .ut-pill {
+    font-size: 0.84rem;
+    padding: 0.38rem 0.75rem 0.38rem 0.38rem;
+  }
+  .hx-hero .hx-flag {
+    font-size: 0.78rem;
+  }
+}
+
+/* ===== 3. UPCOMING TRIPS — SEAMLESS SOLID-TURQUOISE-TO-WHITE TRANSITION + YELLOW & PINK POPS ===== */
+.ut {
+  --ut-navy: #077E7C;
+  --ut-mint: #E8FBF9;
+  --ut-coral: var(--alma-pink-deep);
+  --ut-coral-d: var(--alma-pink-hover);
+  --ut-gold: var(--alma-sun);
+  position: relative;
+  /* Starts at exact Hero bottom color (#079F9C) and visibly melts down into crisp white (#FFFFFF) */
+  background: linear-gradient(
+    180deg,
+    #079F9C 0%,
+    #08B2AF 20%,
+    #49CECB 38%,
+    #B6EEEC 58%,
+    #E6F9F8 78%,
+    #FFFFFF 100%
+  );
+  border-top: 0;
+  padding-top: clamp(2.4rem, 4.5vw, 3.8rem);
+  padding-bottom: clamp(3.6rem, 6vw, 5.2rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ut::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(50% 45% at 92% 10%, rgba(246, 181, 69, 0.22), transparent 68%),
+    radial-gradient(45% 40% at 8% 32%, rgba(231, 66, 128, 0.10), transparent 68%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Visible feathered translucent ALMA mountain figure dissolving from solid white/turquoise to transparent */
+.ut::after {
+  content: "";
+  position: absolute;
+  right: -5%;
+  top: -10px;
+  width: min(720px, 58vw);
+  height: min(350px, 28vw);
+  background: linear-gradient(
+    218deg,
+    rgba(255, 255, 255, 0.26) 0%,
+    rgba(255, 255, 255, 0.12) 44%,
+    rgba(255, 255, 255, 0) 78%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ut .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.ut-k {
+  background: var(--alma-sun);
+  color: #0B3A3B;
+  box-shadow: 0 6px 16px -8px rgba(4, 72, 70, 0.28);
+}
+
+.ut h2 {
+  color: #ffffff;
+  text-shadow: 0 2px 14px rgba(4, 82, 80, 0.20);
+}
+
+.ut-sub {
+  color: #F4FEFE;
+}
+
+.ut-card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 18px 40px -18px rgba(6, 120, 118, 0.24);
+  border: 1px solid rgba(8, 178, 175, 0.20);
+  border-left: 4px solid var(--alma-sun);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ut-card:nth-child(even) {
+  border-left-color: var(--alma-pink);
+}
+
+.ut-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 46px -18px rgba(6, 120, 118, 0.30);
+}
+
+.ut-date {
+  border-radius: 12px;
+  background: linear-gradient(155deg, var(--alma-pink) 0%, var(--alma-pink-deep) 100%);
+}
+
+.ut-card.is-tba .ut-date {
+  background: linear-gradient(155deg, #F8C462 0%, var(--alma-sun) 100%);
+  color: #0B3A3B;
+}
+
+.ut-body h3,
+.ut-need span,
+.ut-more {
+  color: #076665;
+}
+
+.ut-btn {
+  background: var(--alma-pink-deep);
+  box-shadow: 0 10px 22px -10px rgba(209, 47, 108, 0.65);
+}
+
+.ut-btn:hover {
+  background: var(--alma-pink-hover);
+}
+
+/* Volunteer payment note (.ut-cost) sits on crisp white at the bottom of .ut — high-contrast dark teal ink */
+.ut-cost,
+.ut-foot,
+.ut-foot p,
+.ut-empty {
+  color: var(--alma-ink) !important;
+}
+
+.ut-cost b {
+  color: #066362 !important;
+}
+
+.ut-cost a,
+.ut-foot a {
+  color: var(--alma-pink-deep) !important;
+  font-weight: 700;
+  text-decoration-color: rgba(209, 47, 108, 0.45);
+}
+
+.ut-cost a:hover,
+.ut-foot a:hover {
+  color: var(--alma-pink-hover) !important;
+}
+
+/* ===== 4. PATIENT CARE — WHITE TO AIRY ALMA TURQUOISE WASH + FEATHERED FIGURE + TRI-COLOR STEP POPS ===== */
+.hx-head .eyebrow {
+  color: var(--alma-teal-ink);
+  letter-spacing: 0.18em;
+}
+
+.hx-head .eyebrow::before {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--alma-teal) 0%, var(--alma-sun) 55%, var(--alma-pink) 100%);
+  margin: 0 auto 0.75rem;
+  border-radius: 3px;
+}
+
+.hx-care {
+  position: relative;
+  /* Starts at exact Trips bottom (#FFFFFF) and transitions smoothly into airy ALMA turquoise mist (#E1F7F6) */
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 36%, #EFFBFB 72%, #E1F7F6 100%);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hx-care::before {
+  content: "";
+  position: absolute;
+  left: -6%;
+  top: 24px;
+  width: min(660px, 56vw);
+  height: min(320px, 27vw);
+  background: linear-gradient(
+    128deg,
+    rgba(8, 178, 175, 0.20) 0%,
+    rgba(8, 178, 175, 0.08) 46%,
+    rgba(8, 178, 175, 0) 78%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hx-care .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.hx-trust {
+  background: linear-gradient(90deg, rgba(8, 178, 175, 0.10) 0%, rgba(246, 181, 69, 0.12) 100%);
+  border: 1px solid rgba(8, 178, 175, 0.24);
+  color: var(--alma-ink);
+}
+
+.hx-ph {
+  border-radius: 14px;
+  box-shadow: 0 12px 28px -12px rgba(6, 120, 118, 0.20);
+}
+
+.hx-step {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(8, 178, 175, 0.20);
+  border-top: 4px solid var(--alma-teal);
+  border-radius: 16px;
+  box-shadow: 0 12px 28px -16px rgba(6, 120, 118, 0.18);
+}
+
+.hx-step:nth-child(2) {
+  border-top-color: var(--alma-pink);
+}
+
+.hx-step:nth-child(3) {
+  border-top-color: var(--alma-sun);
+}
+
+/* ===== 5. IMPACT & STORIES — SMOOTH WASH THAT MELTS STRAIGHT INTO VOLUNTEER TURQUOISE ===== */
+.hx-impact {
+  position: relative;
+  /* Starts at exact Care bottom (#E1F7F6), brightens behind cards, then melts seamlessly into Volunteer (#079B98) */
+  background: linear-gradient(
+    180deg,
+    #E1F7F6 0%,
+    #F4FCFC 22%,
+    #EAF9F8 68%,
+    #7EDDD9 86%,
+    #079B98 100%
+  );
+  border-top: 0;
+  border-bottom: 0;
+  padding-bottom: clamp(5.5rem, 8.5vw, 7.5rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hx-impact::before {
+  content: "";
+  position: absolute;
+  right: -6%;
+  bottom: 70px;
+  width: min(680px, 56vw);
+  height: min(330px, 27vw);
+  background: linear-gradient(
+    315deg,
+    rgba(8, 178, 175, 0.22) 0%,
+    rgba(246, 181, 69, 0.10) 44%,
+    rgba(8, 178, 175, 0) 80%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hx-impact .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.hx-imp-video,
+.hx-story {
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid rgba(8, 178, 175, 0.20);
+  box-shadow: 0 16px 36px -18px rgba(6, 120, 118, 0.22);
+}
+
+.hx-imp-video {
+  border-top: 4px solid var(--alma-teal);
+}
+
+.hx-story {
+  border-top: 4px solid var(--alma-pink);
+}
+
+.hx-imp-video .video {
+  border-radius: 10px;
+}
+
+/* ===== 6. VOLUNTEER — VIBRANT ALMA TURQUOISE DISSOLVING INTO TRANSLUCENT OR TEAM PHOTO (ZERO DARK GREEN) ===== */
+.hx-vol {
+  position: relative;
+  /* Starts at exact Impact bottom (#079B98), flows through vibrant ALMA turquoise, and melts into Give (#E3F7F6) behind the white testimonial card */
+  background: linear-gradient(
+    180deg,
+    #079B98 0%,
+    #068D8B 22%,
+    #08B2AF 66%,
+    #6CD8D5 84%,
+    #E3F7F6 100%
+  );
+  padding-top: clamp(3rem, 5vw, 4.5rem);
+  padding-bottom: clamp(3.6rem, 6vw, 5.2rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Feathered translucent surgical team photo (showing ALMA scrub cap) dissolving out of solid ALMA turquoise */
+.hx-vol::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 68%;
+  height: min(740px, 76%);
+  background: url(../img/or-team.webp) 60% 24% / cover no-repeat;
+  opacity: 0.42;
+  mix-blend-mode: luminosity;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.28) 22%, rgba(0, 0, 0, 0.96) 62%, rgba(0, 0, 0, 0.90) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.80) 58%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.28) 22%, rgba(0, 0, 0, 0.96) 62%, rgba(0, 0, 0, 0.90) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.80) 58%, transparent 100%);
+  mask-composite: intersect;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Fading ALMA mountain emblem on lower-left */
+.hx-vol::after {
+  content: "";
+  position: absolute;
+  left: -4%;
+  bottom: 14%;
+  width: min(560px, 48vw);
+  height: min(272px, 23vw);
+  background: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.08) 44%,
+    rgba(255, 255, 255, 0) 78%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hx-vol .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.hx-vol-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 0 0 1.15rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid rgba(246, 181, 69, 0.78);
+}
+
+.hx-vol-mark {
+  width: 66px;
+  height: 32px;
+  flex: none;
+  background: #ffffff;
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+}
+
+.hx-vol-brand span:last-child {
+  font: 800 0.92rem/1.1 var(--logo);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.hx-vol .eyebrow {
+  color: var(--alma-sun);
+}
+
+.hx-vol h2 {
+  color: #ffffff;
+  text-shadow: 0 2px 14px rgba(4, 78, 76, 0.24);
+}
+
+.hx-vol-list li::before,
+.hx-vol ul li svg {
+  color: var(--alma-sun);
+}
+
+.hx-big {
+  border-radius: 14px;
+  background: #ffffff;
+  color: #07595A;
+  box-shadow: 0 16px 34px -16px rgba(4, 78, 76, 0.36);
+}
+
+.hx-big:hover {
+  background: #F4FEFE;
+}
+
+.hx-sp {
+  border-radius: 16px;
+  background: rgba(5, 92, 90, 0.54);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  box-shadow: 0 16px 36px -18px rgba(4, 78, 76, 0.36);
+}
+
+.hx-sp .sp-flag-k,
+.hx-sp .hx-sp-k {
+  background: var(--alma-pink);
+  color: #ffffff;
+}
+
+.hx-voice {
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid rgba(8, 178, 175, 0.18);
+  box-shadow: 0 24px 52px -22px rgba(6, 120, 118, 0.28);
+}
+
+.hx-voice-text:before {
+  width: 44px;
+  height: 3.5px;
+  background: linear-gradient(90deg, var(--alma-pink) 0%, var(--alma-sun) 100%);
+}
+
+@media (max-width: 900px) {
+  .hx-vol::before {
+    width: 100%;
+    height: 460px;
+    opacity: 0.28;
+    -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, transparent 100%);
+    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, transparent 100%);
+    -webkit-mask-composite: source-over;
+    mask-composite: add;
+  }
+}
+
+/* ===== 7. GIVE & UPDATES — AIRY TRANSITIONAL WASHES MELTING INTO FOOTER ===== */
+.hx-give {
+  position: relative;
+  /* Starts at exact Volunteer bottom (#E3F7F6) -> crisp white -> airy turquoise mist (#E7F9F8) */
+  background:
+    radial-gradient(46% 52% at 14% 24%, rgba(231, 66, 128, 0.08) 0%, rgba(231, 66, 128, 0) 70%),
+    radial-gradient(44% 50% at 88% 30%, rgba(246, 181, 69, 0.10) 0%, rgba(246, 181, 69, 0) 70%),
+    linear-gradient(180deg, #E3F7F6 0%, #FFFFFF 22%, #FFFFFF 76%, #E7F9F8 100%);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hx-give::before {
+  content: "";
+  position: absolute;
+  right: -6%;
+  top: 28px;
+  width: min(600px, 52vw);
+  height: min(292px, 25vw);
+  background: linear-gradient(
+    225deg,
+    rgba(8, 178, 175, 0.18) 0%,
+    rgba(8, 178, 175, 0.07) 48%,
+    rgba(8, 178, 175, 0) 78%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hx-give .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.hx-gcard {
+  border-radius: 16px;
+}
+
+.hx-g5 {
+  background: linear-gradient(160deg, #FFF5F9 0%, #FFFFFF 100%);
+  border: 1.5px solid rgba(231, 66, 128, 0.30);
+  border-top: 4px solid var(--alma-pink);
+}
+
+.hx-g350 {
+  background: linear-gradient(160deg, #EFFBFB 0%, #FFFFFF 100%);
+  border: 1.5px solid rgba(8, 178, 175, 0.30);
+  border-top: 4px solid var(--alma-teal);
+}
+
+.hx-updates {
+  position: relative;
+  /* Starts at exact Give bottom (#E7F9F8) and melts seamlessly into vibrant turquoise Footer (#079996) */
+  background: linear-gradient(
+    180deg,
+    #E7F9F8 0%,
+    #D6F4F3 48%,
+    #6BD7D4 82%,
+    #079996 100%
+  );
+  border-top: 0;
+  padding-bottom: clamp(4.8rem, 7.5vw, 6.8rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* ===== 8. FOOTER — VIBRANT RICH ALMA TURQUOISE + LARGE FEATHERED ALMA EMBLEM + YELLOW POP HEADINGS ===== */
+.site-footer {
+  position: relative;
+  background: linear-gradient(135deg, #079996 0%, #068987 46%, #08B2AF 100%);
+  border-top: 0;
+  color: #F2FEFE;
+  margin-bottom: 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Oversized feathered solid-to-transparent ALMA mountain figure in footer */
+.site-footer::before {
+  content: "";
+  position: absolute;
+  right: -5%;
+  bottom: -10%;
+  width: min(820px, 66vw);
+  height: min(400px, 32vw);
+  background: linear-gradient(
+    315deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.11) 42%,
+    rgba(255, 255, 255, 0) 78%
+  );
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.site-footer .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.site-footer .foot-h,
+.site-footer h4 {
+  color: var(--alma-sun);
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+.site-footer a:hover {
+  color: var(--alma-sun-soft);
+}
+
+.footer-alma-lockup {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.footer-alma-mark {
+  width: 132px;
+  height: 64px;
+  background: #ffffff;
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+}
+
+.footer-alma-word {
+  font: 800 2.35rem/0.94 var(--logo);
+  letter-spacing: 0.18em;
+  color: #ffffff;
+}
+
+.footer-alma-sub {
+  font: 700 0.74rem/1.3 var(--logo);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--alma-sun-soft);
+}
+
+.site-footer .legal {
+  border-top-color: rgba(255, 255, 255, 0.24);
+  color: rgba(242, 254, 254, 0.88);
+}
+
+/* Eliminate pre-existing empty dark block after footer */
+.site-footer .tri-canvas,
+[data-cine][hidden],
+span.cine[hidden] {
+  display: none !important;
+  min-height: 0 !important;
+  height: 0 !important;
+}
+
+/* =====================================================================
+   ALMA branding v6 (Jan 1, 2027) — hexagon / molecule line-art network
+   over ALMA turquoise, with yellow & pink node pops and ALMA mountain
+   marks as nodes. Shared header + footer on every page; full treatment
+   on the EN and ES home pages.
+   ===================================================================== */
+
+/* ---- Shared header: bolder unboxed ALMA logo ---- */
+.site-header .brand-mark,
+.site-header.solid .brand-mark {
+  width: 108px;
+  height: 52px;
+}
+.site-header .brand-name {
+  display: block !important;
+  font: 800 1.78rem/0.94 var(--logo);
+  letter-spacing: 0.15em;
+}
+.site-header .brand-name small {
+  display: block !important;
+  font: 700 0.66rem/1.22 var(--logo);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 0.22rem;
+}
+.site-header.solid .brand-name { color: #07514F; }
+.site-header.solid .brand-name small { color: #067876; opacity: 1; }
+.site-header.solid .brand-mark,
+.site-header.solid .brand-mark { background: #08B2AF; }
+
+/* Inner pages: transparent header over photo keeps white logo, just bolder */
+.site-header:not(.solid):not(.menu-open) .brand-mark { background: #ffffff; }
+.site-header:not(.solid):not(.menu-open) .brand-name { color: #ffffff; }
+.site-header:not(.solid):not(.menu-open) .brand-name small { color: #ffffff; opacity: 0.92; }
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #08B2AF 0%, #08B2AF 64%, #F6B545 84%, #E74280 100%);
+  pointer-events: none;
+  z-index: 3;
+}
+
+@media (max-width: 900px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark {
+    width: 64px;
+    height: 31px;
+  }
+  .site-header .brand-name { font-size: 1.22rem; }
+  .site-header .nav {
+    background:
+      none 0 0 / 520px auto repeat,
+      linear-gradient(165deg, #046E6C 0%, #057675 55%, #067E7C 100%);
+  }
+}
+@media (max-width: 520px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark { width: 56px; height: 27px; }
+  .site-header .brand-name { font-size: 1.2rem; letter-spacing: 0.12em; }
+  .site-header .brand-name small { white-space: normal; max-width: 22ch; font-size: 0.5rem; letter-spacing: 0.08em; }
+}
+
+/* ---- Shared footer: rich ALMA turquoise + molecule network + bold lockup ---- */
+.site-footer {
+  position: relative;
+  background:
+    none 0 0 / 640px auto repeat,
+    linear-gradient(145deg, #046866 0%, #057270 48%, #046563 100%);
+  border-top: 0;
+  color: #F4FEFE;
+  overflow: hidden;
+  isolation: isolate;
+}
+.site-footer::before {
+  content: "";
+  position: absolute;
+  right: -4%;
+  bottom: -12%;
+  width: min(760px, 62vw);
+  height: min(368px, 30vw);
+  background: linear-gradient(315deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.08) 46%, rgba(255,255,255,0) 78%);
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+.site-footer::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #08B2AF 0%, #08B2AF 70%, #F6B545 86%, #E74280 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+.site-footer .wrap { position: relative; z-index: 2; }
+.site-footer .foot-h,
+.site-footer h4 { color: #FFE4A8; }
+.site-footer a { color: #ffffff; }
+.site-footer a:hover { color: #FFE4A8; }
+.site-footer .legal { border-top-color: rgba(255,255,255,0.28); color: rgba(244,254,254,0.92); }
+.footer-alma-lockup {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 1.35rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+.footer-alma-mark {
+  width: 148px;
+  height: 72px;
+  background: #ffffff;
+  -webkit-mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+  mask: url(../img/logo-mark-white.webp) center / contain no-repeat;
+}
+.footer-alma-word {
+  font: 800 2.5rem/0.94 var(--logo);
+  letter-spacing: 0.18em;
+  color: #ffffff;
+}
+.footer-alma-sub {
+  font: 700 0.76rem/1.3 var(--logo);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #FFE4A8;
+}
+
+/* ---- Home: molecule network layered into the v5 solid-to-transparent transitions ---- */
+body[data-page="home"] .hx-hero {
+  background-color: #057270;
+  background-image:
+    none,
+    radial-gradient(46% 62% at 78% 46%, rgba(8, 178, 175, 0.55) 0%, rgba(8, 178, 175, 0) 72%),
+    linear-gradient(118deg, #046E6C 0%, #057675 38%, #068785 68%, #08A6A3 100%);
+  background-size: 680px auto, auto, auto;
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-position: 0 0, 0 0, 0 0;
+}
+body[data-page="home"] .hx-hero::before {
+  /* keep the faint mountain watermark, but let the molecule network be the background story */
+  opacity: 0.55;
+}
+body[data-page="home"] .hx-hero::after {
+  background: linear-gradient(180deg, rgba(4, 110, 108, 0) 0%, rgba(4, 110, 108, 0.55) 70%, #046E6C 100%);
+}
+
+/* Text contrast on turquoise: white body, pale-yellow small labels, yellow only on large display type */
+body[data-page="home"] .hx-eye { color: #FFE4A8; }
+body[data-page="home"] .hx-title em { color: #F6B545; }
+body[data-page="home"] .hx-brand-sub { color: #FFE4A8; }
+body[data-page="home"] .hx-brand-mark {
+  width: 128px;
+  height: 62px;
+}
+body[data-page="home"] .hx-brand-word {
+  font-size: 2.2rem;
+  letter-spacing: 0.18em;
+}
+
+body[data-page="home"] .ut {
+  background-color: #046E6C;
+  background-image:
+    none,
+    linear-gradient(180deg, #046E6C 0%, #057675 16%, #068E8C 30%, #3FC4C1 46%, #B7EEEC 64%, #E7F9F8 82%, #FFFFFF 100%);
+  background-size: 680px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+body[data-page="home"] .ut::after {
+  opacity: 0.7;
+}
+
+body[data-page="home"] .hx-care {
+  background-color: #ffffff;
+  background-image:
+    none,
+    linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 40%, #F2FCFB 74%, #E4F8F7 100%);
+  background-size: 680px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+body[data-page="home"] .hx-impact {
+  background-color: #E4F8F7;
+  background-image:
+    none,
+    linear-gradient(180deg, #E4F8F7 0%, #F7FDFD 24%, #EAF9F8 62%, #8EDFDC 84%, #046E6C 100%);
+  background-size: 680px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+
+body[data-page="home"] .hx-vol {
+  background-color: #057270;
+  background-image:
+    none,
+    linear-gradient(180deg, #046E6C 0%, #057675 24%, #067E7C 62%, #4FBFBC 84%, #E3F7F6 100%);
+  background-size: 680px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+body[data-page="home"] .hx-vol .eyebrow { color: #FFE4A8; }
+body[data-page="home"] .hx-vol-mark {
+  width: 74px;
+  height: 36px;
+}
+
+body[data-page="home"] .hx-give {
+  background-image:
+    none,
+    radial-gradient(46% 52% at 14% 24%, rgba(231, 66, 128, 0.07) 0%, rgba(231, 66, 128, 0) 70%),
+    radial-gradient(44% 50% at 88% 30%, rgba(246, 181, 69, 0.09) 0%, rgba(246, 181, 69, 0) 70%),
+    linear-gradient(180deg, #E3F7F6 0%, #FFFFFF 22%, #FFFFFF 76%, #E7F9F8 100%);
+  background-size: 680px auto, auto, auto, auto;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat;
+}
+body[data-page="home"] .hx-updates {
+  background-image:
+    none,
+    linear-gradient(180deg, #E7F9F8 0%, #D6F4F3 46%, #7ED9D6 78%, #046E6C 100%);
+  background-size: 680px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+
+/* Fade the network toward transparency where sections melt into the next,
+   so the pattern itself participates in the solid-to-transparent transition. */
+body[data-page="home"] .hx-care,
+body[data-page="home"] .hx-give {
+  background-blend-mode: normal;
+}
+
+/* Slow drift, disabled for reduced motion */
+@keyframes alma-molecule-drift {
+  from { background-position: 0 0, 0 0, 0 0, 0 0; }
+  to   { background-position: 680px 340px, 0 0, 0 0, 0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-page="home"] .hx-hero,
+  body[data-page="home"] .ut,
+  body[data-page="home"] .hx-vol,
+  body[data-page="home"] .hx-care,
+  body[data-page="home"] .hx-impact,
+  body[data-page="home"] .hx-give,
+  body[data-page="home"] .hx-updates,
+  .site-footer {
+    animation: alma-molecule-drift 90s linear infinite alternate;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="home"] .hx-hero,
+  body[data-page="home"] .ut,
+  body[data-page="home"] .hx-vol,
+  .site-footer { animation: none; }
+}
+
+@media (max-width: 700px) {
+  body[data-page="home"] .hx-hero {
+    background-image:
+      none,
+      radial-gradient(80% 36% at 50% 18%, rgba(8, 178, 175, 0.45) 0%, rgba(8, 178, 175, 0) 72%),
+      linear-gradient(180deg, #068E8C 0%, #057675 46%, #046E6C 100%);
+    background-size: 460px auto, auto, auto;
+    background-repeat: repeat, no-repeat, no-repeat;
+  }
+  body[data-page="home"] .hx-brand-mark { width: 92px; height: 45px; }
+  body[data-page="home"] .hx-brand-word { font-size: 1.7rem; }
+}
+
+
+
+/* Inner pages: keep the transparent header over the photo hero, with a white bolder logo */
+.site-header:not(.solid):not(.menu-open) {
+  background: transparent;
+  border-bottom-color: transparent;
+  box-shadow: none;
+  color: #ffffff;
+}
+.site-header:not(.solid):not(.menu-open) .nav a { color: #ffffff; }
+.site-header:not(.solid):not(.menu-open) .brand-mark { background: #ffffff; }
+.site-header:not(.solid):not(.menu-open) .brand-name,
+.site-header:not(.solid):not(.menu-open) .brand-name small { color: #ffffff; }
+
+/* Mobile menu is position:fixed inside the header; backdrop-filter on the header
+   would trap it to the header box. Drop the blur while the menu is open. */
+.site-header.menu-open,
+body[data-page="home"] .site-header.menu-open {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Mobile menu: keep the two CTA buttons at button size, and make the logo white on the turquoise menu */
+@media (max-width: 900px) {
+  .site-header .nav a.btn,
+  .site-header .nav a.btn.teal,
+  .site-header .nav a.hub-cta {
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    padding: 0.95rem 1.2rem;
+    white-space: nowrap;
+    overflow: visible;
+  }
+  .site-header.menu-open .brand-mark,
+  .site-header.solid.menu-open .brand-mark {
+    background: #ffffff;
+  }
+  .site-header.menu-open .brand-name,
+  .site-header.solid.menu-open .brand-name {
+    color: #ffffff;
+  }
+  .site-header.menu-open .brand-name small,
+  .site-header.solid.menu-open .brand-name small {
+    color: #FFE4A8;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header .nav a.btn,
+  .site-header .nav a.btn.teal,
+  .site-header .nav a.hub-cta {
+    font-size: 0.92rem;
+    letter-spacing: 0.01em;
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+  }
+}
+
+/* Mobile menu buttons: dark ink on the yellow hub button, deeper turquoise behind the white label */
+@media (max-width: 900px) {
+  .site-header .nav a.hub-cta {
+    color: #044644 !important;
+    background: #F6B545 !important;
+  }
+  .site-header .nav a.btn.teal {
+    background: #046E6C !important;
+    color: #ffffff !important;
+  }
+}
+
+
+/* v6.1 lockup: molecule nodes on the ALMA mark, thin accent under the wordmark */
+.site-header .brand-mark,
+.site-header.solid .brand-mark,
+.site-header:not(.solid) .brand-mark,
+body[data-page="home"] .hx-brand-mark {
+  background: none !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  display: block;
+  overflow: visible;
+}
+.site-header .brand-mark svg,
+body[data-page="home"] .hx-brand-mark svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.site-header .brand-mark { color: #08B2AF; width: 118px; height: 62px; }
+.site-header.solid .brand-mark { color: #08B2AF; }
+.site-header:not(.solid):not(.menu-open) .brand-mark,
+.site-header.menu-open .brand-mark,
+.site-header.solid.menu-open .brand-mark { color: #ffffff; }
+.site-header .brand-name { position: relative; padding-bottom: 0.28rem; }
+.site-header .brand-name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0.55rem;
+  bottom: 0;
+  height: 2px;
+  background: #F6B545;
+  border-radius: 2px;
+}
+.site-header .brand-name::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #E74280;
+}
+body[data-page="home"] .hx-brand-mark {
+  color: #ffffff;
+  width: 132px;
+  height: 70px;
+}
+body[data-page="home"] .hx-brand-word { position: relative; }
+@media (max-width: 520px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark { width: 68px; height: 36px; }
+  .site-header .brand-name::after,
+  .site-header .brand-name::before { display: none; }
+}
+
+/* v6.2: preview-only Lemon Milk wordmark, A2 without dots, plain yellow underline.
+   Lemon Milk by MARSNEV: free for personal, educational, non-profit and charitable use. */
+@font-face {
+  font-family: "ALMA Lemon Milk Wordmark";
+  src: url("./lemon-milk-bold-v6-2-jan1.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ALMA Lemon Milk Wordmark";
+  src: url("./lemon-milk-medium-v6-2-jan1.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+.site-header .brand-mark,
+.site-header.solid .brand-mark,
+.site-header:not(.solid) .brand-mark {
+  width: 100px;
+  height: 48.44px;
+  flex: none;
+}
+.site-header .brand {
+  min-width: 0;
+}
+.site-header .brand-name {
+  display: inline-flex !important;
+  flex-direction: column;
+  width: max-content;
+  max-width: 100%;
+  padding-bottom: 0;
+  font: 700 1.7rem/1 "ALMA Lemon Milk Wordmark", Montserrat, sans-serif !important;
+  letter-spacing: .075em;
+  font-synthesis: none;
+}
+.site-header .brand-name small {
+  display: block !important;
+  margin-top: 0;
+  padding-top: .34rem;
+  border-top: 1.5px solid #F6B545;
+  font: 500 .62rem/1.2 "ALMA Lemon Milk Wordmark", Montserrat, sans-serif !important;
+  letter-spacing: .035em;
+  font-synthesis: none;
+}
+.site-header .brand-name::before,
+.site-header .brand-name::after {
+  content: none;
+  display: none;
+}
+body[data-page="home"] .hx-brand-lockup {
+  border-bottom: 0;
+  padding-bottom: 0;
+  gap: 1.25rem;
+  min-width: 0;
+}
+body[data-page="home"] .hx-brand-mark {
+  width: 126px;
+  height: 61px;
+  flex: none;
+}
+body[data-page="home"] .hx-brand-copy {
+  display: flex;
+  gap: .4rem;
+  min-width: 0;
+}
+body[data-page="home"] .hx-brand-word {
+  font: 700 2.25rem/1 "ALMA Lemon Milk Wordmark", Montserrat, sans-serif !important;
+  letter-spacing: .075em;
+  font-synthesis: none;
+  text-shadow: none;
+}
+body[data-page="home"] .hx-brand-sub {
+  padding-top: .45rem;
+  border-top: 1.5px solid #F6B545;
+  font: 500 .76rem/1.25 "ALMA Lemon Milk Wordmark", Montserrat, sans-serif !important;
+  letter-spacing: .035em;
+  font-synthesis: none;
+}
+@media (max-width: 1200px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark { width: 84px; height: 41px; }
+  .site-header .brand-name { font-size: 1.45rem !important; }
+  .site-header .brand-name small { font-size: .54rem !important; }
+}
+@media (max-width: 900px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark { width: 76px; height: 37px; }
+  body[data-page="home"] .hx-brand-mark { width: 112px; height: 54px; }
+}
+@media (max-width: 520px) {
+  .site-header .brand-mark,
+  .site-header.solid .brand-mark,
+  .site-header:not(.solid) .brand-mark { width: 60px; height: 29px; }
+  .site-header .brand { gap: .55rem; }
+  .site-header .brand-name {
+    font-size: 1.16rem !important;
+    letter-spacing: .065em;
+  }
+  .site-header .brand-name small {
+    font-size: .43rem !important;
+    letter-spacing: 0;
+    white-space: nowrap;
+    max-width: none;
+    padding-top: .25rem;
+    border-top-width: 1px;
+  }
+  body[data-page="home"] .hx-brand-lockup {
+    gap: .85rem;
+  }
+  body[data-page="home"] .hx-brand-mark {
+    width: 84px;
+    height: 41px;
+  }
+  body[data-page="home"] .hx-brand-copy { gap: .3rem; }
+  body[data-page="home"] .hx-brand-word {
+    font-size: 1.75rem !important;
+    letter-spacing: .065em;
+  }
+  body[data-page="home"] .hx-brand-sub {
+    border-top-width: 1px;
+    padding-top: .34rem;
+    font-size: .5rem !important;
+    letter-spacing: .015em;
+  }
+}
+
+/* Optical spacing: Lemon Milk has a tall ascender relative to its capitals. */
+.site-header .brand-mark,
+.site-header.solid .brand-mark,
+.site-header:not(.solid) .brand-mark { width: 112px; height: 54px; }
+.site-header .brand-name {
+ font-size: 1.9rem !important;
+ line-height: .8 !important;
+ letter-spacing: .12em;
+}
+.site-header .brand-name small {
+ font-size: .7rem !important;
+ line-height: 1.2 !important;
+ margin-top: .64rem;
+ padding-top: .38rem;
+ letter-spacing: .055em;
+}
+body[data-page="home"] .hx-brand-mark { width: 140px; height: 68px; }
+body[data-page="home"] .hx-brand-copy { gap: 0; }
+body[data-page="home"] .hx-brand-word {
+ font-size: 2.65rem !important;
+ line-height: .8 !important;
+ letter-spacing: .12em;
+}
+body[data-page="home"] .hx-brand-sub {
+ margin-top: .8rem;
+ padding-top: .5rem;
+ font-size: .84rem !important;
+ line-height: 1.15 !important;
+ letter-spacing: .04em;
+}
+@media (max-width:1200px) {
+ .site-header .brand-mark,
+ .site-header.solid .brand-mark,
+ .site-header:not(.solid) .brand-mark { width: 84px; height: 41px; }
+ .site-header .brand-name { font-size: 1.45rem !important; letter-spacing:.08em; }
+ .site-header .brand-name small { font-size:.55rem !important; margin-top:.5rem; padding-top:.3rem; letter-spacing:.02em; }
+}
+@media (max-width:900px) {
+ .site-header .brand-mark,
+ .site-header.solid .brand-mark,
+ .site-header:not(.solid) .brand-mark { width: 86px; height: 42px; }
+ .site-header .brand-name { font-size:1.6rem !important; letter-spacing:.1em; }
+ .site-header .brand-name small { font-size:.62rem !important; }
+}
+@media (max-width:520px) {
+ .site-header .brand-mark,
+ .site-header.solid .brand-mark,
+ .site-header:not(.solid) .brand-mark { width: 58px; height: 28px; }
+ .site-header .brand { gap:.5rem; }
+ .site-header .brand-name { font-size:1.25rem !important; letter-spacing:.1em; }
+ .site-header .brand-name small {
+   font-size:.49rem !important;
+   margin-top:.4rem;
+   padding-top:.27rem;
+   letter-spacing:0;
+ }
+ body[data-page="home"] .hx-brand-lockup { gap:.8rem; }
+ body[data-page="home"] .hx-brand-mark { width:88px; height:43px; }
+ body[data-page="home"] .hx-brand-word {
+   font-size:2rem !important;
+   letter-spacing:.1em;
+ }
+ body[data-page="home"] .hx-brand-sub {
+   font-size:.57rem !important;
+   letter-spacing:.015em;
+   margin-top:.58rem;
+   padding-top:.36rem;
+ }
+}
+@media (max-width:350px) {
+ .site-header .brand-mark,
+ .site-header.solid .brand-mark,
+ .site-header:not(.solid) .brand-mark { width:44px; height:22px; }
+ .site-header .brand-name { font-size:1.05rem !important; letter-spacing:.06em; }
+ .site-header .brand-name small { font-size:.42rem !important; white-space:normal; }
+ body[data-page="home"] .hx-brand-mark { width:64px; height:31px; }
+ body[data-page="home"] .hx-brand-word { font-size:1.6rem !important; }
+ body[data-page="home"] .hx-brand-sub { font-size:.48rem !important; }
+}
+
+/* Approved A2 lockup in the shared footer. */
+.site-footer .footer-alma-lockup {
+ display: inline-grid;
+ grid-template-columns: auto max-content;
+ grid-template-areas:
+   "mark word"
+   "mark sub";
+ align-items: end;
+ justify-content: start;
+ column-gap: .8rem;
+ row-gap: .64rem;
+ max-width: 100%;
+}
+.site-footer .footer-alma-mark {
+ grid-area: mark;
+ align-self: center;
+ width: 104px;
+ height: 50px;
+ color: #ffffff;
+ background: none;
+ -webkit-mask: none;
+ mask: none;
+ display: block;
+}
+.site-footer .footer-alma-mark svg { display:block; width:100%; height:100%; }
+.site-footer .footer-alma-word {
+ grid-area: word;
+ font: 700 1.9rem/.8 "ALMA Lemon Milk Wordmark", Montserrat, sans-serif;
+ letter-spacing: .12em;
+ font-synthesis: none;
+ color:#ffffff;
+}
+.site-footer .footer-alma-sub {
+ grid-area: sub;
+ align-self: start;
+ padding-top: .38rem;
+ border-top: 1.5px solid #F6B545;
+ font: 500 .7rem/1.2 "ALMA Lemon Milk Wordmark", Montserrat, sans-serif;
+ letter-spacing: .055em;
+ font-synthesis: none;
+ text-transform: uppercase;
+ color:#FFE4A8;
+}
+@media (min-width: 521px) and (max-width: 1100px) {
+ .site-footer .footer-alma-lockup {
+   grid-template-columns: minmax(0, max-content);
+   grid-template-areas: "mark" "word" "sub";
+   justify-items: start;
+   row-gap: 0;
+ }
+ .site-footer .footer-alma-mark { margin-bottom: .8rem; }
+ .site-footer .footer-alma-sub { align-self: stretch; justify-self: stretch; margin-top: .64rem; }
+}
+@media (max-width: 350px) {
+ .site-footer .footer-alma-lockup { column-gap: .5rem; }
+ .site-footer .footer-alma-mark { width: 72px; height: 35px; }
+ .site-footer .footer-alma-word { font-size: 1.5rem; }
+ .site-footer .footer-alma-sub { font-size: .55rem; letter-spacing: .02em; }
+}
+
+/* Prevent the full A2 lockup from colliding with navigation on tablets and small desktops. */
+@media (min-width: 901px) and (max-width: 1279px) {
+ .site-header .wrap { gap: .4rem; }
+ .site-header .brand { flex: none; gap: .5rem; margin-right: .4rem; }
+ .site-header .brand-mark,
+ .site-header.solid .brand-mark,
+ .site-header:not(.solid) .brand-mark { width: 64px; height: 31px; }
+ .site-header .brand-name { font-size: 1.3rem !important; letter-spacing: .08em; }
+ .site-header .brand-name small { font-size: .5rem !important; letter-spacing: 0; white-space: nowrap; margin-top:.4rem; padding-top:.28rem; }
+ .site-header .nav { gap: 0; margin-left: auto; flex: none; }
+ .site-header .nav a { font-size: .82rem; padding-inline: .3rem; }
+ .site-header .head-give { padding-inline: .65rem; font-size: .8rem; }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+ html[lang="es"] .site-header .head-give.teal { display: none; }
+}
+
+
+/* =====================================================================
+   ALMA branding v7 (Jan 1, 2027) — built on ALMA's 2020 brand guide.
+   Mountain-chevron textile bands, light-gray textile texture, circular
+   logo-stroke icons and the large crossing lines. Guide colors:
+   turquoise #00B4B1, deep teal #09566A, yellow #FFDD05. Pink #E74280
+   stays only on the donate buttons. The v6 hexagon/triangle network is
+   removed everywhere.
+   ===================================================================== */
+:root {
+  --v7-turq: #00B4B1;
+  --v7-turq-deep: #009E9B;
+  --v7-deep: #09566A;
+  --v7-deep-2: #07475A;
+  --v7-yellow: #FFDD05;
+  --v7-yellow-soft: #FFF1A3;
+  --v7-ink: #09566A;
+  --v7-band: url("../assets/alma-textile-band-v7-1-jan1.svg");
+  --v7-band-light: url("../assets/alma-textile-band-light-v7-1-jan1.svg");
+  --v7-texture: url("../assets/alma-textile-texture-v7-1-jan1.svg");
+  --v7-texture-light: url("../assets/alma-textile-texture-light-v7-1-jan1.svg");
+  --v7-lines-light: url("../assets/alma-crossing-lines-light-v7-1-jan1.svg");
+  --v7-lines-teal: url("../assets/alma-crossing-lines-teal-v7-1-jan1.svg");
+}
+
+/* ---------- stop the v6 network drift and drop every network tile ---------- */
+body[data-page="home"] .hx-hero,
+body[data-page="home"] .ut,
+body[data-page="home"] .hx-vol,
+body[data-page="home"] .hx-care,
+body[data-page="home"] .hx-impact,
+body[data-page="home"] .hx-give,
+body[data-page="home"] .hx-updates,
+.site-footer {
+  animation: none !important;
+}
+
+/* ---------- Header: deep teal, white A2 lockup, yellow underline ---------- */
+.site-header,
+.site-header.solid,
+body[data-page="home"] .site-header,
+.site-header:not(.solid):not(.menu-open) {
+  background: var(--v7-deep);
+  border-bottom: 0;
+  box-shadow: 0 2px 18px rgba(9, 86, 106, 0.22);
+  color: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.site-header::after {
+  height: 3px;
+  background: linear-gradient(90deg, var(--v7-turq) 0%, var(--v7-turq) 78%, var(--v7-yellow) 100%);
+}
+.site-header .brand-mark,
+.site-header.solid .brand-mark,
+.site-header:not(.solid) .brand-mark,
+.site-header:not(.solid):not(.menu-open) .brand-mark { color: #ffffff; }
+.site-header .brand-name,
+.site-header.solid .brand-name,
+.site-header:not(.solid):not(.menu-open) .brand-name { color: #ffffff; }
+.site-header .brand-name small,
+.site-header.solid .brand-name small,
+.site-header:not(.solid):not(.menu-open) .brand-name small { color: #D8F6F5; opacity: 1; }
+.site-header .brand-name::after { background: var(--v7-yellow); }
+.site-header .nav a,
+.site-header:not(.solid):not(.menu-open) .nav a { color: #ffffff; }
+.site-header .nav a:hover,
+.site-header:not(.solid):not(.menu-open) .nav a:hover { color: var(--v7-yellow); }
+.site-header .nav a:after { background: var(--v7-yellow); }
+.site-header .nav a[aria-current="page"] { color: var(--v7-yellow); }
+.site-header .lang-switch { border-color: rgba(255,255,255,0.45); color: #ffffff; background: rgba(255,255,255,0.08); }
+.site-header .lang-switch span { color: #ffffff; }
+.site-header .lang-switch span.on { background: #ffffff; color: var(--v7-deep); }
+.site-header .nav-toggle { color: #ffffff; border-color: rgba(255,255,255,0.45); }
+.site-header .head-give.teal,
+.site-header .head-give.teal:hover { background: var(--v7-turq); border-color: var(--v7-turq); color: #ffffff; }
+.site-header .head-give.teal:hover { background: #ffffff; color: var(--v7-deep); border-color: #ffffff; }
+.site-header .head-give:not(.teal) { background: #E74280; border-color: #E74280; color: #ffffff; }
+.site-header .head-give:not(.teal):hover { background: #C42A66; border-color: #C42A66; }
+
+@media (max-width: 900px) {
+  .site-header .nav {
+    background:
+      var(--v7-texture-light) 0 0 / 620px auto repeat,
+      linear-gradient(170deg, #09566A 0%, #07475A 100%);
+    background-blend-mode: soft-light, normal;
+  }
+  .site-header .nav a.btn.teal { background: var(--v7-turq) !important; color: #ffffff !important; }
+  .site-header .nav a.hub-cta { background: var(--v7-yellow) !important; color: #09566A !important; }
+}
+
+/* ---------- Footer: deep teal to turquoise gradient (guide slide 2) ---------- */
+.site-footer {
+  background:
+    linear-gradient(115deg, #07475A 0%, #09566A 38%, #067E90 72%, #00B4B1 100%);
+  color: #F4FEFE;
+  padding-top: calc(3.5rem + 34px);
+}
+.site-footer::before {
+  background: #ffffff;
+  opacity: 0.07;
+  -webkit-mask: var(--v7-texture-light) 0 0 / 760px auto repeat;
+  mask: var(--v7-texture-light) 0 0 / 760px auto repeat;
+  inset: 0;
+  left: 0; right: 0; top: 0; bottom: 0;
+  width: auto; height: auto;
+}
+.site-footer::after {
+  top: 0;
+  height: 30px;
+  background: var(--v7-band-light) left center / auto 30px repeat-x;
+  opacity: 0.9;
+}
+.site-footer .foot-h,
+.site-footer h4 { color: var(--v7-yellow); }
+.site-footer a:hover { color: var(--v7-yellow); }
+.site-footer .footer-alma-sub { color: var(--v7-yellow-soft); border-top-color: var(--v7-yellow); }
+
+/* ---------- Home hero: slide-2 gradient + crossing lines + textile band ---------- */
+body[data-page="home"] .hx-hero {
+  background-color: var(--v7-turq);
+  background-image:
+    var(--v7-lines-light),
+    radial-gradient(60% 70% at 85% 40%, rgba(0, 180, 177, 0.0) 0%, rgba(0, 180, 177, 0) 70%),
+    linear-gradient(112deg, #07475A 0%, #09566A 30%, #06808F 66%, #00B4B1 100%);
+  background-size: auto 118%, auto, auto;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: right -6% center, 0 0, 0 0;
+}
+body[data-page="home"] .hx-hero::before { opacity: 0; }
+body[data-page="home"] .hx-hero::after {
+  height: 46px;
+  background:
+    var(--v7-band-light) left center / auto 34px repeat-x,
+    linear-gradient(180deg, rgba(0, 180, 177, 0) 0%, rgba(0, 158, 155, 0.0) 100%);
+  opacity: 0.95;
+}
+body[data-page="home"] .hx-eye { color: var(--v7-yellow); }
+body[data-page="home"] .hx-title em { color: var(--v7-yellow); }
+body[data-page="home"] .hx-brand-sub { color: #E6FBFA; border-color: var(--v7-yellow); }
+body[data-page="home"] .hx-hero .ut-pill { background: rgba(7, 71, 90, 0.55); border-color: rgba(255,255,255,0.35); }
+body[data-page="home"] .hx-hero .ut-bar-k { background: var(--v7-yellow); color: var(--v7-deep); }
+body[data-page="home"] .hx-hero .hx-flag .sp-flag-k { background: var(--v7-deep); color: #ffffff; }
+body[data-page="home"] .hx-cta-don,
+body[data-page="home"] .hx-big-don,
+.hx-s-don { background: #E74280; }
+body[data-page="home"] .hx-cta-don:hover,
+body[data-page="home"] .hx-big-don:hover,
+.hx-s-don:hover { background: #C42A66; }
+
+@media (max-width: 700px) {
+  body[data-page="home"] .hx-hero {
+    background-image:
+      var(--v7-lines-light),
+      linear-gradient(180deg, #00A9A6 0%, #06808F 42%, #09566A 100%);
+    background-size: auto 70%, auto;
+    background-repeat: no-repeat, no-repeat;
+    background-position: right -30% top -4%, 0 0;
+  }
+  body[data-page="home"] .hx-hero::after { height: 34px; background-size: auto 26px, auto; }
+}
+
+/* ---------- Upcoming trips: deep teal into white, light textile band on top ---------- */
+body[data-page="home"] .ut,
+.ut {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(180deg, #09566A 0%, #08708A 22%, #00A6A3 40%, #BDEEEC 62%, #F4FBFB 82%, #FFFFFF 100%);
+  background-size: auto;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.ut::before {
+  background: var(--v7-texture) 0 0 / 720px auto repeat;
+  opacity: 0.55;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, transparent 55%, #000 80%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, transparent 55%, #000 80%, #000 100%);
+}
+body[data-page="home"] .ut::after,
+.ut::after {
+  opacity: 0;
+}
+.ut .ut-k, .ut .eyebrow { color: var(--v7-yellow); }
+.ut-date { background: var(--v7-deep) !important; }
+.ut-card { border-left-color: var(--v7-turq) !important; }
+.ut-card:nth-child(even) { border-left-color: var(--v7-yellow) !important; }
+.ut-btn { background: var(--v7-turq) !important; }
+.ut-btn:hover { background: var(--v7-deep) !important; }
+.ut-cost a, .ut-foot a { color: var(--v7-deep) !important; }
+
+/* ---------- Light sections: light-gray textile texture ---------- */
+body[data-page="home"] .hx-care {
+  background-color: #ffffff;
+  background-image:
+    var(--v7-texture),
+    linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 100%);
+  background-size: 760px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+body[data-page="home"] .hx-care::before { opacity: 0; }
+body[data-page="home"] .hx-impact {
+  background-color: #F7F7F7;
+  background-image:
+    var(--v7-texture),
+    linear-gradient(180deg, #FFFFFF 0%, #F6F6F6 60%, #EAF8F8 100%);
+  background-size: 760px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+body[data-page="home"] .hx-impact::before { opacity: 0; }
+body[data-page="home"] .hx-give {
+  background-color: #ffffff;
+  background-image:
+    var(--v7-texture),
+    linear-gradient(180deg, #F3FBFB 0%, #FFFFFF 30%, #FFFFFF 100%);
+  background-size: 760px auto, auto;
+  background-repeat: repeat, no-repeat;
+}
+body[data-page="home"] .hx-give::before { opacity: 0; }
+
+/* headings and eyebrows in guide colors */
+body[data-page] h2, body[data-page] h1 { color: var(--v7-deep); }
+body[data-page="home"] .hx-hero h1, body[data-page="home"] .hx-vol h2 { color: #ffffff; }
+.eyebrow, .hx-head .eyebrow { color: var(--v7-turq-deep); }
+.hx-head .eyebrow::before { background: linear-gradient(90deg, var(--v7-turq) 0%, var(--v7-yellow) 100%); }
+
+/* circular brand icons on the three care steps */
+body[data-page="home"] .hx-step {
+  position: relative;
+  border-top: 0;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(9, 86, 106, 0.08);
+  padding-top: 1.5rem;
+}
+body[data-page="home"] .hx-step::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 0 0.9rem;
+  background: url("../assets/alma-icon-1-v7-1-jan1.svg") center / contain no-repeat;
+}
+body[data-page="home"] .hx-step:nth-child(2)::before { background-image: url("../assets/alma-icon-4-v7-1-jan1.svg"); }
+body[data-page="home"] .hx-step:nth-child(3)::before { background-image: url("../assets/alma-icon-5-v7-1-jan1.svg"); }
+body[data-page="home"] .hx-when { color: var(--v7-turq-deep); }
+body[data-page="home"] .hx-story { border-top-color: var(--v7-yellow); }
+body[data-page="home"] .hx-g5 { border-top-color: var(--v7-turq); }
+
+/* ---------- Volunteer band: deep teal with crossing lines ---------- */
+body[data-page="home"] .hx-vol {
+  background-color: var(--v7-deep);
+  background-image:
+    var(--v7-lines-light),
+    linear-gradient(160deg, #09566A 0%, #07475A 55%, #08627C 100%);
+  background-size: auto 130%, auto;
+  background-repeat: no-repeat, no-repeat;
+  background-position: right -18% center, 0 0;
+}
+body[data-page="home"] .hx-vol::after { opacity: 0; }
+body[data-page="home"] .hx-vol .eyebrow { color: var(--v7-yellow); }
+body[data-page="home"] .hx-sp .sp-flag-k { background: var(--v7-yellow); color: var(--v7-deep); }
+body[data-page="home"] .hx-voice-text:before { background: var(--v7-yellow); }
+
+/* ---------- Updates: turquoise to deep teal with crossing lines ---------- */
+body[data-page="home"] .hx-updates {
+  background-color: var(--v7-deep);
+  background-image:
+    var(--v7-lines-light),
+    linear-gradient(180deg, #EAF8F8 0%, #DDF4F3 14%, #00B4B1 42%, #067E90 72%, #09566A 100%);
+  background-size: auto 120%, auto;
+  background-repeat: no-repeat, no-repeat;
+  background-position: left -20% bottom, 0 0;
+}
+
+/* ---------- Inner pages ---------- */
+body:not([data-page="home"]) main > section.mist,
+body:not([data-page="home"]) .mist {
+  background-color: #F8F8F8;
+  background-image: var(--v7-texture);
+  background-size: 760px auto;
+  background-repeat: repeat;
+}
+body:not([data-page="home"]) .hero.page-hero::after {
+  /* keep photo readable */
+}
+
+
+/* =====================================================================
+   v7 polish pass: no network anywhere, softer crossing lines kept off
+   text and faces, subtler light-gray textile texture, readable trips
+   heading, pink kept for donate buttons only.
+   ===================================================================== */
+:root { --v7-lines-soft: url("../assets/alma-crossing-lines-soft-v7-2-jan1.svg"); }
+
+/* the v6 network tiles are gone from this file's earlier rules too */
+@media (max-width: 900px) {
+  .site-header .nav {
+    background:
+      var(--v7-texture-light) 0 0 / 620px auto repeat,
+      linear-gradient(170deg, #09566A 0%, #07475A 100%);
+    background-blend-mode: soft-light, normal;
+  }
+}
+
+/* Home hero, desktop: crossing lines sit in the open teal above and left of
+   the patient, fading out before the headline and the photo */
+body[data-page="home"] .hx-hero {
+  background-image:
+    var(--v7-lines-soft),
+    linear-gradient(112deg, #07475A 0%, #09566A 30%, #06808F 66%, #00B4B1 100%);
+  background-size: auto 92%, auto;
+  background-repeat: no-repeat, no-repeat;
+  background-position: 62% -34%, 0 0;
+}
+@media (max-width: 700px) {
+  body[data-page="home"] .hx-hero {
+    background-image:
+      var(--v7-lines-soft),
+      linear-gradient(180deg, #00A9A6 0%, #06808F 42%, #09566A 100%);
+    background-size: auto 34%, auto;
+    background-repeat: no-repeat, no-repeat;
+    background-position: right -42% top -6%, 0 0;
+  }
+}
+
+/* Upcoming trips: white heading on the deep-teal top */
+.ut h2, body[data-page] .ut h2, body[data-page="home"] .ut h2 { color: #ffffff !important; }
+.ut::before { opacity: 0.7; }
+
+/* Light sections: subtler texture, kept as a background layer */
+body[data-page="home"] .hx-care::before,
+body[data-page="home"] .hx-impact::before,
+body[data-page="home"] .hx-give::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  background: var(--v7-texture) 0 0 / 760px auto repeat;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+}
+body[data-page="home"] .hx-care,
+body[data-page="home"] .hx-impact,
+body[data-page="home"] .hx-give {
+  background-image: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 100%);
+}
+body[data-page="home"] .hx-impact { background-image: linear-gradient(180deg, #FFFFFF 0%, #F8F8F8 60%, #EEF9F9 100%); }
+body[data-page="home"] .hx-care > *,
+body[data-page="home"] .hx-impact > *,
+body[data-page="home"] .hx-give > * { position: relative; z-index: 1; }
+
+body:not([data-page="home"]) main > section.mist,
+body:not([data-page="home"]) .mist {
+  background-color: #FAFAFA;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
+    var(--v7-texture);
+  background-size: auto, 760px auto;
+  background-repeat: no-repeat, repeat;
+}
+
+/* Volunteer band: soft crossing lines on the right edge only, clear of the heading */
+body[data-page="home"] .hx-vol {
+  background-image:
+    var(--v7-lines-soft),
+    linear-gradient(160deg, #09566A 0%, #07475A 55%, #08627C 100%);
+  background-size: auto 78%, auto;
+  background-repeat: no-repeat, no-repeat;
+  background-position: right -34% top -10%, 0 0;
+}
+@media (max-width: 700px) {
+  body[data-page="home"] .hx-vol {
+    background-image: linear-gradient(160deg, #09566A 0%, #07475A 55%, #08627C 100%);
+  }
+}
+
+/* Updates: soft lines on the left, away from the form */
+body[data-page="home"] .hx-updates {
+  background-image:
+    var(--v7-lines-soft),
+    linear-gradient(180deg, #EAF8F8 0%, #DDF4F3 14%, #00B4B1 42%, #067E90 72%, #09566A 100%);
+  background-size: auto 130%, auto;
+  background-repeat: no-repeat, no-repeat;
+  background-position: left -26% bottom -10%, 0 0;
+}
+
+/* Footer texture quieter */
+.site-footer::before { opacity: 0.045; }
+
+/* Pink only on donate buttons */
+.skip { background: #09566A !important; }
+.hx-link, a .hx-link { color: #09566A !important; }
+body[data-page="home"] .hx-give .hx-gk,
+body[data-page="home"] .hx-give .hx-gbig { color: #09566A !important; }
+.hx-updates button.btn,
+.hx-updates .btn { background: #09566A !important; border-color: #09566A !important; color: #ffffff !important; }
+.hx-updates button.btn:hover { background: #07475A !important; border-color: #07475A !important; }
+
+.hx-more a, .hx-gsmall a, a.hx-gsmall { color: #09566A !important; }
+.play { background: #00B4B1 !important; }
+.play:hover { background: #09566A !important; }
+
+/* Volunteer page: pink stays on the header Donate button only */
+body[data-page="volunteer-info"] a.btn:not(.head-give),
+body[data-page="volunteer-info"] a.btn.big:not(.head-give) { background: #00B4B1 !important; border-color: #00B4B1 !important; color: #ffffff !important; }
+body[data-page="volunteer-info"] a.btn:not(.head-give):hover { background: #09566A !important; border-color: #09566A !important; }
+body[data-page="volunteer-info"] .vi-n { background: #00B4B1 !important; color: #ffffff !important; }
+body[data-page="volunteer-info"] .pay-due-box { border-left-color: #00B4B1 !important; }
+body[data-page="volunteer-info"] li::before { background-color: #00B4B1; border-color: #00B4B1; color: #00B4B1; }
+
+
+body[data-page="volunteer-info"] a.btn:not(.head-give)::before,
+.hx-updates button.btn::before { background-color: #00B4B1 !important; }
+body[data-page="volunteer-info"] a.btn:not(.head-give):hover::before { background-color: #09566A !important; }
+body[data-page="give"] button.btn { background: #09566A !important; border-color: #09566A !important; }
+body[data-page="give"] button.btn::before { background-color: #09566A !important; }
+
+/* polish 2: hero crossing lines fade out before the headline; quiet menu texture; guide yellow on the current menu item */
+body[data-page="home"] .hx-hero {
+  background-image: linear-gradient(112deg, #07475A 0%, #09566A 30%, #06808F 66%, #00B4B1 100%);
+  background-size: auto;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+}
+body[data-page="home"] .hx-hero::before {
+  opacity: 1;
+  inset: 0;
+  left: 0; right: 0; top: 0; bottom: 0;
+  width: auto;
+  height: auto;
+  background: var(--v7-lines-soft) 64% -30% / auto 96% no-repeat;
+  -webkit-mask: none;
+  mask-image: linear-gradient(100deg, transparent 0%, transparent 46%, rgba(0,0,0,0.55) 58%, #000 70%, #000 100%);
+  -webkit-mask-image: linear-gradient(100deg, transparent 0%, transparent 46%, rgba(0,0,0,0.55) 58%, #000 70%, #000 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  body[data-page="home"] .hx-hero {
+    background-image: linear-gradient(180deg, #00A9A6 0%, #06808F 42%, #09566A 100%);
+  }
+  body[data-page="home"] .hx-hero::before {
+    background: var(--v7-lines-soft) right -46% top -8% / auto 30% no-repeat;
+    mask-image: linear-gradient(180deg, #000 0%, #000 22%, transparent 34%);
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 22%, transparent 34%);
+  }
+}
+@media (max-width: 900px) {
+  .site-header .nav {
+    background:
+      url("../assets/alma-textile-texture-faint-v7-1-jan1.svg") 0 0 / 620px auto repeat,
+      linear-gradient(170deg, #09566A 0%, #07475A 100%);
+    background-blend-mode: normal, normal;
+  }
+}
+.site-header .nav a[aria-current="page"],
+.site-header:not(.solid):not(.menu-open) .nav a[aria-current="page"] { color: #FFDD05; }
+.site-header .nav a[aria-current="page"] { color: #FFDD05 !important; }
+@media (min-width: 701px) {
+  body[data-page="home"] .hx-hero::before {
+    background-position: 86% -36%;
+    -webkit-mask-image: linear-gradient(100deg, transparent 0%, transparent 52%, rgba(0,0,0,0.5) 62%, #000 72%, #000 100%);
+    mask-image: linear-gradient(100deg, transparent 0%, transparent 52%, rgba(0,0,0,0.5) 62%, #000 72%, #000 100%);
+  }
+}
+@media (max-width: 700px) {
+  body[data-page="home"] .hx-hero::before {
+    background: var(--v7-lines-soft) right -60% top -14% / auto 24% no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 14%, transparent 26%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 14%, transparent 26%);
+  }
+}
+
+/* polish 3: pink stays on donate/give actions; other pink accents use guide turquoise or deep teal */
+body[data-page="volunteers"] a.btn:not(.head-give):not(.ghost),
+body[data-page="volunteers"] span.btn,
+body[data-page="join"] a.btn:not(.head-give):not(.ghost) {
+  background: #00B4B1 !important; border-color: #00B4B1 !important; color: #ffffff !important;
+}
+body[data-page="volunteers"] a.btn:not(.head-give)::before,
+body[data-page="volunteers"] span.btn::before,
+body[data-page="join"] a.btn:not(.head-give)::before { background-color: #00B4B1 !important; }
+body[data-page="volunteers"] a.btn:not(.head-give):hover,
+body[data-page="join"] a.btn:not(.head-give):hover { background: #09566A !important; border-color: #09566A !important; }
+body[data-page="volunteers"] .eyebrow,
+body[data-page="volunteers"] .chip.open,
+body[data-page="volunteers"] small { color: #09566A !important; }
+body[data-page="volunteers"] .flyer-dl { border-left-color: #00B4B1 !important; }
+body[data-page="join"] .sp-flag-k { background: #09566A !important; color: #ffffff !important; }
+body[data-page="give"] .jstep-k { color: #09566A !important; }
+body[data-page="volunteer-info"] li[style],
+body[data-page="volunteer-info"] li { }
