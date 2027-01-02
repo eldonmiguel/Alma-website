@@ -1,0 +1,50 @@
+/* Keep the Giselle Schultz and Dr. Handel photo at its original proportions.
+   Explicit auto height avoids WebKit retaining an enlarged height after rotation. */
+.hx-voice .hx-voice-media {
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+.hx-voice .hx-voice-media > img,
+#giselle .story-media .photo > img[src*="giselle-schultz-dr-handel"] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  object-position: 50% 50%;
+  transform: none !important;
+  scale: none !important;
+}
+#giselle .story-media .photo {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 4 / 5;
+}
+#giselle .story-media .giselle-cap {
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+@media (min-width: 861px) {
+  .hx-voice {
+    grid-template-columns: minmax(280px, 400px) 1fr;
+  }
+  .hx-voice .hx-voice-media {
+    align-self: stretch;
+    background: #046E6C;
+  }
+  .hx-voice .hx-voice-media > img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+}
